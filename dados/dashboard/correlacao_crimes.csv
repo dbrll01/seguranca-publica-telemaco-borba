@@ -1,0 +1,182 @@
+analise,crime_a,crime_b,rho,p_valor,n
+entre AISPs (taxas 2021–2024),Ameaça,Ameaça,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Ameaça,Armas apreendidas,0.51,0.0129,23
+entre AISPs (taxas 2021–2024),Ameaça,Furtos,0.153,0.4854,23
+entre AISPs (taxas 2021–2024),Ameaça,Furtos de veículos,-0.286,0.1865,23
+entre AISPs (taxas 2021–2024),Ameaça,Lesão corporal,0.805,0.0,23
+entre AISPs (taxas 2021–2024),Ameaça,Roubos,-0.186,0.3961,23
+entre AISPs (taxas 2021–2024),Ameaça,Roubos de veículos,-0.455,0.0293,23
+entre AISPs (taxas 2021–2024),Ameaça,Tráfico de drogas,0.07,0.7504,23
+entre AISPs (taxas 2021–2024),Ameaça,Uso de drogas,0.319,0.1377,23
+entre AISPs (taxas 2021–2024),Ameaça,Mortes violentas,0.134,0.541,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Ameaça,0.51,0.0129,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Armas apreendidas,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Furtos,-0.462,0.0263,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Furtos de veículos,-0.542,0.0075,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Lesão corporal,0.589,0.0031,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Roubos,-0.378,0.075,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Roubos de veículos,-0.469,0.0238,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Tráfico de drogas,-0.306,0.1551,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Uso de drogas,-0.059,0.7881,23
+entre AISPs (taxas 2021–2024),Armas apreendidas,Mortes violentas,0.359,0.0928,23
+entre AISPs (taxas 2021–2024),Furtos,Ameaça,0.153,0.4854,23
+entre AISPs (taxas 2021–2024),Furtos,Armas apreendidas,-0.462,0.0263,23
+entre AISPs (taxas 2021–2024),Furtos,Furtos,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Furtos,Furtos de veículos,0.673,0.0004,23
+entre AISPs (taxas 2021–2024),Furtos,Lesão corporal,0.125,0.5714,23
+entre AISPs (taxas 2021–2024),Furtos,Roubos,0.722,0.0001,23
+entre AISPs (taxas 2021–2024),Furtos,Roubos de veículos,0.428,0.0417,23
+entre AISPs (taxas 2021–2024),Furtos,Tráfico de drogas,0.457,0.0285,23
+entre AISPs (taxas 2021–2024),Furtos,Uso de drogas,0.285,0.1881,23
+entre AISPs (taxas 2021–2024),Furtos,Mortes violentas,-0.009,0.9679,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Ameaça,-0.286,0.1865,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Armas apreendidas,-0.542,0.0075,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Furtos,0.673,0.0004,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Furtos de veículos,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Lesão corporal,-0.109,0.6215,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Roubos,0.547,0.0069,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Roubos de veículos,0.615,0.0018,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Tráfico de drogas,0.344,0.1081,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Uso de drogas,0.002,0.9929,23
+entre AISPs (taxas 2021–2024),Furtos de veículos,Mortes violentas,-0.054,0.8055,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Ameaça,0.805,0.0,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Armas apreendidas,0.589,0.0031,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Furtos,0.125,0.5714,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Furtos de veículos,-0.109,0.6215,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Lesão corporal,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Roubos,-0.063,0.7744,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Roubos de veículos,-0.207,0.3444,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Tráfico de drogas,-0.015,0.9465,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Uso de drogas,0.261,0.2293,23
+entre AISPs (taxas 2021–2024),Lesão corporal,Mortes violentas,0.37,0.0826,23
+entre AISPs (taxas 2021–2024),Roubos,Ameaça,-0.186,0.3961,23
+entre AISPs (taxas 2021–2024),Roubos,Armas apreendidas,-0.378,0.075,23
+entre AISPs (taxas 2021–2024),Roubos,Furtos,0.722,0.0001,23
+entre AISPs (taxas 2021–2024),Roubos,Furtos de veículos,0.547,0.0069,23
+entre AISPs (taxas 2021–2024),Roubos,Lesão corporal,-0.063,0.7744,23
+entre AISPs (taxas 2021–2024),Roubos,Roubos,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Roubos,Roubos de veículos,0.793,0.0,23
+entre AISPs (taxas 2021–2024),Roubos,Tráfico de drogas,0.259,0.2329,23
+entre AISPs (taxas 2021–2024),Roubos,Uso de drogas,0.149,0.4968,23
+entre AISPs (taxas 2021–2024),Roubos,Mortes violentas,0.34,0.1125,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Ameaça,-0.455,0.0293,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Armas apreendidas,-0.469,0.0238,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Furtos,0.428,0.0417,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Furtos de veículos,0.615,0.0018,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Lesão corporal,-0.207,0.3444,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Roubos,0.793,0.0,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Roubos de veículos,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Tráfico de drogas,0.085,0.6999,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Uso de drogas,-0.015,0.9465,23
+entre AISPs (taxas 2021–2024),Roubos de veículos,Mortes violentas,0.336,0.117,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Ameaça,0.07,0.7504,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Armas apreendidas,-0.306,0.1551,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Furtos,0.457,0.0285,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Furtos de veículos,0.344,0.1081,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Lesão corporal,-0.015,0.9465,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Roubos,0.259,0.2329,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Roubos de veículos,0.085,0.6999,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Tráfico de drogas,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Uso de drogas,0.418,0.0472,23
+entre AISPs (taxas 2021–2024),Tráfico de drogas,Mortes violentas,-0.177,0.4195,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Ameaça,0.319,0.1377,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Armas apreendidas,-0.059,0.7881,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Furtos,0.285,0.1881,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Furtos de veículos,0.002,0.9929,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Lesão corporal,0.261,0.2293,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Roubos,0.149,0.4968,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Roubos de veículos,-0.015,0.9465,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Tráfico de drogas,0.418,0.0472,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Uso de drogas,1.0,0.0,23
+entre AISPs (taxas 2021–2024),Uso de drogas,Mortes violentas,-0.024,0.9145,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Ameaça,0.134,0.541,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Armas apreendidas,0.359,0.0928,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Furtos,-0.009,0.9679,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Furtos de veículos,-0.054,0.8055,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Lesão corporal,0.37,0.0826,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Roubos,0.34,0.1125,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Roubos de veículos,0.336,0.117,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Tráfico de drogas,-0.177,0.4195,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Uso de drogas,-0.024,0.9145,23
+entre AISPs (taxas 2021–2024),Mortes violentas,Mortes violentas,1.0,0.0,23
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Ameaça,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Armas apreendidas,-0.024,0.8028,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Furtos,0.16,0.0984,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Furtos de veículos,-0.025,0.7984,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Lesão corporal,0.35,0.0002,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Roubos,-0.055,0.5723,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Roubos de veículos,-0.043,0.6591,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Tráfico de drogas,0.122,0.2096,108
+ao longo do tempo na 22ª AISP (variação mensal),Ameaça,Uso de drogas,0.218,0.0237,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Ameaça,-0.024,0.8028,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Armas apreendidas,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Furtos,-0.036,0.708,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Furtos de veículos,0.037,0.7069,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Lesão corporal,0.094,0.3328,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Roubos,0.171,0.0774,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Roubos de veículos,0.173,0.0728,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Tráfico de drogas,-0.107,0.2715,108
+ao longo do tempo na 22ª AISP (variação mensal),Armas apreendidas,Uso de drogas,-0.208,0.0305,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Ameaça,0.16,0.0984,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Armas apreendidas,-0.036,0.708,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Furtos,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Furtos de veículos,0.255,0.0077,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Lesão corporal,-0.006,0.9506,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Roubos,-0.0,0.996,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Roubos de veículos,-0.0,0.9973,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Tráfico de drogas,0.108,0.2657,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos,Uso de drogas,0.168,0.0813,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Ameaça,-0.025,0.7984,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Armas apreendidas,0.037,0.7069,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Furtos,0.255,0.0077,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Furtos de veículos,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Lesão corporal,-0.095,0.3297,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Roubos,0.012,0.9025,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Roubos de veículos,0.072,0.4612,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Tráfico de drogas,-0.042,0.6649,108
+ao longo do tempo na 22ª AISP (variação mensal),Furtos de veículos,Uso de drogas,-0.202,0.0363,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Ameaça,0.35,0.0002,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Armas apreendidas,0.094,0.3328,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Furtos,-0.006,0.9506,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Furtos de veículos,-0.095,0.3297,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Lesão corporal,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Roubos,0.168,0.0822,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Roubos de veículos,0.033,0.7319,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Tráfico de drogas,-0.016,0.8678,108
+ao longo do tempo na 22ª AISP (variação mensal),Lesão corporal,Uso de drogas,0.124,0.2009,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Ameaça,-0.055,0.5723,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Armas apreendidas,0.171,0.0774,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Furtos,-0.0,0.996,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Furtos de veículos,0.012,0.9025,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Lesão corporal,0.168,0.0822,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Roubos,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Roubos de veículos,0.262,0.0061,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Tráfico de drogas,-0.003,0.9751,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos,Uso de drogas,0.069,0.4751,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Ameaça,-0.043,0.6591,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Armas apreendidas,0.173,0.0728,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Furtos,-0.0,0.9973,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Furtos de veículos,0.072,0.4612,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Lesão corporal,0.033,0.7319,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Roubos,0.262,0.0061,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Roubos de veículos,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Tráfico de drogas,-0.078,0.4244,108
+ao longo do tempo na 22ª AISP (variação mensal),Roubos de veículos,Uso de drogas,0.031,0.7511,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Ameaça,0.122,0.2096,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Armas apreendidas,-0.107,0.2715,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Furtos,0.108,0.2657,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Furtos de veículos,-0.042,0.6649,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Lesão corporal,-0.016,0.8678,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Roubos,-0.003,0.9751,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Roubos de veículos,-0.078,0.4244,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Tráfico de drogas,1.0,0.0,108
+ao longo do tempo na 22ª AISP (variação mensal),Tráfico de drogas,Uso de drogas,0.223,0.0203,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Ameaça,0.218,0.0237,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Armas apreendidas,-0.208,0.0305,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Furtos,0.168,0.0813,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Furtos de veículos,-0.202,0.0363,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Lesão corporal,0.124,0.2009,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Roubos,0.069,0.4751,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Roubos de veículos,0.031,0.7511,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Tráfico de drogas,0.223,0.0203,108
+ao longo do tempo na 22ª AISP (variação mensal),Uso de drogas,Uso de drogas,1.0,0.0,108

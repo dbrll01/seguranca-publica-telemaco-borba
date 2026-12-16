@@ -1,0 +1,109 @@
+indicador,mes,mes_nome,efeito_pct
+Ameaça,1,jan,11.7
+Ameaça,2,fev,-3.4
+Ameaça,3,mar,0.4
+Ameaça,4,abr,2.9
+Ameaça,5,mai,-3.8
+Ameaça,6,jun,-8.6
+Ameaça,7,jul,-13.5
+Ameaça,8,ago,2.1
+Ameaça,9,set,1.7
+Ameaça,10,out,8.0
+Ameaça,11,nov,-1.7
+Ameaça,12,dez,1.3
+Armas apreendidas,1,jan,2.9
+Armas apreendidas,2,fev,-8.9
+Armas apreendidas,3,mar,18.3
+Armas apreendidas,4,abr,10.7
+Armas apreendidas,5,mai,19.3
+Armas apreendidas,6,jun,17.2
+Armas apreendidas,7,jul,-16.2
+Armas apreendidas,8,ago,-24.7
+Armas apreendidas,9,set,-22.3
+Armas apreendidas,10,out,0.5
+Armas apreendidas,11,nov,-14.1
+Armas apreendidas,12,dez,9.1
+Furtos,1,jan,9.1
+Furtos,2,fev,-10.3
+Furtos,3,mar,5.7
+Furtos,4,abr,1.1
+Furtos,5,mai,-4.2
+Furtos,6,jun,-4.2
+Furtos,7,jul,-0.0
+Furtos,8,ago,-3.6
+Furtos,9,set,-1.2
+Furtos,10,out,2.1
+Furtos,11,nov,3.6
+Furtos,12,dez,-1.6
+Furtos de veículos,1,jan,2.1
+Furtos de veículos,2,fev,12.9
+Furtos de veículos,3,mar,12.5
+Furtos de veículos,4,abr,-17.7
+Furtos de veículos,5,mai,17.2
+Furtos de veículos,6,jun,-2.2
+Furtos de veículos,7,jul,1.4
+Furtos de veículos,8,ago,-12.1
+Furtos de veículos,9,set,-18.7
+Furtos de veículos,10,out,-13.2
+Furtos de veículos,11,nov,-10.8
+Furtos de veículos,12,dez,27.4
+Lesão corporal,1,jan,5.4
+Lesão corporal,2,fev,-10.3
+Lesão corporal,3,mar,6.7
+Lesão corporal,4,abr,-3.9
+Lesão corporal,5,mai,-0.6
+Lesão corporal,6,jun,-14.9
+Lesão corporal,7,jul,-10.7
+Lesão corporal,8,ago,-2.3
+Lesão corporal,9,set,7.9
+Lesão corporal,10,out,5.1
+Lesão corporal,11,nov,9.0
+Lesão corporal,12,dez,9.4
+Roubos,1,jan,12.8
+Roubos,2,fev,11.4
+Roubos,3,mar,6.4
+Roubos,4,abr,3.7
+Roubos,5,mai,7.4
+Roubos,6,jun,-0.7
+Roubos,7,jul,-4.2
+Roubos,8,ago,-15.5
+Roubos,9,set,-14.4
+Roubos,10,out,1.4
+Roubos,11,nov,6.7
+Roubos,12,dez,-11.1
+Roubos de veículos,1,jan,-29.0
+Roubos de veículos,2,fev,19.6
+Roubos de veículos,3,mar,9.6
+Roubos de veículos,4,abr,27.6
+Roubos de veículos,5,mai,8.9
+Roubos de veículos,6,jun,-1.6
+Roubos de veículos,7,jul,-16.2
+Roubos de veículos,8,ago,-12.9
+Roubos de veículos,9,set,7.7
+Roubos de veículos,10,out,-10.6
+Roubos de veículos,11,nov,-10.5
+Roubos de veículos,12,dez,-2.7
+Tráfico de drogas,1,jan,-13.8
+Tráfico de drogas,2,fev,-7.6
+Tráfico de drogas,3,mar,-3.4
+Tráfico de drogas,4,abr,-11.3
+Tráfico de drogas,5,mai,-6.3
+Tráfico de drogas,6,jun,36.3
+Tráfico de drogas,7,jul,5.3
+Tráfico de drogas,8,ago,9.7
+Tráfico de drogas,9,set,-5.2
+Tráfico de drogas,10,out,-15.1
+Tráfico de drogas,11,nov,10.4
+Tráfico de drogas,12,dez,-0.2
+Uso de drogas,1,jan,-4.4
+Uso de drogas,2,fev,0.7
+Uso de drogas,3,mar,38.4
+Uso de drogas,4,abr,-33.0
+Uso de drogas,5,mai,3.7
+Uso de drogas,6,jun,-13.9
+Uso de drogas,7,jul,11.0
+Uso de drogas,8,ago,13.0
+Uso de drogas,9,set,3.8
+Uso de drogas,10,out,-17.2
+Uso de drogas,11,nov,0.8
+Uso de drogas,12,dez,-0.6

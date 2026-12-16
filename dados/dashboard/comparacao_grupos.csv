@@ -1,0 +1,5 @@
+grupo,municipios,taxa_grupo,taxa_telemaco,razao,ic95_inf,ic95_sup,cidades
+Paraná (sem Telêmaco),398,15.61,28.21,1.81,1.5,2.18,
+Cidades de 50 a 100 mil,13,13.84,28.21,2.04,1.66,2.5,"Campina Grande do Sul, Castro, Cianorte, Ibiporã, Irati, Marechal Cândido Rondon, Medianeira, Palmas, Paranavaí, Pato Branco, Prudentópolis, Rolândia, União da Vitória"
+Cidades gêmeas (10 mais parecidas),10,15.63,28.21,1.8,1.47,2.21,"Campo Mourão, Marialva, Castro, Mandaguari, Ibiporã, Guarapuava, Jaguariaíva, Pato Branco, Toledo, Arapoti"
+Região (22ª AISP),9,22.76,28.21,1.24,0.97,1.58,"Cândido de Abreu, Curiúva, Figueira, Imbaú, Ortigueira, Reserva, Sapopema, Tibagi, Ventania"

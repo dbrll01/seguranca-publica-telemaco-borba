@@ -20,8 +20,8 @@ como o município se posiciona frente ao Paraná e a cidades semelhantes, e o qu
 | 6 | Há relação com a expansão urbana? | ❌ Em aberto | — |
 | 7 | Como Telêmaco Borba se compara a municípios semelhantes? | ✅ Respondida | [02](notebooks/02_comparacao_cidades_semelhantes.ipynb), [04](notebooks/04_modelo_explicativo.ipynb) |
 | 8 | Existem concentrações espaciais (Moran, LISA, Gi\*)? | ◐ Parcial: no Paraná sim; dentro da cidade não | [03](notebooks/03_concentracao_espacial.ipynb) |
-| 9 | Quais tipos de crime andam juntos? | ✅ Respondida | painel |
-| 10 | Qual o perfil das vítimas (sexo)? E dos autores? | ◐ Parcial: vítimas por sexo sim (Sinesp); autores não há dado público | painel |
+| 9 | Quais tipos de crime andam juntos? | ✅ Respondida | [painel](#painel) |
+| 10 | Qual o perfil das vítimas (sexo)? E dos autores? | ◐ Parcial: vítimas por sexo sim (Sinesp); autores não há dado público | [painel](#painel) |
 
 ### Perguntas em aberto: falta de transparência dos dados
 
@@ -41,11 +41,40 @@ A pergunta 6 depende da base do MapBiomas por município, ainda não incorporada
 ocorrências de Telêmaco Borba por bairro, natureza, mês, dia da semana e horário, com perfil anonimizado de vítimas e
 autores.
 
+## Painel
+
+O painel reúne as respostas em uma página: indicadores principais, evolução das mortes e dos crimes, sazonalidade,
+mapa (azul-claro → vermelho-escuro), comparação com cidades semelhantes, correlação entre tipos de crime,
+vítimas por sexo e as perguntas em aberto.
+
+![Painel](dashboard/captura_painel.jpg)
+
+Para abrir localmente (o navegador precisa de um servidor para ler os CSV):
+
+```bash
+python -m http.server          # na raiz do repositório
+# abra http://localhost:8000/dashboard/
+```
+
+Com o GitHub Pages ativado na branch `main`, o painel fica em `https://dbrll01.github.io/seguranca-publica-telemaco-borba/dashboard/`.
+
+**Principais respostas**
+
+- Telêmaco Borba teve 28,2 mortes violentas por 100 mil hab./ano em 2021–2025: **1,8× o Paraná** e **1,76× o esperado**
+  pelo seu perfil socioeconômico — 2º maior excesso entre as 38 cidades com 50 mil+ habitantes.
+- O excesso é **regional**: Telêmaco, Tibagi e Ventania formavam um agrupamento de taxas altas, que se desfez em 2023–2025.
+  Em 2025 a taxa de Telêmaco (9,0) ficou abaixo da do estado.
+- Na 22ª AISP, roubos caíram 88% e furtos 49% (2017–2025); **lesão corporal subiu 16%** e é o único crime com
+  sazonalidade clara (setembro a janeiro).
+- Crimes que andam juntos entre regiões: **ameaça e lesão corporal** (ρ = 0,81), **roubos e roubos de veículos** (0,79),
+  **furtos e roubos** (0,72). As mortes violentas quase não se correlacionam com os crimes patrimoniais.
+
 ## Estrutura
 
 ```
 ├── main.py                 roda tudo: originais -> csv -> processados
 ├── notebooks/              análises, uma por etapa (gráficos em notebooks/figuras/)
+├── dashboard/              painel: pagina.html (fonte), index.html (gerado), dash-local.js
 ├── requirements.txt
 ├── src/
 │   ├── config.py           caminhos
@@ -56,11 +85,14 @@ autores.
 │   ├── indicadores_censo.py      indicadores do Censo (iguais para município e setor)
 │   ├── montar_base_parana.py     bases do Paraná
 │   ├── montar_base_telemaco.py   base de Telêmaco Borba
-│   └── estatistica.py            testes usados nos notebooks (Mann-Kendall, Sen, força sazonal, Bayes empírico)
+│   ├── estatistica.py            testes usados nos notebooks (Mann-Kendall, Sen, força sazonal, Bayes empírico)
+│   ├── dados_dashboard.py        dados do painel (dados/dashboard/)
+│   └── gerar_dashboard.py        monta dashboard/index.html
 └── dados/
     ├── originais/          arquivos como baixados das fontes (só renomeados)
     ├── csv/                cada original convertido para CSV, sem tratamento
-    └── processados/        bases integradas, prontas para análise
+    ├── processados/        bases integradas, prontas para análise
+    └── dashboard/          dados resumidos que o painel lê
 ```
 
 ## Como rodar

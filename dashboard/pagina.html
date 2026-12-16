@@ -1,0 +1,572 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.sp { --azul: #257de0; --laranja: #f47230; --cinza: #c4c4c4; display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); }
+.sp h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.sp h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.sp p { margin: 0; }
+.sp .lead { color: var(--color-fg); max-width: 70ch; line-height: 1.5; }
+.sp .muted, .sp .nota { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.45; }
+.sp .grid { display: grid; gap: var(--cds-gap-lg); align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.sp .kpis { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.sp .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; }
+.sp .kpi-valor { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.sp .kpi-rot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.sp .controles { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
+.sp .controles label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: grid; gap: 2px; }
+.sp .grafico { position: relative; min-height: 260px; width: 100%; }
+.sp .grafico.mapa { min-height: 420px; }
+.sp .grafico svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sp .grafico text { font-size: 11px; fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+.sp .grafico .rotulo-forte { fill: var(--color-fg); font-weight: 500; }
+.sp .grafico .eixo path, .sp .grafico .eixo line { stroke: var(--cds-chart-axis); }
+.sp .grafico .grade line { stroke: var(--cds-chart-grid); }
+.sp .dica { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 240px; z-index: 5; }
+.sp .legenda { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.sp .legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.sp .legenda i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+.sp .tabela-wrap { overflow-x: auto; }
+.sp table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.sp th, .sp td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); }
+.sp td.num, .sp th.num { text-align: right; }
+.sp .aberto { border-left: 3px solid var(--color-warn); }
+.sp ul.lista { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; line-height: 1.45; }
+.sp details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.sp .bom { color: var(--color-ok); } .sp .ruim { color: var(--color-bad); }
+</style>
+
+<div class="sp" data-read lang="pt-BR">
+
+<header id="topo" style="display:grid;gap:var(--cds-gap-sm)">
+  <h1>Segurança pública em Telêmaco Borba e no Paraná</h1>
+  <p class="lead" id="resumo">De 2021 a 2025, Telêmaco Borba teve <b data-draw="valor" data-source="municipios" data-field="taxa_mvi_100mil_2021_2025" data-where="cd_mun=4127106" class="dash-skeleton">—</b> mortes violentas por 100 mil habitantes ao ano, <b data-draw="valor" data-source="grupos" data-field="razao" data-fmt="2" data-where="grupo=Paran%C3%A1 (sem Tel%C3%AAmaco)" class="dash-skeleton">—</b> vezes a taxa do resto do Paraná. Em 2025 a taxa caiu para <b data-draw="valor" data-source="municipios" data-field="taxa_mvi_100mil_2025" data-where="cd_mun=4127106" class="dash-skeleton">—</b>, abaixo da média do estado, e o excesso das cidades vizinhas também diminuiu: o problema é regional.</p>
+  <p class="muted">Dados públicos da CAPE/SESP-PR, IBGE, Ipardes, Sinesp (MJSP) e OpenStreetMap. Análise completa no repositório <a href="https://github.com/dbrll01/seguranca-publica-telemaco-borba">github.com/dbrll01/seguranca-publica-telemaco-borba</a>.</p>
+</header>
+
+<section id="indicadores" class="kpis" aria-label="Indicadores principais">
+  <div class="card" id="kpi-taxa" data-embeddable>
+    <span class="kpi-rot">Mortes violentas por 100 mil hab./ano · 2021–2025</span>
+    <span class="kpi-valor dash-skeleton" data-draw="valor" data-source="municipios" data-field="taxa_mvi_100mil_2021_2025" data-where="cd_mun=4127106">—</span>
+    <span class="kpi-rot">Paraná: <b data-draw="valor" data-source="grupos" data-field="taxa_grupo" data-where="grupo=Paran%C3%A1 (sem Tel%C3%AAmaco)">—</b></span>
+  </div>
+  <div class="card" id="kpi-esperado" data-embeddable>
+    <span class="kpi-rot">Mortes 2021–2025 · observadas ÷ esperadas pelo perfil do município</span>
+    <span class="kpi-valor dash-skeleton" data-draw="valor" data-source="municipios" data-field="observado_esperado" data-fmt="x" data-where="cd_mun=4127106">—</span>
+    <span class="kpi-rot"><b data-draw="valor" data-source="municipios" data-field="mvi" data-fmt="0" data-where="cd_mun=4127106">—</b> observadas · <b data-draw="valor" data-source="municipios" data-field="mortes_esperadas_perfil" data-where="cd_mun=4127106">—</b> esperadas</span>
+  </div>
+  <div class="card" id="kpi-2025" data-embeddable>
+    <span class="kpi-rot">Mortes violentas por 100 mil hab. · 2025</span>
+    <span class="kpi-valor dash-skeleton" data-draw="valor" data-source="municipios" data-field="taxa_mvi_100mil_2025" data-where="cd_mun=4127106">—</span>
+    <span class="kpi-rot"><b data-draw="valor" data-source="municipios" data-field="mvi_2025" data-fmt="0" data-where="cd_mun=4127106">—</b> mortes no ano</span>
+  </div>
+  <div class="card" id="kpi-roubos" data-embeddable>
+    <span class="kpi-rot">Roubos na 22ª AISP · 2017 → 2025</span>
+    <span class="kpi-valor dash-skeleton bom" data-draw="valor" data-source="variacao" data-field="variacao_pct" data-fmt="pct" data-where="area=22%C2%AA AISP&amp;indicador=Roubos">—</span>
+    <span class="kpi-rot">Paraná: <b data-draw="valor" data-source="variacao" data-field="variacao_pct" data-fmt="pct" data-where="area=Paran%C3%A1&amp;indicador=Roubos">—</b></span>
+  </div>
+</section>
+
+<section id="evolucao" class="grid">
+  <div class="card" id="card-mvi" data-embeddable>
+    <h2>Mortes violentas por 100 mil habitantes</h2>
+    <p class="muted">Homicídio (com feminicídio), latrocínio e lesão corporal seguida de morte. Telêmaco oscila muito porque tem poucas mortes por ano.</p>
+    <div class="legenda" aria-hidden="true">
+      <span><i style="background:var(--azul)"></i>Telêmaco Borba</span>
+      <span><i style="background:var(--laranja)"></i>22ª AISP (10 municípios)</span>
+      <span><i style="background:#8a8a8a"></i>Paraná</span>
+    </div>
+    <div class="grafico" data-draw="linha-mvi" data-source="mvi"></div>
+  </div>
+  <div class="card" id="card-crimes" data-embeddable>
+    <h2>Crimes registrados na 22ª AISP por ano</h2>
+    <div class="controles">
+      <label>Crime
+        <select class="dash-select" data-draw="sel-indicador" aria-label="Crime" data-source="crimes"></select>
+      </label>
+    </div>
+    <p class="muted">Variação 2017 → 2025: 22ª AISP <b data-draw="var-aisp">—</b> · Paraná <b data-draw="var-pr">—</b>. Furtos, roubos e os demais crimes só são publicados por AISP, não por município.</p>
+    <div class="grafico" data-draw="barras-crimes" data-source="crimes"></div>
+  </div>
+</section>
+
+<section id="sazonalidade" class="card" data-embeddable>
+  <h2>Sazonalidade na 22ª AISP</h2>
+  <div class="controles">
+    <label>Crime
+      <select class="dash-select" data-draw="sel-sazonal" aria-label="Crime para sazonalidade" data-source="sazonal"></select>
+    </label>
+  </div>
+  <p class="muted">Quanto cada mês fica acima (vermelho) ou abaixo (azul) da tendência, em média de 2017 a 2025. A sazonalidade só é relevante em lesão corporal (setembro a janeiro acima, junho e julho abaixo).</p>
+  <div class="grafico" data-draw="barras-sazonal" data-source="sazonal"></div>
+</section>
+
+<section id="mapa" class="card" data-embeddable>
+  <h2>Mapa das mortes violentas</h2>
+  <div class="controles">
+    <label>Indicador
+      <select class="dash-select" data-draw="sel-metrica" aria-label="Indicador do mapa"></select>
+    </label>
+    <label>Área
+      <select class="dash-select" data-draw="sel-zoom" aria-label="Área do mapa"></select>
+    </label>
+  </div>
+  <p class="muted">Do azul-claro (menor) ao vermelho-escuro (maior), em 5 faixas. Contorno preto: 22ª AISP. Passe o mouse para ver cada município.</p>
+  <div class="legenda" data-draw="legenda-mapa"></div>
+  <div class="grafico mapa" data-draw="mapa" data-source="geo municipios"></div>
+  <p class="nota">O mapa por bairro de Telêmaco Borba não pode ser feito: a SESP-PR não publica ocorrências por bairro, setor ou endereço (ver “Perguntas em aberto”).</p>
+</section>
+
+<section id="comparacao" class="grid">
+  <div class="card" id="card-grupos" data-embeddable>
+    <h2>Telêmaco frente a grupos de comparação</h2>
+    <p class="muted">Taxa de Telêmaco ÷ taxa de cada grupo, 2021–2025, com intervalo de 95%. Acima de 1 = Telêmaco pior.</p>
+    <div class="grafico" data-draw="razao-grupos" data-source="grupos" style="min-height:200px"></div>
+  </div>
+  <div class="card" id="card-esperado" data-embeddable>
+    <h2>Mortes observadas ÷ esperadas · cidades com 50 mil+ habitantes</h2>
+    <p class="muted">Esperado = previsto por um modelo com o perfil do município (população, renda, educação, jovens, saneamento). Acima de 1 = mais mortes que o perfil explica.</p>
+    <div class="grafico" data-draw="barras-esperado" data-source="municipios" style="min-height:520px"></div>
+  </div>
+</section>
+
+<section id="correlacao" class="card" data-embeddable>
+  <h2>Correlação entre tipos de crime</h2>
+  <div class="controles">
+    <label>Comparação
+      <select class="dash-select" data-draw="sel-corr" aria-label="Tipo de correlação" data-source="correlacao"></select>
+    </label>
+  </div>
+  <p class="muted">Correlação de Spearman (−1 a 1). <b>Entre AISPs</b>: regiões com mais de um crime também têm mais do outro? (23 AISPs). <b>Ao longo do tempo na 22ª AISP</b>: os crimes sobem e descem juntos de um mês para o outro, já descontadas tendência e sazonalidade? (108 meses). Valores esmaecidos não são significativos (p ≥ 0,05).</p>
+  <div class="grafico" data-draw="heatmap" data-source="correlacao" style="min-height:360px"></div>
+</section>
+
+<section id="vitimas" class="card" data-embeddable>
+  <h2>Vítimas por sexo</h2>
+  <div class="controles">
+    <label>Área
+      <select class="dash-select" data-draw="sel-vit-area" aria-label="Área" data-source="vitimas"></select>
+    </label>
+    <label>Ocorrência
+      <select class="dash-select" data-draw="sel-vit-evento" aria-label="Tipo de ocorrência" data-source="vitimas"></select>
+    </label>
+    <label>Sexo da vítima
+      <select class="dash-select" data-draw="sel-vit-sexo" aria-label="Sexo da vítima"></select>
+    </label>
+  </div>
+  <p class="muted">Fonte: Sinesp/MJSP (dados enviados pelo Paraná), 2018–2025. Em <b data-draw="vit-total">—</b> vítimas no período selecionado, <b data-draw="vit-pct-masc">—</b> eram homens.</p>
+  <div class="legenda" data-draw="legenda-vitimas"></div>
+  <div class="grafico" data-draw="barras-vitimas" data-source="vitimas"></div>
+  <p class="nota">Não há filtro para o sexo de <b>quem comete</b> os crimes: nem a SESP-PR nem o Sinesp publicam o perfil dos autores por município.</p>
+</section>
+
+<section id="perguntas-abertas" class="card aberto">
+  <h2>Perguntas em aberto — falta de transparência dos dados</h2>
+  <p>Estas perguntas do projeto não puderam ser respondidas porque os órgãos responsáveis não publicam os dados necessários:</p>
+  <ul class="lista">
+    <li><b>Onde, dentro de Telêmaco Borba, os crimes se concentram?</b> A SESP-PR (CAPE) publica ocorrências por AISP e mortes por município, mas nenhum crime por bairro, setor censitário ou coordenada. Sem isso não há mapa de calor, LISA ou Gi* dentro da cidade.</li>
+    <li><b>Que características urbanas (comércio, bares, iluminação, escolas) estão ligadas aos crimes na cidade?</b> A base de setores e equipamentos (IBGE + OpenStreetMap) está pronta, mas não há crimes por local para cruzar.</li>
+    <li><b>Os crimes variam por dia da semana e horário?</b> Os relatórios públicos trazem só totais mensais.</li>
+    <li><b>Furtos, roubos, ameaças e lesões em Telêmaco Borba, separados da região?</b> Só existem somados para os 10 municípios da 22ª AISP.</li>
+    <li><b>Quem comete os crimes (sexo, idade)?</b> Nem a SESP-PR nem o Sinesp publicam o perfil de autores por município; o Sinesp publica só o sexo e a idade das vítimas.</li>
+    <li><b>A expansão urbana tem relação com os indicadores?</b> Pendente: depende da base do MapBiomas por município, ainda não incorporada.</li>
+  </ul>
+  <p class="muted">Caminho para responder: pedido pela Lei de Acesso à Informação (Lei 12.527/2011) à SESP-PR, pedindo ocorrências de Telêmaco Borba por bairro, natureza, mês, dia da semana e horário, com perfil anonimizado de vítimas e autores.</p>
+</section>
+
+<details id="metodo">
+  <summary>Definições e método</summary>
+  <ul class="lista muted">
+    <li><b>Mortes violentas intencionais</b>: homicídio doloso (incluindo feminicídio), latrocínio e lesão corporal seguida de morte, por local do fato (CAPE/SESP-PR).</li>
+    <li><b>Taxa suavizada</b>: taxa 2021–2025 corrigida pelo método bayesiano empírico, que reduz o ruído de cidades pequenas.</li>
+    <li><b>Mortes esperadas</b>: regressão Binomial Negativa com população, densidade, PIB per capita, IPDM, % homens 15–29, alfabetização, esgoto e cor ou raça (notebook 04). Associação, não causa.</li>
+    <li><b>22ª AISP</b>: Telêmaco Borba, Cândido de Abreu, Curiúva, Figueira, Imbaú, Ortigueira, Reserva, Sapopema, Tibagi e Ventania.</li>
+    <li>Tabelas 1 a 5 da CAPE (crimes contra a pessoa, patrimônio etc.) mudaram de método em 2025 e ficaram fora deste painel.</li>
+  </ul>
+</details>
+
+</div>
+
+<script>
+// ---------- utilidades compartilhadas ----------
+window.SP = {
+  fmt1: (v) => (v == null || isNaN(v)) ? '—' : Number(v).toLocaleString('pt-BR', {minimumFractionDigits: 1, maximumFractionDigits: 1}),
+  fmt2: (v) => (v == null || isNaN(v)) ? '—' : Number(v).toLocaleString('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2}),
+  fmt0: (v) => (v == null || isNaN(v)) ? '—' : Math.round(Number(v)).toLocaleString('pt-BR'),
+  pct: (v) => (v == null || isNaN(v)) ? '—' : (v > 0 ? '+' : '') + Number(v).toLocaleString('pt-BR', {maximumFractionDigits: 0}) + '%',
+  AZUL: '#257de0', LARANJA: '#f47230', CINZA: '#8a8a8a', CLARO: '#c4c4c4',
+  MAPA: ['#cfe1f2', '#f6d0c0', '#ef8a62', '#cc3d32', '#7a0a0a'],
+  param(nome, padrao) { const v = dash.params()[nome]; return (v == null || v === '') ? padrao : v; },
+  dica(el) {
+    let d = el.querySelector(':scope > .dica');
+    if (!d) { d = document.createElement('div'); d.className = 'dica'; d.hidden = true; el.appendChild(d); }
+    return {
+      mostrar(ev, linhas) {
+        d.replaceChildren(...linhas.map((t, i) => { const s = document.createElement('div'); s.textContent = t; if (i === 0) s.style.fontWeight = '500'; return s; }));
+        d.hidden = false;
+        const r = el.getBoundingClientRect();
+        let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+        if (x + 240 > r.width) x = Math.max(0, ev.clientX - r.left - 250);
+        d.style.left = x + 'px'; d.style.top = y + 'px';
+      },
+      esconder() { d.hidden = true; }
+    };
+  },
+  vazio(el, status, msg) {
+    el.replaceChildren();
+    const p = document.createElement('p'); p.className = 'muted';
+    p.textContent = status === 'error' ? 'Não foi possível carregar estes dados.' : (msg || '—');
+    el.appendChild(p);
+  },
+  num: (v) => v == null || v === '' ? NaN : Number(v)
+};
+
+// ---------- valores avulsos (números do texto e dos cartões) ----------
+dash.draw('valor', (el) => {
+  const r = dash.data(el.dataset.source);
+  if (r.status !== 'ok') { el.textContent = '—'; return; }
+  const cond = (el.dataset.where || '').split('&').map((p) => p.split('=').map(decodeURIComponent));
+  const linha = r.data.find((d) => cond.every(([k, v]) => String(d[k]) === v));
+  const v = linha ? Number(linha[el.dataset.field]) : NaN;
+  const f = el.dataset.fmt;
+  el.textContent = f === '0' ? SP.fmt0(v) : f === '2' ? SP.fmt2(v) : f === 'x' ? SP.fmt2(v) + '×' : f === 'pct' ? SP.pct(v) : SP.fmt1(v);
+  el.classList.remove('dash-skeleton');
+});
+
+// ---------- cálculo: variação 2017 -> 2025 por crime ----------
+dash.calc('variacao', {
+  inputs: ['crimes'],
+  title: 'Variação de cada crime, 2017 → 2025',
+  description: 'Ocorrências de 2025 ÷ ocorrências de 2017 − 1, para a 22ª AISP e o Paraná.',
+  fn: (crimes) => {
+    const out = [];
+    const chave = (r) => r.area + '|' + r.indicador;
+    const grupos = d3.group(crimes, chave);
+    for (const [k, rows] of grupos) {
+      const a = rows.find((r) => +r.ano === 2017), b = rows.find((r) => +r.ano === 2025);
+      if (!a || !b) continue;
+      out.push({area: rows[0].area, indicador: rows[0].indicador, ocorrencias_2017: +a.ocorrencias, ocorrencias_2025: +b.ocorrencias,
+                variacao_pct: Math.round(1000 * (+b.ocorrencias / +a.ocorrencias - 1)) / 10});
+    }
+    return out;
+  }
+});
+
+// ---------- cálculo: vítimas por ano segundo os filtros ----------
+dash.calc('vitimas_filtro', {
+  inputs: ['vitimas'],
+  title: 'Vítimas por ano e sexo (filtros da seção)',
+  description: 'Soma das vítimas por ano para a área e a ocorrência escolhidas.',
+  fn: (vitimas) => {
+    const p = dash.params();
+    const area = p.vit_area || 'Telêmaco Borba', evento = p.vit_evento || 'Homicídio doloso';
+    const sel = vitimas.filter((r) => r.evento === evento && (area === 'Paraná' || (area === '22ª AISP' ? r.aisp === '22' : r.municipio === area)));
+    return Array.from(d3.rollup(sel, (rs) => ({
+      feminino: d3.sum(rs, (r) => +r.feminino), masculino: d3.sum(rs, (r) => +r.masculino), nao_informado: d3.sum(rs, (r) => +r.nao_informado)
+    }), (r) => +r.ano), ([ano, v]) => ({ano, ...v, total: v.feminino + v.masculino + v.nao_informado})).sort((a, b) => a.ano - b.ano);
+  }
+});
+</script>
+
+<script>
+// ---------- linha: taxa de mortes violentas ----------
+dash.draw('linha-mvi', (el) => {
+  const r = dash.data('mvi');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  el.classList.remove('dash-skeleton');
+  const series = [['Telêmaco Borba', SP.AZUL, 2.6], ['22ª AISP', SP.LARANJA, 2], ['Paraná', SP.CINZA, 2]];
+  const dados = r.data.map((d) => ({grupo: d.grupo, ano: +d.ano, taxa: +d.taxa_100mil, mvi: +d.mvi}));
+  const W = el.clientWidth || 400, H = 260, m = {t: 16, r: 16, b: 26, l: 34};
+  const x = d3.scaleLinear().domain(d3.extent(dados, (d) => d.ano)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(dados, (d) => d.taxa) * 1.1]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', 'Taxa anual de mortes violentas por 100 mil habitantes: Telêmaco Borba, 22ª AISP e Paraná, 2018 a 2025');
+  svg.append('g').attr('class', 'grade').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.min(8, Math.floor(W / 50))).tickFormat(d3.format('d')));
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5)).call((g) => g.select('.domain').remove());
+  for (const [g, cor, lw] of series) {
+    const s = dados.filter((d) => d.grupo === g).sort((a, b) => a.ano - b.ano);
+    svg.append('path').datum(s).attr('fill', 'none').style('stroke', cor).attr('stroke-width', lw).attr('d', d3.line().x((d) => x(d.ano)).y((d) => y(d.taxa)));
+    svg.selectAll(null).data(s).join('circle').attr('cx', (d) => x(d.ano)).attr('cy', (d) => y(d.taxa)).attr('r', 4).style('fill', cor).attr('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+  }
+  const tb = dados.filter((d) => d.grupo === 'Telêmaco Borba');
+  for (const ano of [2022, 2025]) { const d = tb.find((v) => v.ano === ano); if (d) svg.append('text').attr('class', 'rotulo-forte').attr('x', x(d.ano)).attr('y', y(d.taxa) - 9).attr('text-anchor', ano === 2025 ? 'end' : 'middle').text(SP.fmt1(d.taxa)); }
+  const dica = SP.dica(el);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('mousemove', (ev) => {
+      const [mx] = d3.pointer(ev); const ano = Math.round(x.invert(mx));
+      const linhas = [`${ano}`].concat(series.map(([g]) => { const d = dados.find((v) => v.grupo === g && v.ano === ano); return d ? `${g}: ${SP.fmt1(d.taxa)} (${SP.fmt0(d.mvi)} mortes)` : ''; }));
+      dica.mostrar(ev, linhas);
+    }).on('mouseleave', () => dica.esconder());
+});
+
+// ---------- seletor e barras de crimes da 22ª AISP ----------
+dash.draw('sel-indicador', (sel) => {
+  const r = dash.data('crimes');
+  const inds = r.status === 'ok' ? Array.from(new Set(r.data.map((d) => d.indicador))).sort() : [];
+  sel.replaceChildren(...inds.map((i) => new Option(i, i)));
+  sel.value = SP.param('indicador', 'Roubos');
+  sel.onchange = () => dash.setParams({indicador: sel.value});
+});
+dash.draw('var-aisp', (el) => { const v = dash.data('variacao'); const i = SP.param('indicador', 'Roubos');
+  const r = v.status === 'ok' ? v.data.find((d) => d.area === '22ª AISP' && d.indicador === i) : null;
+  el.textContent = r ? SP.pct(r.variacao_pct) : '—'; el.dataset.source = 'variacao'; el.dataset.field = 'variacao_pct'; el.dataset.where = 'area=' + encodeURIComponent('22ª AISP') + '&indicador=' + encodeURIComponent(i); });
+dash.draw('var-pr', (el) => { const v = dash.data('variacao'); const i = SP.param('indicador', 'Roubos');
+  const r = v.status === 'ok' ? v.data.find((d) => d.area === 'Paraná' && d.indicador === i) : null;
+  el.textContent = r ? SP.pct(r.variacao_pct) : '—'; el.dataset.source = 'variacao'; el.dataset.field = 'variacao_pct'; el.dataset.where = 'area=' + encodeURIComponent('Paraná') + '&indicador=' + encodeURIComponent(i); });
+dash.draw('barras-crimes', (el) => {
+  const r = dash.data('crimes');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  const ind = SP.param('indicador', 'Roubos');
+  const dados = r.data.filter((d) => d.area === '22ª AISP' && d.indicador === ind).map((d) => ({ano: +d.ano, v: +d.ocorrencias})).sort((a, b) => a.ano - b.ano);
+  const W = el.clientWidth || 400, H = 260, m = {t: 18, r: 8, b: 26, l: 40};
+  const x = d3.scaleBand().domain(dados.map((d) => d.ano)).range([m.l, W - m.r]).padding(0.25);
+  const y = d3.scaleLinear().domain([0, d3.max(dados, (d) => d.v) * 1.12 || 1]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${ind} registrados na 22ª AISP por ano, 2017 a 2025`);
+  svg.append('g').attr('class', 'grade').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(x.domain().filter((d, i) => W > 420 || i % 2 === 0)));
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => d.toLocaleString('pt-BR'))).call((g) => g.select('.domain').remove());
+  const dica = SP.dica(el);
+  svg.selectAll('rect.b').data(dados).join('rect').attr('class', 'b').attr('x', (d) => x(d.ano)).attr('width', x.bandwidth())
+    .attr('y', (d) => y(d.v)).attr('height', (d) => y(0) - y(d.v)).attr('rx', 3).style('fill', dash.colors[0])
+    .on('mousemove', (ev, d) => dica.mostrar(ev, [`${d.ano}`, `${SP.fmt0(d.v)} ocorrências`])).on('mouseleave', () => dica.esconder());
+  for (const d of [dados[0], dados[dados.length - 1]]) if (d) svg.append('text').attr('class', 'rotulo-forte').attr('x', x(d.ano) + x.bandwidth() / 2).attr('y', y(d.v) - 5).attr('text-anchor', 'middle').text(SP.fmt0(d.v));
+});
+
+// ---------- sazonalidade ----------
+dash.draw('sel-sazonal', (sel) => {
+  const r = dash.data('sazonal');
+  const inds = r.status === 'ok' ? Array.from(new Set(r.data.map((d) => d.indicador))).sort() : [];
+  sel.replaceChildren(...inds.map((i) => new Option(i, i)));
+  sel.value = SP.param('indicador_saz', 'Lesão corporal');
+  sel.onchange = () => dash.setParams({indicador_saz: sel.value});
+});
+dash.draw('barras-sazonal', (el) => {
+  const r = dash.data('sazonal');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  const ind = SP.param('indicador_saz', 'Lesão corporal');
+  const dados = r.data.filter((d) => d.indicador === ind).map((d) => ({mes: +d.mes, nome: d.mes_nome, v: +d.efeito_pct})).sort((a, b) => a.mes - b.mes);
+  const W = el.clientWidth || 400, H = 240, m = {t: 14, r: 8, b: 26, l: 40};
+  const x = d3.scaleBand().domain(dados.map((d) => d.nome)).range([m.l, W - m.r]).padding(0.2);
+  const lim = Math.max(10, d3.max(dados, (d) => Math.abs(d.v)) * 1.15);
+  const y = d3.scaleLinear().domain([-lim, lim]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Efeito sazonal médio por mês de ${ind} na 22ª AISP`);
+  svg.append('g').attr('class', 'grade').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x));
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => d + '%')).call((g) => g.select('.domain').remove());
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+  const dica = SP.dica(el);
+  svg.selectAll('rect.b').data(dados).join('rect').attr('class', 'b').attr('x', (d) => x(d.nome)).attr('width', x.bandwidth())
+    .attr('y', (d) => y(Math.max(0, d.v))).attr('height', (d) => Math.abs(y(d.v) - y(0))).attr('rx', 2)
+    .style('fill', (d) => d.v >= 0 ? '#cc3d32' : SP.AZUL)
+    .on('mousemove', (ev, d) => dica.mostrar(ev, [d.nome, `${d.v > 0 ? '+' : ''}${SP.fmt1(d.v)}% em relação à tendência`])).on('mouseleave', () => dica.esconder());
+});
+</script>
+
+<script>
+// ---------- mapa ----------
+window.SP_MAPA = {
+  metricas: {
+    taxa_suavizada: {nome: 'Taxa 2021–2025 (suavizada)', fmt: (v) => SP.fmt1(v) + ' por 100 mil/ano'},
+    taxa_mvi_100mil_2025: {nome: 'Taxa 2025', fmt: (v) => SP.fmt1(v) + ' por 100 mil'},
+    observado_esperado: {nome: 'Observado ÷ esperado pelo perfil', fmt: (v) => SP.fmt2(v) + '×', limites: [0.75, 1, 1.25, 1.5]}
+  },
+  escala(metrica, valores) {
+    const cfg = this.metricas[metrica];
+    if (cfg.limites) return d3.scaleThreshold().domain(cfg.limites).range(SP.MAPA);
+    return d3.scaleQuantile().domain(valores.filter((v) => !isNaN(v))).range(SP.MAPA);
+  }
+};
+dash.draw('sel-metrica', (sel) => {
+  sel.replaceChildren(...Object.entries(SP_MAPA.metricas).map(([k, v]) => new Option(v.nome, k)));
+  sel.value = SP.param('mapa_metrica', 'taxa_suavizada');
+  sel.onchange = () => dash.setParams({mapa_metrica: sel.value});
+});
+dash.draw('sel-zoom', (sel) => {
+  sel.replaceChildren(new Option('Região de Telêmaco Borba', 'regiao'), new Option('Paraná inteiro', 'parana'));
+  sel.value = SP.param('mapa_zoom', 'regiao');
+  sel.onchange = () => dash.setParams({mapa_zoom: sel.value});
+});
+dash.draw('legenda-mapa', (el) => {
+  const mun = dash.data('municipios');
+  el.replaceChildren();
+  if (mun.status !== 'ok') return;
+  const met = SP.param('mapa_metrica', 'taxa_suavizada');
+  const esc = SP_MAPA.escala(met, mun.data.map((d) => SP.num(d[met])));
+  const cortes = esc.quantiles ? esc.quantiles() : esc.domain();
+  const f = met === 'observado_esperado' ? SP.fmt2 : SP.fmt1;
+  SP.MAPA.forEach((cor, i) => {
+    const s = document.createElement('span'); const q = document.createElement('i'); q.style.background = cor; s.appendChild(q);
+    const ini = i === 0 ? null : cortes[i - 1], fim = i === SP.MAPA.length - 1 ? null : cortes[i];
+    s.appendChild(document.createTextNode(ini == null ? `até ${f(fim)}` : fim == null ? `acima de ${f(ini)}` : `${f(ini)} a ${f(fim)}`));
+    el.appendChild(s);
+  });
+});
+dash.draw('mapa', (el) => {
+  const geo = dash.data('geo'), mun = dash.data('municipios');
+  if (geo.status !== 'ok' || mun.status !== 'ok') { SP.vazio(el, geo.status === 'error' || mun.status === 'error' ? 'error' : geo.status); return; }
+  el.classList.remove('dash-skeleton');
+  const met = SP.param('mapa_metrica', 'taxa_suavizada'), zoom = SP.param('mapa_zoom', 'regiao');
+  const porCod = new Map(mun.data.map((d) => [d.cd_mun, d]));
+  const esc = SP_MAPA.escala(met, mun.data.map((d) => SP.num(d[met])));
+  const feats = geo.data.features;
+  const aisp22 = {type: 'FeatureCollection', features: feats.filter((f) => String(f.properties.aisp) === '22')};
+  const W = el.clientWidth || 400, H = zoom === 'regiao' ? Math.max(360, Math.min(560, W * 0.8)) : Math.max(300, W * 0.62);
+  const alvo = zoom === 'regiao' ? aisp22 : geo.data;
+  const proj = d3.geoMercator().fitExtent(zoom === 'regiao' ? [[W * 0.2, H * 0.12], [W * 0.8, H * 0.88]] : [[6, 6], [W - 6, H - 6]], alvo);
+  const caminho = d3.geoPath(proj);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', `Mapa do ${zoom === 'regiao' ? 'entorno da 22ª AISP' : 'Paraná'}: ${SP_MAPA.metricas[met].nome} por município, do azul-claro (menor) ao vermelho-escuro (maior)`);
+  const defs = svg.append('defs'); defs.append('clipPath').attr('id', 'sp-clip').append('rect').attr('width', W).attr('height', H);
+  const g = svg.append('g').attr('clip-path', 'url(#sp-clip)');
+  const dica = SP.dica(el);
+  g.selectAll('path.m').data(feats).join('path').attr('class', 'm').attr('d', caminho)
+    .style('fill', (f) => { const v = SP.num(porCod.get(f.properties.cd_mun)?.[met]); return isNaN(v) ? '#eeeeee' : esc(v); })
+    .style('stroke', 'var(--color-panel)').attr('stroke-width', zoom === 'regiao' ? 0.8 : 0.3)
+    .on('mousemove', (ev, f) => { const d = porCod.get(f.properties.cd_mun); if (!d) return;
+      dica.mostrar(ev, [d.municipio, `${SP_MAPA.metricas[met].nome}: ${SP_MAPA.metricas[met].fmt(SP.num(d[met]))}`, `Mortes 2021–2025: ${SP.fmt0(d.mvi)} · AISP ${d.aisp}`, `Agrupamento (LISA): ${d.agrupamento_lisa}`]); })
+    .on('mouseleave', () => dica.esconder());
+  g.selectAll('path.a').data(aisp22.features).join('path').attr('class', 'a').attr('d', caminho).attr('fill', 'none').style('stroke', '#111').attr('stroke-width', zoom === 'regiao' ? 0.6 : 0.25).attr('pointer-events', 'none');
+  const tb = feats.find((f) => f.properties.cd_mun === '4127106');
+  if (tb) { const [cx, cy] = caminho.centroid(tb);
+    g.append('path').attr('d', d3.symbol(d3.symbolStar, zoom === 'regiao' ? 110 : 60)()).attr('transform', `translate(${cx},${cy})`).style('fill', '#111').attr('pointer-events', 'none');
+    if (zoom === 'regiao') g.append('text').attr('class', 'rotulo-forte').attr('x', cx + 8).attr('y', cy - 8).text('Telêmaco Borba'); }
+  if (zoom === 'regiao') for (const f of aisp22.features) { if (f.properties.cd_mun === '4127106') continue; const [cx, cy] = caminho.centroid(f);
+    g.append('text').attr('x', cx).attr('y', cy).attr('text-anchor', 'middle').attr('pointer-events', 'none').style('font-size', '10px').text(f.properties.municipio); }
+});
+
+// ---------- razão por grupo ----------
+dash.draw('razao-grupos', (el) => {
+  const r = dash.data('grupos');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  const dados = r.data.map((d) => ({g: d.grupo, rr: +d.razao, lo: +d.ic95_inf, hi: +d.ic95_sup, tg: +d.taxa_grupo}));
+  const W = el.clientWidth || 400, lin = 40, m = {t: 8, r: 52, b: 26, l: Math.min(230, W * 0.45)}, H = m.t + m.b + lin * dados.length;
+  const x = d3.scaleLinear().domain([0, Math.max(3, d3.max(dados, (d) => d.hi) * 1.05)]).range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(dados.map((d) => d.g)).range([m.t, H - m.b]).padding(0.4);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Razão entre a taxa de Telêmaco e a de cada grupo, com intervalo de 95%');
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat((d) => d.toLocaleString('pt-BR') + '×'));
+  svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+  const dica = SP.dica(el);
+  const gr = svg.selectAll('g.l').data(dados).join('g').attr('class', 'l').attr('transform', (d) => `translate(0,${y(d.g) + y.bandwidth() / 2})`);
+  gr.append('text').attr('x', m.l - 8).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d.g.length > 34 && W < 520 ? d.g.slice(0, 32) + '…' : d.g);
+  gr.append('line').attr('x1', (d) => x(d.lo)).attr('x2', (d) => x(d.hi)).style('stroke', '#9a9a9a').attr('stroke-width', 3).attr('stroke-linecap', 'round');
+  gr.append('circle').attr('cx', (d) => x(d.rr)).attr('r', 7).style('fill', SP.AZUL).attr('stroke', 'var(--color-panel)').attr('stroke-width', 2)
+    .on('mousemove', (ev, d) => dica.mostrar(ev, [d.g, `Telêmaco: ${SP.fmt2(d.rr)}× (IC ${SP.fmt2(d.lo)}–${SP.fmt2(d.hi)})`, `Taxa do grupo: ${SP.fmt1(d.tg)} por 100 mil/ano`])).on('mouseleave', () => dica.esconder());
+  gr.append('text').attr('class', 'rotulo-forte').attr('x', (d) => x(d.hi) + 6).attr('dy', '0.32em').text((d) => SP.fmt2(d.rr) + '×');
+});
+
+// ---------- observado / esperado ----------
+dash.draw('barras-esperado', (el) => {
+  const r = dash.data('municipios');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  const dados = r.data.filter((d) => +d.populacao_2025 >= 50000).map((d) => ({cod: d.cd_mun, nome: d.municipio, oe: +d.observado_esperado, obs: +d.mvi, esp: +d.mortes_esperadas_perfil})).sort((a, b) => b.oe - a.oe);
+  const W = el.clientWidth || 400, lin = 15, m = {t: 4, r: 40, b: 24, l: Math.min(170, W * 0.42)}, H = m.t + m.b + lin * dados.length;
+  const x = d3.scaleLinear().domain([0, Math.max(2, d3.max(dados, (d) => d.oe))]).range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(dados.map((d) => d.nome)).range([m.t, H - m.b]).padding(0.2);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Mortes observadas divididas pelas esperadas, cidades com 50 mil habitantes ou mais');
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((d) => d.toLocaleString('pt-BR') + '×'));
+  const dica = SP.dica(el);
+  svg.selectAll('rect.b').data(dados).join('rect').attr('class', 'b').attr('x', m.l).attr('y', (d) => y(d.nome)).attr('height', y.bandwidth())
+    .attr('width', (d) => x(d.oe) - m.l).attr('rx', 2).style('fill', (d) => d.cod === '4127106' ? SP.AZUL : SP.CLARO)
+    .on('mousemove', (ev, d) => dica.mostrar(ev, [d.nome, `${SP.fmt2(d.oe)}× o esperado`, `${SP.fmt0(d.obs)} mortes observadas · ${SP.fmt1(d.esp)} esperadas (2021–2025)`])).on('mouseleave', () => dica.esconder());
+  svg.selectAll('text.n').data(dados).join('text').attr('class', (d) => d.cod === '4127106' ? 'n rotulo-forte' : 'n').attr('x', m.l - 6).attr('y', (d) => y(d.nome) + y.bandwidth() / 2).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '10px').text((d) => d.nome);
+  svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+  const t = dados.find((d) => d.cod === '4127106');
+  if (t) svg.append('text').attr('class', 'rotulo-forte').attr('x', x(t.oe) + 4).attr('y', y(t.nome) + y.bandwidth() / 2).attr('dy', '0.32em').style('font-size', '10px').text(SP.fmt2(t.oe) + '×');
+});
+</script>
+
+<script>
+// ---------- correlação ----------
+dash.draw('sel-corr', (sel) => {
+  const r = dash.data('correlacao');
+  const ops = r.status === 'ok' ? Array.from(new Set(r.data.map((d) => d.analise))) : [];
+  sel.replaceChildren(...ops.map((o) => new Option(o.charAt(0).toUpperCase() + o.slice(1), o)));
+  sel.value = SP.param('corr', ops[0] || '');
+  sel.onchange = () => dash.setParams({corr: sel.value});
+});
+dash.draw('heatmap', (el) => {
+  const r = dash.data('correlacao');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  const analises = Array.from(new Set(r.data.map((d) => d.analise)));
+  const an = SP.param('corr', analises[0]);
+  const dados = r.data.filter((d) => d.analise === an).map((d) => ({a: d.crime_a, b: d.crime_b, rho: +d.rho, p: +d.p_valor}));
+  const nomes = Array.from(new Set(dados.map((d) => d.a))).sort();
+  const W = el.clientWidth || 400, m = {t: 8, r: 8, b: 8, l: Math.min(150, W * 0.32)};
+  const lado = Math.min((W - m.l - m.r) / nomes.length, 56);
+  const topo = Math.min(130, lado * 2.6 + 30);
+  const H = topo + lado * nomes.length + m.b;
+  const x = d3.scaleBand().domain(nomes).range([m.l, m.l + lado * nomes.length]);
+  const y = d3.scaleBand().domain(nomes).range([topo, topo + lado * nomes.length]);
+  const cor = d3.scaleLinear().domain([-1, 0, 1]).range([SP.AZUL, '#f3f3f3', '#cc3d32']);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Matriz de correlação entre tipos de crime, ${an}`);
+  const dica = SP.dica(el);
+  const cel = svg.selectAll('g.c').data(dados).join('g').attr('class', 'c').attr('transform', (d) => `translate(${x(d.a)},${y(d.b)})`);
+  cel.append('rect').attr('width', lado - 2).attr('height', lado - 2).attr('rx', 2).style('fill', (d) => d.a === d.b ? '#e6e6e6' : cor(d.rho)).style('opacity', (d) => d.a !== d.b && d.p >= 0.05 ? 0.35 : 1)
+    .on('mousemove', (ev, d) => d.a === d.b ? null : dica.mostrar(ev, [`${d.a} × ${d.b}`, `ρ = ${SP.fmt2(d.rho)}`, d.p < 0.05 ? `significativo (p = ${d.p.toFixed(3)})` : `não significativo (p = ${d.p.toFixed(3)})`])).on('mouseleave', () => dica.esconder());
+  if (lado >= 26) cel.filter((d) => d.a !== d.b).append('text').attr('x', (lado - 2) / 2).attr('y', (lado - 2) / 2).attr('dy', '0.32em').attr('text-anchor', 'middle').attr('pointer-events', 'none')
+    .style('font-size', lado > 40 ? '11px' : '9px').style('fill', (d) => Math.abs(d.rho) > 0.6 && d.p < 0.05 ? '#fff' : 'var(--color-fg)').text((d) => d.rho.toFixed(2).replace('.', ','));
+  svg.selectAll('text.ly').data(nomes).join('text').attr('class', 'ly').attr('x', m.l - 6).attr('y', (d) => y(d) + lado / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d);
+  svg.selectAll('text.lx').data(nomes).join('text').attr('class', 'lx').attr('transform', (d) => `translate(${x(d) + lado / 2},${topo - 6}) rotate(-50)`).attr('text-anchor', 'start').text((d) => d);
+});
+
+// ---------- vítimas por sexo ----------
+window.SP_VIT = {cores: {feminino: '#f47230', masculino: '#257de0', nao_informado: '#c4c4c4'}, nomes: {feminino: 'Mulheres', masculino: 'Homens', nao_informado: 'Não informado'}};
+dash.draw('sel-vit-area', (sel) => {
+  const r = dash.data('vitimas');
+  const mun = r.status === 'ok' ? Array.from(new Set(r.data.filter((d) => d.aisp === '22').map((d) => d.municipio))).sort() : [];
+  sel.replaceChildren(new Option('Telêmaco Borba', 'Telêmaco Borba'), new Option('22ª AISP (10 municípios)', '22ª AISP'), new Option('Paraná', 'Paraná'),
+    ...mun.filter((m) => m !== 'Telêmaco Borba').map((m) => new Option(m, m)));
+  sel.value = SP.param('vit_area', 'Telêmaco Borba');
+  sel.onchange = () => dash.setParams({vit_area: sel.value});
+});
+dash.draw('sel-vit-evento', (sel) => {
+  const r = dash.data('vitimas');
+  const ev = r.status === 'ok' ? Array.from(new Set(r.data.map((d) => d.evento))).sort() : [];
+  sel.replaceChildren(...ev.map((e) => new Option(e, e)));
+  sel.value = SP.param('vit_evento', 'Homicídio doloso');
+  sel.onchange = () => dash.setParams({vit_evento: sel.value});
+});
+dash.draw('sel-vit-sexo', (sel) => {
+  sel.replaceChildren(new Option('Todos', 'todos'), new Option('Mulheres', 'feminino'), new Option('Homens', 'masculino'));
+  sel.value = SP.param('vit_sexo', 'todos');
+  sel.onchange = () => dash.setParams({vit_sexo: sel.value});
+});
+dash.draw('legenda-vitimas', (el) => {
+  const sx = SP.param('vit_sexo', 'todos');
+  const chaves = sx === 'todos' ? ['masculino', 'feminino', 'nao_informado'] : [sx];
+  el.replaceChildren(...chaves.map((k) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = SP_VIT.cores[k]; s.append(i, SP_VIT.nomes[k]); return s; }));
+});
+dash.draw('vit-total', (el) => { const r = dash.data('vitimas_filtro'); el.textContent = r.status === 'ok' ? SP.fmt0(d3.sum(r.data, (d) => d.total)) : '—'; });
+dash.draw('vit-pct-masc', (el) => { const r = dash.data('vitimas_filtro'); const t = r.status === 'ok' ? d3.sum(r.data, (d) => d.total) : 0;
+  el.textContent = t ? Math.round(100 * d3.sum(r.data, (d) => d.masculino) / t) + '%' : '—'; });
+dash.draw('barras-vitimas', (el) => {
+  const r = dash.data('vitimas_filtro');
+  if (r.status !== 'ok') { SP.vazio(el, r.status); return; }
+  if (!r.data.length) { SP.vazio(el, 'ok', 'Sem registros para esta combinação.'); return; }
+  const sx = SP.param('vit_sexo', 'todos');
+  const chaves = sx === 'todos' ? ['masculino', 'feminino', 'nao_informado'] : [sx];
+  const pilha = d3.stack().keys(chaves)(r.data);
+  const W = el.clientWidth || 400, H = 250, m = {t: 18, r: 8, b: 26, l: 40};
+  const x = d3.scaleBand().domain(r.data.map((d) => d.ano)).range([m.l, W - m.r]).padding(0.25);
+  const y = d3.scaleLinear().domain([0, d3.max(pilha[pilha.length - 1], (d) => d[1]) * 1.12 || 1]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Vítimas por ano e sexo para a área e a ocorrência escolhidas');
+  svg.append('g').attr('class', 'grade').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x));
+  svg.append('g').attr('class', 'eixo').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => Number.isInteger(d) ? d.toLocaleString('pt-BR') : '')).call((g) => g.select('.domain').remove());
+  const dica = SP.dica(el);
+  svg.selectAll('g.s').data(pilha).join('g').attr('class', 's').style('fill', (s) => SP_VIT.cores[s.key])
+    .selectAll('rect').data((s) => s.map((d) => Object.assign(d, {key: s.key}))).join('rect')
+    .attr('x', (d) => x(d.data.ano)).attr('width', x.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => Math.max(0, y(d[0]) - y(d[1]) - (d[1] > d[0] ? 1 : 0)))
+    .on('mousemove', (ev, d) => dica.mostrar(ev, [`${d.data.ano}`, `Homens: ${SP.fmt0(d.data.masculino)}`, `Mulheres: ${SP.fmt0(d.data.feminino)}`, `Não informado: ${SP.fmt0(d.data.nao_informado)}`])).on('mouseleave', () => dica.esconder());
+  const tot = r.data.map((d) => ({ano: d.ano, v: chaves.reduce((s, k) => s + d[k], 0)}));
+  svg.selectAll('text.t').data(tot).join('text').attr('class', 't rotulo-forte').attr('x', (d) => x(d.ano) + x.bandwidth() / 2).attr('y', (d) => y(d.v) - 5).attr('text-anchor', 'middle').text((d) => SP.fmt0(d.v));
+});
+</script>

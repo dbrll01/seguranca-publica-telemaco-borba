@@ -1,4 +1,4 @@
-"""Roda o projeto inteiro: originais -> CSV -> bases processadas.
+"""Roda o projeto inteiro: originais -> CSV -> bases processadas -> painel.
 
     python main.py
 """
@@ -12,6 +12,8 @@ import converter_ibge
 import converter_outros
 import montar_base_parana
 import montar_base_telemaco
+import dados_dashboard
+import gerar_dashboard
 
 if __name__ == "__main__":
     converter_cape.main()
@@ -19,3 +21,5 @@ if __name__ == "__main__":
     converter_outros.main()
     montar_base_parana.main()
     montar_base_telemaco.main()
+    dados_dashboard.main()
+    gerar_dashboard.main()
