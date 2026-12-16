@@ -4,3 +4,7 @@ pyogrio
 pdfplumber
 openpyxl
 xlrd
+scipy
+statsmodels
+matplotlib
+jupyter
