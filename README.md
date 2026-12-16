@@ -42,6 +42,7 @@ ou, no Windows, `conda install -c conda-forge poppler`).
 | # | Notebook | Pergunta | Principal resultado |
 |---|---|---|---|
 | 01 | [Série temporal](notebooks/01_serie_temporal.ipynb) | Como evoluíram mortes e crimes em Telêmaco e na 22ª AISP? Há tendência e sazonalidade? | Mortes violentas em picos (até 2,6× o Paraná em 2018–2022) e no nível do estado em 2023–2025; roubos −88% e furtos −49% na região; lesão corporal em alta (+16%) |
+| 02 | [Comparação com cidades semelhantes](notebooks/02_comparacao_cidades_semelhantes.ipynb) | Telêmaco tem mais mortes do que o esperado para o seu perfil? | Sim: 1,8× o Paraná e as cidades gêmeas, 2,0× as de mesmo porte (2021–2025); a renda não explica; a violência é regional (22ª AISP) |
 
 ## Bases processadas (`dados/processados/`)
 
