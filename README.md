@@ -5,6 +5,42 @@ Análise de dados públicos de segurança em dois níveis:
 - **Paraná** — 399 municípios, 2018–2025: mortes violentas, crimes por AISP, população, Censo 2022, PIB e IPDM.
 - **Telêmaco Borba** — 141 setores censitários: perfil do Censo 2022, equipamentos urbanos e vias (OpenStreetMap).
 
+## Perguntas do projeto
+
+**Pergunta principal:** como evoluíram as mortes violentas e os crimes em Telêmaco Borba e na sua região (22ª AISP),
+como o município se posiciona frente ao Paraná e a cidades semelhantes, e o que está associado às taxas mais altas?
+
+| # | Pergunta | Situação | Onde |
+|---|---|---|---|
+| 1 | Como homicídios, roubos e furtos evoluíram nos últimos anos? | ✅ Respondida | [01](notebooks/01_serie_temporal.ipynb) |
+| 2 | Existe sazonalidade? | ✅ Respondida | [01](notebooks/01_serie_temporal.ipynb) |
+| 3 | Existem diferenças por mês ou dia da semana? | ◐ Parcial: por mês sim; por dia da semana não há dado público | [01](notebooks/01_serie_temporal.ipynb) |
+| 4 | Existem regiões **dentro da cidade** com mais ocorrências? | ❌ Em aberto | — |
+| 5 | Há relação com densidade, comércio, renda, escolas, bares, saneamento? | ◐ Parcial: entre municípios sim; dentro da cidade não | [04](notebooks/04_modelo_explicativo.ipynb) |
+| 6 | Há relação com a expansão urbana? | ❌ Em aberto | — |
+| 7 | Como Telêmaco Borba se compara a municípios semelhantes? | ✅ Respondida | [02](notebooks/02_comparacao_cidades_semelhantes.ipynb), [04](notebooks/04_modelo_explicativo.ipynb) |
+| 8 | Existem concentrações espaciais (Moran, LISA, Gi\*)? | ◐ Parcial: no Paraná sim; dentro da cidade não | [03](notebooks/03_concentracao_espacial.ipynb) |
+| 9 | Quais tipos de crime andam juntos? | ✅ Respondida | painel |
+| 10 | Qual o perfil das vítimas (sexo)? E dos autores? | ◐ Parcial: vítimas por sexo sim (Sinesp); autores não há dado público | painel |
+
+### Perguntas em aberto: falta de transparência dos dados
+
+As perguntas 4, 5, 8 e 10 (dentro da cidade e perfil dos autores) e a 3 (dia da semana) ficam em aberto porque
+**os órgãos responsáveis não publicam os dados necessários**:
+
+- **SESP-PR / CAPE** publica furtos, roubos, ameaças e lesões apenas somados por AISP (em Telêmaco, 10 municípios
+  juntos), mortes violentas apenas por município e mês, e nenhum crime por bairro, setor censitário, endereço,
+  dia da semana ou horário. Curitiba é a única cidade com dados por bairro (só mortes).
+- **Sinesp / MJSP** publica vítimas por sexo e faixa etária por município, mas nada sobre os autores.
+- Sem ocorrências por local, não há mapa de calor, LISA ou Gi\* dentro de Telêmaco Borba, nem como cruzar os crimes
+  com a base de setores e equipamentos urbanos que já está pronta (`telemaco_setores_indicadores.csv`).
+
+A pergunta 6 depende da base do MapBiomas por município, ainda não incorporada.
+
+**Caminho para responder:** pedido pela Lei de Acesso à Informação (Lei 12.527/2011) à SESP-PR, pedindo as
+ocorrências de Telêmaco Borba por bairro, natureza, mês, dia da semana e horário, com perfil anonimizado de vítimas e
+autores.
+
 ## Estrutura
 
 ```
