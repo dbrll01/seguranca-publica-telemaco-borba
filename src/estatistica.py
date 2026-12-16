@@ -31,3 +31,13 @@ def forca_sazonal(sazonal, residuo):
     """Força da sazonalidade (Hyndman & Athanasopoulos): 0 = nenhuma, 1 = toda a variação é sazonal.
     Acima de ~0,4 a sazonalidade é relevante."""
     return max(0.0, 1 - np.var(residuo) / np.var(np.asarray(sazonal) + np.asarray(residuo)))
+
+
+def bayes_empirico(eventos, pessoas_ano, por=1e5):
+    """Suavização bayesiana empírica global (Marshall, 1991): aproxima da média geral as taxas de
+    populações pequenas, que oscilam muito por acaso. Retorna a taxa suavizada por `por` habitantes."""
+    r = eventos / pessoas_ano
+    m = eventos.sum() / pessoas_ano.sum()
+    s2 = (pessoas_ano * (r - m) ** 2).sum() / pessoas_ano.sum() - m / pessoas_ano.mean()
+    peso = s2 / (s2 + m / pessoas_ano)
+    return (m + peso * (r - m)) * por
