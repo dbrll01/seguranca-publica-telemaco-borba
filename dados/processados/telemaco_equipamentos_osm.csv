@@ -1,0 +1,416 @@
+categoria,osm_id,nome,lat,lon
+postos_combustivel,node/2110343047,Posto Desativado,-24.3037068,-50.6154154
+comercio,node/2657522762,Supermercado Kibaratão,-24.3358221,-50.6155464
+transporte,node/3195538442,Harmonia,-24.308541,-50.6105307
+transporte,node/3195538445,Harmonia,-24.308481,-50.6106412
+postos_combustivel,node/3430110600,Posto Catedral,-24.3304557,-50.6214082
+comercio,node/3430123799,Só tintas,-24.3261877,-50.6172702
+bares_restaurantes,node/3430125223,Restaurante Bom Gosto Self Service,-24.3265825,-50.6165045
+comercio,node/3430127825,Barigui Concessionario Volkswagen,-24.3339332,-50.6258097
+postos_combustivel,node/3430143787,Posto Rota 400,-24.3266597,-50.6265415
+postos_combustivel,node/3430143790,Posto Vitoria,-24.3275717,-50.6347266
+bares_restaurantes,node/3430170279,Pizzaria Torre,-24.3284733,-50.6164214
+bares_restaurantes,node/3430170280,"Panificadora, Restaurante e Lanchonete Tec´s",-24.3286291,-50.6159639
+comercio,node/3430170284,Supermercado Central,-24.3321686,-50.6238813
+comercio,node/3430170290,Honda,-24.3343017,-50.6254329
+bancos_caixas,node/3430172893,Banco do Brasil,-24.3244059,-50.6218986
+comercio,node/3430172894,Supermercado Verona 1,-24.3245779,-50.6214788
+bancos_caixas,node/3430172895,Itaú,-24.3231889,-50.6206058
+bancos_caixas,node/3430172896,Caixa Econômica Federal,-24.3245059,-50.6170037
+bancos_caixas,node/3430172897,Sicoob,-24.3249319,-50.6172985
+bancos_caixas,node/3430172898,Sicredi,-24.3242796,-50.617525
+saude,node/3430755779,Farmácia Saúde,-24.3263268,-50.6165967
+saude,node/3430755780,HiperFarma,-24.3268277,-50.616466
+saude,node/3430755782,Droga Raia,-24.3295404,-50.6157481
+policia,node/3430758696,Carceragem Policia Civil,-24.3320361,-50.6176278
+bares_restaurantes,node/3430758702,Pastelaria Agua na Boca,-24.3255424,-50.6226448
+comercio,node/3430758708,,-24.3309529,-50.6204758
+escolas,node/3430758709,Escola de Ingles FISK,-24.3229744,-50.6175939
+comercio,node/3430758710,Panificadora e Lanchonete Kituti´s,-24.3220867,-50.6180485
+saude,node/3430758711,Farmácia Fleming,-24.3276278,-50.6248932
+escolas,node/3430760417,Dom Bosco,-24.3349431,-50.6403953
+policia,node/3431617019,Delegacia de Policia Civil,-24.3325278,-50.6358093
+templos,node/3431617024,Igreja Catolica Bairro Bandeirantes,-24.3330747,-50.6519711
+comercio,node/3431962037,,-24.3331653,-50.6524157
+bares_restaurantes,node/3433959640,Churrascaria Dal Col,-24.3289394,-50.6247666
+comercio,node/3433989467,Panificadora e Lanchonete Pão de Açucar,-24.3353875,-50.6247713
+saude,node/3441429880,Clinica de Especialidades Pro Saude,-24.3300053,-50.6155569
+comercio,node/3441429894,Fotocopias e material de escritorio,-24.3298679,-50.6164377
+comercio,node/3441429895,Material Eletrico Eletrotrafo,-24.3293498,-50.6158049
+comercio,node/3441429896,Zanata Ferramentas e Ferragens,-24.3287838,-50.6159299
+comercio,node/3441429897,Agotani loja de roupas,-24.3289328,-50.6158937
+saude,node/3441429898,Clínica de Especialidades,-24.3264514,-50.6165329
+saude,node/3441429899,Clinica Bem Estar,-24.3269437,-50.6176312
+saude,node/3441429915,,-24.3277379,-50.6215894
+comercio,node/3441433798,Mercadomoveis,-24.3277516,-50.6249679
+comercio,node/3441437793,Casas Bahia,-24.3240988,-50.6209003
+bares_restaurantes,node/3445827481,Ponto Quente,-24.3313361,-50.6257635
+comercio,node/3445834528,Oficina Mecanica,-24.3307715,-50.6255261
+comercio,node/3445838566,Auto Peças,-24.3290698,-50.6232039
+bares_restaurantes,node/3445838567,Restaurante Bom Sabor,-24.3277317,-50.6222008
+saude,node/3445838600,Drogamais,-24.3281264,-50.6217675
+comercio,node/3445851512,,-24.3334947,-50.6247811
+saude,node/3447112350,Farmácias Nissei,-24.3253433,-50.6228282
+bancos_caixas,node/3447112351,Bradesco,-24.3254092,-50.6229154
+comercio,node/3744338177,Venda de Veiculos,-24.3300743,-50.6189882
+saude,node/3744343925,Duo Clin,-24.3263071,-50.6173702
+saude,node/3744343926,Clinica Moura,-24.3268925,-50.6180502
+saude,node/3744343927,Sim Clinica de Imagens,-24.3264843,-50.6180877
+saude,node/3744344521,Clinimed,-24.3259242,-50.6172019
+saude,node/3744344522,Clinica Marcelo Ekerman,-24.3240994,-50.6173245
+saude,node/3744345004,,-24.3262766,-50.6163148
+comercio,node/3744346252,,-24.3298485,-50.6182326
+comercio,node/3744348925,Picoli,-24.3257755,-50.6282479
+comercio,node/3744353289,,-24.3298228,-50.6179871
+templos,node/3844538835,Igreja Adventista do Sétimo Dia,-24.32958,-50.6152721
+bares_restaurantes,node/3844538836,Bar do Tatu,-24.3300885,-50.6139131
+bares_restaurantes,node/3844538838,Lanchonete Ponto Azul,-24.3261055,-50.6167151
+saude,node/3844538843,Ridan Analises Clinicas,-24.3244715,-50.617453
+comercio,node/3897067026,Oficina Diesel Carraro,-24.3266008,-50.6424975
+comercio,node/4088635072,O Boticário,-24.3251471,-50.6222738
+comercio,node/4394789690,,-24.3344293,-50.6420618
+saude,node/4638349671,Med Prev,-24.3261243,-50.6172495
+comercio,node/4791936464,Lanches,-24.3260847,-50.6169217
+saude,node/4791936465,SIM Imagens,-24.3258923,-50.6165058
+saude,node/4791936466,COE,-24.3273508,-50.6173823
+transporte,node/5176857559,Telêmaco,-24.3187093,-50.61718
+transporte,node/5176857560,Telêmaco,-24.3186553,-50.6172945
+transporte,node/5232612452,Wolff Klabin,-24.3295805,-50.6172129
+transporte,node/5232612453,Wolff Klabin,-24.3297496,-50.617245
+transporte,node/5232612454,,-24.3297861,-50.61933
+transporte,node/5232612455,,-24.3299686,-50.6190897
+transporte,node/5232627570,,-24.3280324,-50.6163636
+comercio,node/5232627571,,-24.3280013,-50.6164677
+saude,node/5232627572,,-24.3281445,-50.6161141
+comercio,node/5232627573,,-24.3277625,-50.6162086
+bares_restaurantes,node/5232627574,Dog King,-24.322849,-50.6176136
+templos,node/5232627575,Igreja Presbiteriana,-24.3249436,-50.6169489
+comercio,node/6093068865,,-24.3289122,-50.6234169
+templos,node/6597573278,Igreja Assembléia de Deus Distrito 1,-24.3361591,-50.621192
+comercio,node/6597573279,,-24.3362618,-50.621294
+templos,node/6597573280,Igreja Congressão Cristã do Brasil,-24.3361591,-50.6221844
+templos,node/6597573281,RCC Sede,-24.3372297,-50.609229
+escolas,node/6597573282,UEPG Pólo Telêmaco Borba,-24.3385106,-50.6229858
+comercio,node/6597599913,Supermercado Triunfo,-24.3407236,-50.621423
+templos,node/6597599927,Igreja Evangélica O Brasil para Cristo,-24.331434,-50.6229553
+bares_restaurantes,node/6597732998,Esquina da Gula,-24.3272989,-50.6247361
+bares_restaurantes,node/6597732999,Bar do Jóia,-24.3275084,-50.6251008
+bares_restaurantes,node/6597733000,Gela Guela,-24.3283345,-50.625792
+bares_restaurantes,node/6597733001,Subway,-24.3255609,-50.6226924
+comercio,node/6597733003,Armarinhos Párana,-24.3263285,-50.6236551
+templos,node/6651099710,Igreja Evangelica do Projeto Salvacao,-24.3410994,-50.6209199
+lazer_pracas,node/6651191217,,-24.3314816,-50.6259939
+lazer_pracas,node/6651191218,,-24.3319454,-50.6258865
+lazer_pracas,node/6651191221,,-24.3328312,-50.6257583
+templos,node/6691698777,Igreja Adventista do Sétimo Dia,-24.3362542,-50.6196274
+templos,node/6701111038,Igreja Universal do Reino de Deus,-24.3276019,-50.6241304
+lazer_pracas,node/7563341622,,-24.3358709,-50.613618
+templos,node/8975620842,Igreja O Brasil para Cristo Jd. Bandeirantes,-24.3335278,-50.6585157
+saude,node/10645055291,,-24.3267836,-50.6174521
+saude,node/10645055292,,-24.3268128,-50.6168047
+comercio,node/10645055294,Kiko Multimarcas,-24.3298215,-50.6176724
+comercio,node/10645055295,Casa do Construtor,-24.3333813,-50.6246725
+bares_restaurantes,node/10645055296,Hamburguês,-24.3331304,-50.6243893
+comercio,node/10645055297,,-24.3332416,-50.6250812
+bares_restaurantes,node/10645109516,Tonel,-24.3351681,-50.6266424
+bares_restaurantes,node/10645109517,Dom do Má,-24.3305233,-50.6208691
+comercio,node/10645109518,,-24.3303298,-50.620348
+saude,node/10645109519,,-24.3301178,-50.6195916
+saude,node/10645109520,,-24.3302259,-50.6200661
+comercio,node/10645109523,Folha Verde Produtos Naturais,-24.3292433,-50.6158866
+saude,node/10645109525,,-24.3266043,-50.6169188
+saude,node/10645109526,Clinica Pupulim,-24.3277373,-50.6168053
+saude,node/10645109527,Droga Raia,-24.3279733,-50.6219532
+saude,node/10645109528,Morifarma,-24.327234,-50.6218271
+bares_restaurantes,node/10645109529,Picanha na Chapa,-24.3280185,-50.6218258
+bares_restaurantes,node/10645109530,,-24.3272034,-50.6223582
+comercio,node/10645109531,,-24.3273122,-50.622267
+comercio,node/10645109532,Casa do Estudante,-24.3268466,-50.6228397
+comercio,node/10645109533,,-24.3270385,-50.6225862
+comercio,node/10645109534,,-24.3271827,-50.6245791
+comercio,node/10645109535,,-24.3272108,-50.6248755
+comercio,node/10645109536,Monte Carlo,-24.3249764,-50.6221535
+comercio,node/10645109545,,-24.3266671,-50.625091
+comercio,node/10645109546,DPaschoal,-24.330158,-50.6393297
+comercio,node/10645109547,rodoponta,-24.3280937,-50.6352591
+comercio,node/10646578151,Casa dos Parafusos,-24.3279932,-50.6351399
+bares_restaurantes,node/10646578152,,-24.3282779,-50.6356804
+saude,node/10646578153,,-24.3283586,-50.635848
+comercio,node/10646578154,Toyota,-24.3288364,-50.6365749
+comercio,node/10646578155,Toyota,-24.3288095,-50.6366567
+comercio,node/10646578156,,-24.3289452,-50.6367653
+comercio,node/10646578157,Mangueiras Hidraulicas,-24.3290307,-50.636882
+comercio,node/10646578158,2 coelhos,-24.3286812,-50.6363617
+comercio,node/10646578159,Alfa Transportes,-24.3286177,-50.6362316
+comercio,node/10646578160,Ferramentas Kennedy,-24.3285236,-50.6361109
+comercio,node/10646578162,PneuCam,-24.3293301,-50.637452
+comercio,node/10646578163,Hidrauflex,-24.3298788,-50.6383183
+bares_restaurantes,node/10646578164,Restaurante do Luigi,-24.3301497,-50.6428796
+comercio,node/10646599511,Giga artigos para casa,-24.3269504,-50.6334132
+comercio,node/10646599514,,-24.3324287,-50.633307
+comercio,node/10646599515,,-24.3330295,-50.6314491
+templos,node/10646599516,Igreja Nossa Senhora de Aparecida,-24.3311332,-50.6335528
+comercio,node/10646599517,,-24.3309535,-50.6332865
+comercio,node/10646599518,,-24.3308776,-50.6331828
+saude,node/10646599522,,-24.3290496,-50.6297406
+comercio,node/10646599524,Caique,-24.3291189,-50.6272826
+comercio,node/10646599525,,-24.3290834,-50.6280648
+comercio,node/10646792918,,-24.3327765,-50.6244363
+saude,node/10702549043,Moria Farmacia e Manipulação,-24.3299195,-50.6245834
+postos_combustivel,node/13235082526,Posto Cruzeiro,-24.3351959,-50.6285146
+bares_restaurantes,node/13663603764,Pappi Reppi –Telêmaco Borba,-24.3241171,-50.6175597
+comercio,node/13663626495,Office Informática Telêmaco Borba,-24.3222166,-50.6184858
+postos_combustivel,node/13738040679,Fox,-24.3358242,-50.6238273
+comercio,node/13962882797,Wile Aquarismo,-24.3287891,-50.6302181
+comercio,node/13962882798,Wile Custom,-24.3288259,-50.6302655
+comercio,node/13962882799,Agência Shopee,-24.3288629,-50.6302108
+comercio,node/14001250631,Bonde Distribuidora de Bebidas,-24.319893,-50.6179929
+bares_restaurantes,node/14101513182,Restaurante Estação Express - Telêmaco Borba,-24.3303522,-50.6270711
+bares_restaurantes,node/14101534366,Restaurante Estação Express - Telêmaco Borba,-24.3302935,-50.6270375
+saude,node/14156335655,Panvel,-24.3243469,-50.6213658
+escolas,node/14335122532,Escola Municipal Presidente Castelo Branco,-24.3202769,-50.6590746
+escolas,node/14335122533,Colégio Estadual Gregório Teixeira,-24.3205042,-50.6590987
+escolas,node/14335134905,Escola Municipal Dom Pedro I,-24.3249995,-50.6313594
+escolas,node/14335134906,Escola Estadual Padre José de Anchieta,-24.3251706,-50.6311797
+escolas,node/14337400894,Colégio Estadual São Francisco de Assis,-24.3438706,-50.6078552
+lazer_pracas,way/223580724,,-24.3243244,-50.6283938
+lazer_pracas,way/223582768,,-24.3373853,-50.6162412
+lazer_pracas,way/223583515,,-24.3312428,-50.622511
+lazer_pracas,way/223583516,,-24.330506,-50.6211209
+lazer_pracas,way/223583869,Praça dos Pinheiros,-24.3323403,-50.6095023
+lazer_pracas,way/223585060,,-24.3347325,-50.6207656
+lazer_pracas,way/223585805,,-24.32967,-50.6160244
+lazer_pracas,way/223588228,Praça Casa da Cultura,-24.3325162,-50.6258524
+lazer_pracas,way/223589603,Praça 29 de Março,-24.3356215,-50.6273399
+lazer_pracas,way/223592253,,-24.3337877,-50.6234808
+lazer_pracas,way/223594362,,-24.3287255,-50.6230421
+lazer_pracas,way/223594671,,-24.3401746,-50.622061
+lazer_pracas,way/223604843,,-24.347439,-50.6127741
+lazer_pracas,way/223609205,Praça Sete de Setembro,-24.3361963,-50.6241764
+lazer_pracas,way/223766233,,-24.3255374,-50.6152904
+lazer_pracas,way/223766977,Praça Paulo P. Harris,-24.3259245,-50.6170362
+lazer_pracas,way/223937906,,-24.3277543,-50.6219516
+lazer_pracas,way/223938414,,-24.3365965,-50.6259994
+lazer_pracas,way/223938537,,-24.3365533,-50.6248398
+lazer_pracas,way/223938538,Praça 31 de Março,-24.3369122,-50.6239752
+lazer_pracas,way/223938616,Praça Manoel Gerônimo da Silva,-24.3364248,-50.6212476
+lazer_pracas,way/223938910,,-24.3160636,-50.6183067
+lazer_pracas,way/223939138,,-24.3191093,-50.620239
+lazer_pracas,way/223939544,Concha Acústica,-24.3273753,-50.6270954
+lazer_pracas,way/223939645,Praça Pedro Cortez,-24.3346066,-50.6191895
+lazer_pracas,way/223939812,Praça 15 de Novembro,-24.3377792,-50.623882
+lazer_pracas,way/223939814,Praça 19 de Dezembro,-24.3371835,-50.6232373
+lazer_pracas,way/223939815,Praça 13 de Maio,-24.3376685,-50.6245787
+lazer_pracas,way/223940093,,-24.3427138,-50.6186289
+lazer_pracas,way/223940096,,-24.3423307,-50.6190489
+lazer_pracas,way/223940215,,-24.3307445,-50.6312464
+escolas,way/223982760,Escola Municipal São Silvestre,-24.3121546,-50.6456335
+lazer_pracas,way/223987365,,-24.3186416,-50.6408311
+escolas,way/223987368,Colégio Estadual Cívico-Militar Jardim Alegre,-24.3215609,-50.6396435
+escolas,way/223990150,Colégio Estadual Cívico-Militar São Pedro,-24.3251903,-50.6418121
+lazer_pracas,way/223994975,,-24.3220702,-50.6354947
+lazer_pracas,way/224247082,,-24.3801675,-50.6703026
+lazer_pracas,way/224251135,,-24.3342027,-50.6586457
+escolas,way/224251136,Colégio Estadual Professor Custódio Netto,-24.3324815,-50.6586808
+lazer_pracas,way/224251137,,-24.332475,-50.6588289
+transporte,way/224256878,,-24.3299089,-50.6265605
+lazer_pracas,way/224260050,,-24.338628,-50.6121611
+lazer_pracas,way/224260051,Praça Lions Club,-24.3365462,-50.6126757
+lazer_pracas,way/224260052,Praça Lauro Neves,-24.3359148,-50.615261
+lazer_pracas,way/224260053,,-24.3365466,-50.613554
+bares_restaurantes,way/271660928,,-24.3299387,-50.6455861
+postos_combustivel,way/271661002,,-24.3266599,-50.6265394
+escolas,way/335989772,Colegio Estadual Wolff Klabin,-24.3291049,-50.6164634
+policia,way/336082478,26º Batalhão de Policia Militar do Paraná,-24.3323855,-50.6502223
+escolas,way/336082480,Colegio Monte Alegre,-24.3351832,-50.6428112
+escolas,way/336356390,SESI SENAI,-24.3312517,-50.6215459
+escolas,way/337045584,Escola Municipal Leopoldo Mercer,-24.3306094,-50.6143779
+lazer_pracas,way/337045586,Clube Atletico Monte Alegre - CAMA,-24.3278557,-50.6206675
+templos,way/365982186,Igreja Matriz - Paróquia de Nossa Senhora de Fátima,-24.3298365,-50.6204867
+lazer_pracas,way/370743766,Campo de Futebol do Conjunto Tibagi,-24.3337859,-50.6136101
+templos,way/372245292,,-24.2975818,-50.602131
+escolas,way/372245501,Colégio Estadual Manoel Ribas,-24.299115,-50.6035157
+lazer_pracas,way/375256318,,-24.3262541,-50.6274549
+templos,way/375262638,Centro de Formação Cristã Padre Egidio,-24.3571234,-50.6067645
+lazer_pracas,way/381212619,,-24.3052951,-50.6528085
+lazer_pracas,way/381213236,,-24.3364748,-50.6307517
+escolas,way/381214261,Colegio Estadual Cívico-Militar Presidente Vargas,-24.3388941,-50.622025
+templos,way/381215124,,-24.3419132,-50.6201381
+lazer_pracas,way/381215125,,-24.3328179,-50.6085032
+templos,way/381216021,Igreja Congregação Cristã,-24.3281619,-50.6169999
+postos_combustivel,way/381250205,TRR Vitoria,-24.3852691,-50.6786608
+lazer_pracas,way/381552064,,-24.3340228,-50.6467189
+comercio,way/381552263,Recapadora do Chico,-24.3326877,-50.6483777
+comercio,way/381554138,Stock Supermercados,-24.3294906,-50.6445985
+postos_combustivel,way/381554139,Posto Vitoria,-24.3274925,-50.6348021
+lazer_pracas,way/381554142,Praça Doutor Horácio Klabin,-24.3302614,-50.6224692
+escolas,way/382660808,CAIC,-24.3440575,-50.608063
+lazer_pracas,way/385256327,AABB Associação Atletica do Banco do Brasil,-24.3418374,-50.6195555
+lazer_pracas,way/385256459,,-24.3495372,-50.6140093
+saude,way/385256605,Hospital Regional de Telêmaco Borba,-24.335745,-50.6472983
+postos_combustivel,way/385277704,Posto do Papel,-24.3296763,-50.6276493
+transporte,way/385277887,Terminal Rodoviario de Telêmaco Borba,-24.329816,-50.626563
+lazer_pracas,way/406820717,,-24.3319913,-50.6094601
+saude,way/406821089,Hospital Dr Feitosa,-24.3255816,-50.6165577
+saude,way/409801055,PAM - Pronto Atendimento,-24.3346832,-50.6499216
+comercio,way/412783277,Supermecado Talevi,-24.334915,-50.6279332
+escolas,way/430860581,SESI,-24.3341515,-50.6213837
+lazer_pracas,way/430861833,,-24.3345023,-50.6176764
+lazer_pracas,way/430862172,,-24.3347878,-50.6144331
+templos,way/431041711,,-24.3295064,-50.6189518
+escolas,way/431041715,,-24.3295647,-50.6199968
+lazer_pracas,way/431041725,,-24.3275122,-50.6199522
+lazer_pracas,way/431042992,,-24.329203,-50.6163125
+saude,way/431043514,Unidade Basica de Saude,-24.3335991,-50.6128803
+saude,way/431044274,Posto de Saude Municipal,-24.339036,-50.6238248
+bares_restaurantes,way/432380846,,-24.3788303,-50.668107
+lazer_pracas,way/432380847,,-24.3776921,-50.6679388
+comercio,way/435506466,Oficina Mecânica RTA,-24.3324529,-50.6241812
+templos,way/435817898,,-24.3804234,-50.6677683
+escolas,way/435817901,,-24.3826674,-50.6649288
+escolas,way/436606759,UEPG Pólo Telêmaco Borba,-24.3386884,-50.6232514
+transporte,way/533609909,Bonde Aéreo Telêmaco,-24.3187589,-50.6172888
+transporte,way/533643136,Bonde Aéreo Harmonia,-24.3084943,-50.6105277
+templos,way/546787244,Igreja Batista Betel - CBA,-24.3209506,-50.6345379
+templos,way/546787453,Igreja Batista Betel - SEDE,-24.3284581,-50.6236344
+comercio,way/546787967,Verona Supermercados,-24.3285883,-50.6188967
+comercio,way/546788615,Mercado Luan,-24.3235939,-50.6485711
+lazer_pracas,way/619697161,,-24.2998645,-50.6100023
+templos,way/619915733,,-24.345321,-50.6058087
+lazer_pracas,way/649195699,,-24.3320482,-50.6341391
+lazer_pracas,way/649195700,,-24.3322747,-50.6339304
+escolas,way/649195702,Colégio Estadual Cívico-Militar Doutor Marcelino Nogueira,-24.3318782,-50.6325796
+lazer_pracas,way/671071213,,-24.2249243,-50.544271
+lazer_pracas,way/671071214,,-24.2251956,-50.5451379
+lazer_pracas,way/674145381,,-24.3346627,-50.6395627
+lazer_pracas,way/674476616,,-24.3516465,-50.6588769
+lazer_pracas,way/693640281,Parque das Crianças,-24.3346305,-50.6196228
+lazer_pracas,way/693640282,Academia ao Ar Livre,-24.3349213,-50.6183395
+lazer_pracas,way/693640283,Academia ao Ar Livre,-24.336656,-50.621263
+lazer_pracas,way/693640286,,-24.3348977,-50.6193574
+lazer_pracas,way/693640290,,-24.33025,-50.6229206
+lazer_pracas,way/693640302,Estátua Homem de Pedra,-24.330183,-50.6222373
+lazer_pracas,way/693640303,Homenagem Doutor Horácio Klabin,-24.3298775,-50.6220428
+lazer_pracas,way/693640309,Academia ao Ar Livre,-24.3298719,-50.6225197
+lazer_pracas,way/693640311,,-24.3300879,-50.6228116
+lazer_pracas,way/693640312,,-24.3303521,-50.6231319
+lazer_pracas,way/693640315,,-24.3302897,-50.6224304
+lazer_pracas,way/693640316,,-24.3299966,-50.6221233
+lazer_pracas,way/693640317,,-24.332848,-50.6257331
+lazer_pracas,way/693640318,Academia ao Ar Livre,-24.3315678,-50.6259734
+lazer_pracas,way/693640319,,-24.3319271,-50.6258964
+escolas,way/693640321,,-24.339019,-50.6241593
+lazer_pracas,way/693640322,Praça da Luba,-24.3391234,-50.6243867
+lazer_pracas,way/693640323,,-24.3391059,-50.6244499
+lazer_pracas,way/693640324,,-24.3392093,-50.6245326
+lazer_pracas,way/693640325,Academia ao Ar Livre,-24.3391085,-50.6246613
+lazer_pracas,way/693640326,,-24.339377,-50.6242627
+lazer_pracas,way/693640327,,-24.3392439,-50.6239193
+comercio,way/693808717,,-24.3318364,-50.6215828
+lazer_pracas,way/693808723,,-24.3385479,-50.6221637
+lazer_pracas,way/693808724,,-24.338873,-50.6225516
+lazer_pracas,way/693808725,,-24.338798,-50.6218317
+lazer_pracas,way/693808729,Praça 7 de Setembro,-24.3362031,-50.6241778
+lazer_pracas,way/696388242,Praça da Biblia,-24.3211825,-50.6184023
+templos,way/702556307,Igreja Católica São Geraldo,-24.3420604,-50.6199504
+lazer_pracas,way/702556308,,-24.3385721,-50.6121454
+lazer_pracas,way/702556309,,-24.3384685,-50.6119427
+lazer_pracas,way/702556310,,-24.3318476,-50.6106535
+lazer_pracas,way/707834333,Associação dos Aposentados de Telêmaco Borba,-24.3373339,-50.6212916
+lazer_pracas,way/707834334,Praça Bona Vila,-24.3384038,-50.6200677
+lazer_pracas,way/707834336,Praça do Kroll,-24.3466721,-50.6179265
+lazer_pracas,way/707834338,Praça do Garimpeiro,-24.3466549,-50.6145964
+lazer_pracas,way/707834340,,-24.3468211,-50.6142269
+lazer_pracas,way/707834341,,-24.3466749,-50.6145612
+lazer_pracas,way/707834342,,-24.3463617,-50.6150584
+lazer_pracas,way/707834343,,-24.3465572,-50.6151498
+lazer_pracas,way/707834344,,-24.3279388,-50.6208495
+templos,way/711795100,Igreja Assembléia de Deus,-24.3360884,-50.6212879
+templos,way/711795101,Igreja Congressão Cristã do Brasil,-24.3360797,-50.6222418
+templos,way/711795103,Igreja Projeto da Salvação,-24.3411489,-50.6209309
+templos,way/711795105,Igreja Ortodoxa Ucraniana,-24.3337077,-50.6297923
+lazer_pracas,way/711795107,Praça dos Polacos,-24.3337377,-50.6300926
+templos,way/711795113,Igreja Embaixadores de Cristo,-24.3318356,-50.6300133
+lazer_pracas,way/711795114,,-24.3316654,-50.6296498
+comercio,way/711795115,Supermecados BOX,-24.3333388,-50.6323242
+templos,way/711795117,Igreja Adventista,-24.3342637,-50.6227943
+lazer_pracas,way/711795118,Praça da Socomin,-24.3321867,-50.6341575
+lazer_pracas,way/711795119,,-24.3324092,-50.633812
+lazer_pracas,way/711795120,,-24.3321263,-50.634523
+lazer_pracas,way/711795121,,-24.3323543,-50.6351353
+templos,way/711795122,Igreja Brasil para Cristo,-24.3325812,-50.6360758
+escolas,way/711795123,Universidade de Ensino Superior Unicesumar,-24.3340403,-50.6380094
+lazer_pracas,way/711795125,,-24.3356747,-50.6136671
+lazer_pracas,way/711795127,,-24.3354178,-50.6136946
+lazer_pracas,way/711795128,Praça de Bairro,-24.3355224,-50.613686
+templos,way/711795137,Igreja Adventista do Sétimo Dia,-24.3363356,-50.6196185
+templos,way/711795138,Igreja Adventista do Sétimo Dia,-24.3295457,-50.6152371
+lazer_pracas,way/711795139,,-24.3383557,-50.6203088
+templos,way/711795141,Igreja Comunidade Alcance,-24.3374914,-50.620743
+comercio,way/712734044,,-24.3277305,-50.6249123
+saude,way/712734045,Farmácia Fleming,-24.3276761,-50.624768
+bares_restaurantes,way/712734047,Bar do Jóia,-24.3274591,-50.6251453
+templos,way/712734048,Igreja Universal do Reino de Deus,-24.3274672,-50.6240886
+lazer_pracas,way/712734049,,-24.3262518,-50.6270538
+lazer_pracas,way/712734050,,-24.3264485,-50.6270383
+comercio,way/712734064,,-24.3286576,-50.6264654
+templos,way/712734069,Igreja do 4º Evangelho Quadrangular,-24.3321329,-50.6249774
+lazer_pracas,way/712734070,,-24.3362227,-50.6251436
+lazer_pracas,way/712957695,,-24.305597,-50.5964684
+lazer_pracas,way/712957697,,-24.3052309,-50.5967067
+lazer_pracas,way/712957698,,-24.3052975,-50.5968922
+lazer_pracas,way/712957699,,-24.3049327,-50.5970021
+lazer_pracas,way/712957700,,-24.3049862,-50.5971469
+lazer_pracas,way/712957709,,-24.3042623,-50.5982141
+lazer_pracas,way/720805082,,-24.364655,-50.6591948
+lazer_pracas,way/722090354,Centro comunitario Marinha,-24.3207327,-50.6126936
+lazer_pracas,way/722090355,Quadra de areia,-24.3211556,-50.6128833
+lazer_pracas,way/722090356,Quadra de espotes,-24.3216408,-50.6125078
+lazer_pracas,way/722090358,,-24.3212338,-50.6120009
+policia,way/800760163,Posto Policial Rodoviário,-24.3865863,-50.6802747
+lazer_pracas,way/808835446,,-24.3432833,-50.6041083
+lazer_pracas,way/808835447,,-24.3462489,-50.6095449
+lazer_pracas,way/808840739,,-24.3433798,-50.6090114
+escolas,way/834115494,IFPR,-24.3375366,-50.6576103
+saude,way/1143439805,Hospital Moura,-24.3339144,-50.6370245
+comercio,way/1143439807,Pernambucanas,-24.3248217,-50.6217987
+comercio,way/1143439808,Karisma,-24.3246434,-50.6222977
+lazer_pracas,way/1148003197,,-24.3320188,-50.6083269
+escolas,way/1148003200,Escola Ideal,-24.3349813,-50.6083455
+lazer_pracas,way/1148003201,,-24.3342763,-50.6045491
+saude,way/1148003203,Unidade Basica de Saude,-24.3350892,-50.6038992
+templos,way/1148003204,Igreja Catolica,-24.3354488,-50.6037891
+lazer_pracas,way/1148003205,,-24.3304355,-50.6143878
+lazer_pracas,way/1148572310,,-24.3500015,-50.658358
+bares_restaurantes,way/1149186374,,-24.3297764,-50.6605957
+saude,way/1149252607,,-24.3300275,-50.6155679
+escolas,way/1150503817,,-24.3292588,-50.6166293
+bares_restaurantes,way/1150503834,,-24.328842,-50.6167672
+lazer_pracas,way/1150503835,,-24.3291003,-50.6198043
+comercio,way/1150503843,,-24.3286738,-50.6250268
+bares_restaurantes,way/1150503894,,-24.3285974,-50.6159477
+bares_restaurantes,way/1150505091,Açai,-24.3298887,-50.6163464
+bares_restaurantes,way/1150505092,,-24.3298675,-50.6164131
+comercio,way/1150505101,Plastipel,-24.3305408,-50.6184265
+saude,way/1150505104,,-24.3314099,-50.6182813
+bares_restaurantes,way/1150516856,Texas Food,-24.3323895,-50.626655
+comercio,way/1150516857,Carangos Som Automotivo,-24.3325579,-50.6266346
+comercio,way/1150516860,Hangar Som Automotivo,-24.3304374,-50.6253717
+templos,way/1150516861,Bola de Neve,-24.3299724,-50.6248767
+lazer_pracas,way/1150539514,,-24.3376788,-50.6348344
+lazer_pracas,way/1155816336,Centro de Eventos de Telêmaco Borba,-24.3406675,-50.6581228
+postos_combustivel,way/1377938696,RodOil,-24.3294453,-50.643018
+postos_combustivel,way/1377942567,Posto Guapo,-24.3335941,-50.6368672
+postos_combustivel,way/1377942569,Posto Rota 400,-24.3331098,-50.626359
+postos_combustivel,way/1377942570,BR,-24.3315967,-50.6267513
+postos_combustivel,way/1377945266,Shell,-24.3339679,-50.6251917
+comercio,way/1377945268,Brasil Gás,-24.3369374,-50.6229488
+comercio,way/1377945269,Rotisserie do Luizão,-24.3371271,-50.6227923
+escolas,way/1573679584,Escola Estadual Bela Vista,-24.3165208,-50.6175563
+escolas,way/1573680841,Escola Estadual Bom Jesus,-24.3242668,-50.6234145
+escolas,way/1573681980,CEEBJA Profesora Ronilce Aparecida Gallo Mainardes,-24.3308171,-50.6137255
+escolas,way/1573836761,,-24.3204404,-50.6590563
+escolas,way/1573837129,,-24.3251216,-50.6312195
+escolas,way/1573837635,Escola Estadual Doutor Luiz Vieira,-24.3190322,-50.6481328
+escolas,way/1574050637,Colégio Estadual Cívico-Militar Professora Maria Aparecida Militão de Souza Pereira,-24.3173251,-50.6296509
+escolas,way/1574050906,Escola Estadual Nossa Senhora  de Fátima,-24.3391849,-50.6113996

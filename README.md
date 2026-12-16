@@ -1,0 +1,93 @@
+# Segurança Pública — Paraná e Telêmaco Borba
+
+Análise de dados públicos de segurança em dois níveis:
+
+- **Paraná** — 399 municípios, 2018–2025: mortes violentas, crimes por AISP, população, Censo 2022, PIB e IPDM.
+- **Telêmaco Borba** — 141 setores censitários: perfil do Censo 2022, equipamentos urbanos e vias (OpenStreetMap).
+
+## Estrutura
+
+```
+├── main.py                 roda tudo: originais -> csv -> processados
+├── requirements.txt
+├── src/
+│   ├── config.py           caminhos
+│   ├── utils.py            funções auxiliares
+│   ├── converter_cape.py   PDFs da CAPE/SESP-PR -> CSV
+│   ├── converter_ibge.py   planilhas, zips, txt e malhas do IBGE -> CSV
+│   ├── converter_outros.py Ipardes (IPDM) e OpenStreetMap -> CSV
+│   ├── indicadores_censo.py      indicadores do Censo (iguais para município e setor)
+│   ├── montar_base_parana.py     bases do Paraná
+│   └── montar_base_telemaco.py   base de Telêmaco Borba
+└── dados/
+    ├── originais/          arquivos como baixados das fontes (só renomeados)
+    ├── csv/                cada original convertido para CSV, sem tratamento
+    └── processados/        bases integradas, prontas para análise
+```
+
+## Como rodar
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+Precisa também do `pdftotext` (pacote **poppler**: `apt install poppler-utils`, `brew install poppler`
+ou, no Windows, `conda install -c conda-forge poppler`).
+
+## Bases processadas (`dados/processados/`)
+
+| Arquivo | Unidade | Conteúdo |
+|---|---|---|
+| `parana_painel_municipios_2018_2025.csv` | município × ano | população, homicídios, feminicídio, latrocínio, lesão seguida de morte, MVI, taxas por 100 mil, PIB, IPDM |
+| `parana_municipios_indicadores.csv` | município | taxa de MVI 2025 e média 2021–2025, indicadores do Censo 2022, PIB per capita 2023, IPDM 2022, geometria |
+| `aisp_indicadores_mensal_2017_2025.csv` | AISP × mês | 21 indicadores da CAPE (furtos, roubos, ameaça, lesão corporal, drogas, local do crime...) |
+| `telemaco_setores_indicadores.csv` | setor censitário | indicadores do Censo 2022, contagem de equipamentos, km de vias, distância até a polícia, geometria |
+| `telemaco_equipamentos_osm.csv` | ponto | escolas, saúde, comércio, bares, lazer, templos, polícia, transporte, postos, bancos |
+
+Chaves: `cd_mun` (código IBGE) liga município ↔ AISP; `CD_SETOR` liga setor ↔ município.
+Geometrias estão em texto WKT na coluna `geometria_wkt`:
+
+```python
+import geopandas as gpd, pandas as pd
+df = pd.read_csv("dados/processados/parana_municipios_indicadores.csv", dtype={"cd_mun": str})
+gdf = gpd.GeoDataFrame(df, geometry=gpd.GeoSeries.from_wkt(df.geometria_wkt), crs=4674)
+```
+
+## Definições
+
+- **homicidios** inclui feminicídio em todos os anos (em 2025 a CAPE publicou separado; os dois foram somados).
+- **mvi** (mortes violentas intencionais) = homicídios + latrocínio + lesão corporal seguida de morte.
+- **Taxas** por 100 mil habitantes, com população do IBGE. 2022 = Censo; **2023 = interpolada** entre 2022 e 2024
+  (o IBGE não publicou estimativa municipal para 2023) — ver `populacao_fonte`.
+- **taxa_mvi_100mil_2021_2025** = média anual do período. Prefira esta para comparar municípios pequenos.
+- Indicadores do Censo: % 15–29 anos, % homens 15–29, % 60+, razão de sexo, alfabetização 15+, % preta ou parda,
+  % água por rede geral, % esgoto por rede, % esgoto precário, % lixo coletado.
+
+## Cuidados
+
+1. **Quebra de método na CAPE em 2025.** As tabelas 1 a 5 por AISP (crimes contra a pessoa, patrimônio, dignidade
+   sexual, administração pública e demais crimes) mudaram de método — `quebra_metodo_2025 = True`. Não compare 2025
+   com anos anteriores nessas tabelas. Furtos, roubos, veículos, ameaça, lesão corporal e drogas são comparáveis.
+2. **Relatório de mortes de 2023** foi publicado com a fonte embaralhada. Os números são decodificados pelas somas
+   das tabelas (`converter_cape._mortes_2023`); todas as somas conferem e o total bate com o divulgado (1.756 homicídios).
+3. **Séries por AISP descartadas:** 9 séries anuais (AISPs 6, 8 e 21, até 2022) não fecham a soma e ficam de fora.
+4. **OpenStreetMap em Telêmaco é incompleto** — use contagens como sinal de presença, não como inventário.
+5. **Setores com domicílio coletivo** (`flag_domicilio_coletivo`) distorcem densidade; exclua-os nessas análises.
+6. **Censo por setor de Telêmaco:** os originais já são o recorte do município feito a partir dos arquivos nacionais
+   do IBGE (de 20 a 136 MB cada). Valores `X` são sigilo do IBGE e viram vazio.
+7. Associação não é causalidade, e dado de setor não descreve indivíduos (falácia ecológica).
+
+## Licença
+
+Código sob a licença [MIT](LICENSE). Os dados pertencem às fontes listadas abaixo e seguem as condições de uso de cada uma; os dados do OpenStreetMap estão sob a licença ODbL.
+
+## Fontes
+
+| Fonte | Dados |
+|---|---|
+| [CAPE/SESP-PR](https://www.seguranca.pr.gov.br/CAPE/Estatisticas) | relatórios de mortes violentas, estatístico criminal e drogas |
+| [IBGE](https://ftp.ibge.gov.br/) | Censo 2022 (agregados por setor e município), estimativas de população, PIB dos Municípios, malhas |
+| [Ipardes](https://www.ipardes.pr.gov.br/Pagina/Indice-Ipardes-de-Desempenho-Municipal) | IPDM 2010–2022 |
+| [OpenStreetMap](https://www.openstreetmap.org/) | equipamentos e vias (© colaboradores do OSM, ODbL) |
+| `dados/originais/referencia/` | Mapa da Segurança Pública 2026 (MJSP), só para consulta |

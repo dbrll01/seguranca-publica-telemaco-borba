@@ -1,0 +1,400 @@
+CD_MUN,NM_MUN,CD_REGIAO,NM_REGIAO,CD_UF,NM_UF,CD_NU,NM_NU,CD_AGLOM,NM_AGLOM,CD_RGINT,NM_RGINT,CD_RGI,NM_RGI,CD_CONCURB,NM_CONCURB,AREA_KM2,v0001,v0002,v0003,v0004,v0005,v0006,v0007,v0008,v0009
+4100103,Abatiá,4,Sul,41,Paraná,.,,410010300002,Vila Rural Boa Esperança,4105,Londrina,410022,Santo Antônio da Platina,.,,"228,7169745",7241,3372,3370,2,"2,7","0,0063",2716,178,476
+4100202,Adrianópolis,4,Sul,41,Paraná,.,,410020200019,Comunidade Quilombola Bairro dos Roque,4101,Curitiba,410001,Curitiba,.,,"1349,3108586",6256,3275,3258,17,"2,7","0,0086",2321,377,560
+4100301,Agudos do Sul,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,.,,"192,2611653",10233,4929,4920,9,"2,8","0,0027",3640,850,430
+4100400,Almirante Tamandaré,4,Sul,41,Paraná,4100400001,Tranqueira,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"194,2282595",119825,46281,46264,17,"2,9","0,0640",40809,833,4622
+4100459,Altamira do Paraná,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"386,9451083",3590,1766,1766,0,"2,7","0,0240",1331,175,260
+4100509,Altônia,4,Sul,41,Paraná,4100509002,Loteamento do Marcolor,.,,4104,Maringá,410016,Umuarama,.,,"661,5600031",18742,8871,8861,10,"2,6","0,0049",7201,301,1359
+4100608,Alto Paraná,4,Sul,41,Paraná,.,,410060800002,Agrovila do PA Aglomerado 2,4104,Maringá,410017,Paranavaí,.,,"407,7190505",13909,5928,5923,5,"2,7","0,0312",5067,177,679
+4100707,Alto Piquiri,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"447,6663202",9727,4370,4364,6,"2,6","0,0084",3684,139,541
+4100806,Alvorada do Sul,4,Sul,41,Paraná,4100806016,Porto Alvorada,.,,4105,Londrina,410021,Londrina,.,,"424,2495465",10326,6581,6577,4,"2,6","0,0013",3938,1962,677
+4100905,Amaporã,4,Sul,41,Paraná,4100905001,Vila Rural Bela Vista,.,,4104,Maringá,410017,Paranavaí,.,,"384,7346418",4762,2146,2145,1,"2,7","0,0052",1736,66,343
+4101002,Ampére,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"298,3486719",19620,8102,8101,1,"2,7","0,0014",7299,236,566
+4101051,Anahy,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"102,8945479",2918,1328,1328,0,"2,6","0,0081",1116,45,167
+4101101,Andirá,4,Sul,41,Paraná,.,,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"235,9437062",19878,8767,8760,7,"2,6","0,0028",7477,449,834
+4101150,Ângulo,4,Sul,41,Paraná,.,,410115000001,Valência,4104,Maringá,410014,Maringá,.,,"106,0210350",3235,1487,1487,0,"2,6","0,0712",1222,70,195
+4101200,Antonina,4,Sul,41,Paraná,.,,410120000003,Cedro,4101,Curitiba,410002,Paranaguá,.,,"891,5820784",18091,9794,9776,18,"2,8","0,0329",6529,1896,1351
+4101309,Antônio Olinto,4,Sul,41,Paraná,.,,410130900001,Lagoa da Cruz,4101,Curitiba,410003,União da Vitória,.,,"469,6203833",7018,3837,3835,2,"2,5","0,0213",2773,731,331
+4101408,Apucarana,4,Sul,41,Paraná,4101408001,Núcleo Urbano de São Domingos,.,,4105,Londrina,410023,Apucarana,4101408,Apucarana,"556,9900718",130134,56051,56024,27,"2,7","0,0291",48148,1451,6425
+4101507,Arapongas,4,Sul,41,Paraná,.,,410150700001,Assentamento Dorcelina Folador,4105,Londrina,410021,Londrina,4101507,Arapongas,"382,2150391",119138,51249,51211,38,"2,7","0,0139",43982,923,6306
+4101606,Arapoti,4,Sul,41,Paraná,4101606001,Cerrado das Cinzas,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"1358,1756634",25777,10775,10756,19,"2,8","0,0088",9197,470,1089
+4101655,Arapuã,4,Sul,41,Paraná,4101655002,Bem Te Vi,.,,4105,Londrina,410025,Ivaiporã,.,,"217,3708522",3527,1629,1629,0,"2,6","0,0060",1337,54,238
+4101705,Araruna,4,Sul,41,Paraná,4101705001,Nova Brasília,.,,4104,Maringá,410015,Campo Mourão,.,,"493,1906646",14485,6556,6555,1,"2,7","0,0520",5464,225,866
+4101804,Araucária,4,Sul,41,Paraná,4101804002,Vila do Sossego,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"469,2401842",151666,63178,63143,35,"2,8","0,0432",53290,1736,8117
+4101853,Ariranha do Ivaí,4,Sul,41,Paraná,.,,.,,4105,Londrina,410025,Ivaiporã,.,,"234,0754913",2329,1163,1163,0,"2,6","0,0000",894,73,196
+4101903,Assaí,4,Sul,41,Paraná,4101903001,Vila Rural das Rosas,.,,4105,Londrina,410021,Londrina,.,,"440,3471082",13797,6654,6651,3,"2,7","0,0385",5146,411,1094
+4102000,Assis Chateaubriand,4,Sul,41,Paraná,4102000004,Vila Nice,.,,4103,Cascavel,410008,Toledo,.,,"980,7266778",36808,15807,15791,16,"2,6","0,0220",13911,376,1504
+4102109,Astorga,4,Sul,41,Paraná,.,,.,,4104,Maringá,410014,Maringá,.,,"434,7916428",25475,11233,11229,4,"2,7","0,0198",9562,297,1370
+4102208,Atalaia,4,Sul,41,Paraná,.,,410220800001,Agrovila do PA Aglomerado 1,4104,Maringá,410014,Maringá,.,,"137,6633840",3980,1752,1750,2,"2,6","0,0020",1469,84,197
+4102307,Balsa Nova,4,Sul,41,Paraná,4102307003,Loteamento Bonassoli,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"348,9258423",13395,6019,6012,7,"2,8","0,0465",4795,623,594
+4102406,Bandeirantes,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"445,1924322",31273,13876,13860,16,"2,8","0,0069",11322,1019,1519
+4102505,Barbosa Ferraz,4,Sul,41,Paraná,.,,410250500003,Vila Rural Nova Morada,4104,Maringá,410015,Campo Mourão,.,,"538,6358197",10795,5358,5352,6,"2,5","0,0118",4309,287,756
+4102604,Barracão,4,Sul,41,Paraná,.,,410260400001,Vila Rural Progresso,4103,Cascavel,410009,Francisco Beltrão,.,,"161,2130019",9759,4101,4098,3,"2,7","0,0144",3608,157,333
+4102703,Barra do Jacaré,4,Sul,41,Paraná,.,,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"115,8549117",2814,1291,1291,0,"2,7","0,0124",1046,71,174
+4102752,Bela Vista da Caroba,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"148,1066838",4031,1541,1541,0,"2,8","0,0000",1461,28,52
+4102802,Bela Vista do Paraíso,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"242,6894536",14833,6757,6754,3,"2,7","0,0208",5537,183,1034
+4102901,Bituruna,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410003,União da Vitória,.,,"1234,9463626",15533,6564,6558,6,"3,0","0,0017",5184,760,614
+4103008,Boa Esperança,4,Sul,41,Paraná,4103008002,Paranaguaçu,.,,4104,Maringá,410015,Campo Mourão,.,,"302,7385384",4558,1985,1985,0,"2,6","0,0190",1733,75,177
+4103024,Boa Esperança do Iguaçu,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410012,Dois Vizinhos,.,,"151,7973773",2455,1087,1086,1,"2,8","0,0000",885,60,141
+4103040,Boa Ventura de São Roque,4,Sul,41,Paraná,.,,.,,4102,Guarapuava,410005,Pitanga,.,,"620,4530048",6378,2729,2729,0,"2,8","0,0519",2275,177,277
+4103057,Boa Vista da Aparecida,4,Sul,41,Paraná,4103057001,Serra Praia,.,,4103,Cascavel,410006,Cascavel,.,,"266,1748490",7924,4401,4399,2,"2,7","0,0086",2901,912,586
+4103107,Bocaiúva do Sul,4,Sul,41,Paraná,4103107002,Old City,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"825,6651573",13299,6610,6595,15,"2,9","0,0363",4650,1197,748
+4103156,Bom Jesus do Sul,4,Sul,41,Paraná,4103156001,Linha São Paulo,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"176,1290494",3980,1807,1807,0,"2,6","0,0006",1540,136,131
+4103206,Bom Sucesso,4,Sul,41,Paraná,4103206002,Patrimônio Columbia,.,,4105,Londrina,410023,Apucarana,.,,"322,7554858",6581,2833,2830,3,"2,7","0,0151",2443,141,246
+4103222,Bom Sucesso do Sul,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410010,Pato Branco,.,,"195,9309605",3202,1332,1332,0,"2,7","0,0220",1181,65,86
+4103305,Borrazópolis,4,Sul,41,Paraná,.,,.,,4105,Londrina,410023,Apucarana,.,,"334,3775763",7735,3800,3798,2,"2,5","0,0023",3055,228,515
+4103354,Braganey,4,Sul,41,Paraná,4103354001,Samália,.,,4103,Cascavel,410006,Cascavel,.,,"343,3211518",4854,2285,2284,1,"2,6","0,0054",1863,109,312
+4103370,Brasilândia do Sul,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"291,0357484",3708,1702,1702,0,"2,6","0,0105",1426,61,215
+4103404,Cafeara,4,Sul,41,Paraná,4103404001,Vila Rural,.,,4105,Londrina,410021,Londrina,.,,"185,7999145",2627,1220,1220,0,"2,6","0,0000",1008,37,175
+4103453,Cafelândia,4,Sul,41,Paraná,4103453001,Central Santa Cruz,.,,4103,Cascavel,410006,Cascavel,.,,"274,9044292",18997,7381,7379,2,"2,8","0,0457",6777,136,466
+4103479,Cafezal do Sul,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"335,3922674",4473,2115,2115,0,"2,6","0,0040",1734,88,293
+4103503,Califórnia,4,Sul,41,Paraná,4103503001,Figueirinha,.,,4105,Londrina,410023,Apucarana,.,,"141,8167088",8710,3934,3932,2,"2,7","0,0006",3188,185,559
+4103602,Cambará,4,Sul,41,Paraná,.,,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"366,1533777",23212,9864,9855,9,"2,8","0,0044",8365,383,1107
+4103701,Cambé,4,Sul,41,Paraná,4103701001,Condomínio Estância Cabral,.,,4105,Londrina,410021,Londrina,4113700,Londrina/PR,"495,3753870",107208,45353,45337,16,"2,7","0,0241",39170,1337,4830
+4103800,Cambira,4,Sul,41,Paraná,4103800004,Sete de Maio,.,,4105,Londrina,410023,Apucarana,.,,"164,7864507",9460,4182,4181,1,"2,7","0,0088",3533,185,463
+4103909,Campina da Lagoa,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"796,6143337",15723,6972,6970,2,"2,6","0,0128",6025,269,676
+4103958,Campina do Simão,4,Sul,41,Paraná,.,,410395800001,Piquiri,4102,Guarapuava,410004,Guarapuava,.,,"448,4240371",3936,1809,1807,2,"2,9","0,0015",1379,171,257
+4104006,Campina Grande do Sul,4,Sul,41,Paraná,4104006004,Paiol de Baixo,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"539,2446764",47825,20892,20872,20,"2,8","0,0480",16931,1275,2666
+4104055,Campo Bonito,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"433,8319775",4027,1763,1763,0,"2,7","0,0014",1465,107,191
+4104105,Campo do Tenente,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,.,,"304,4882002",7508,3117,3114,3,"3,0","0,0126",2464,262,388
+4104204,Campo Largo,4,Sul,41,Paraná,4104204010,Colônia São João,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"1243,5510475",136327,58179,58146,33,"2,8","0,0412",49366,2341,6439
+4104253,Campo Magro,4,Sul,41,Paraná,4104253007,Jardim Bom Pastor,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"275,3522416",30160,12463,12459,4,"2,8","0,0095",10877,616,966
+4104303,Campo Mourão,4,Sul,41,Paraná,4104303003,Usina Mourão,.,,4104,Maringá,410015,Campo Mourão,.,,"749,6374493",99432,43415,43368,47,"2,6","0,0500",37361,1746,4261
+4104402,Cândido de Abreu,4,Sul,41,Paraná,4104402001,Três Bicos,.,,4105,Londrina,410025,Ivaiporã,.,,"1510,1597835",15244,6911,6908,3,"2,7","0,0057",5593,539,776
+4104428,Candói,4,Sul,41,Paraná,4104428005,Cachoeira,.,,4102,Guarapuava,410004,Guarapuava,.,,"1512,7858089",14973,6808,6802,6,"2,8","0,0023",5322,759,721
+4104451,Cantagalo,4,Sul,41,Paraná,.,,410445100001,Comunidade Quilombola São Bom Jesus,4102,Guarapuava,410004,Guarapuava,.,,"583,3043764",10933,4640,4632,8,"2,8","0,0344",3895,233,504
+4104501,Capanema,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"419,0361299",20481,8409,8402,7,"2,6","0,0145",7861,151,390
+4104600,Capitão Leônidas Marques,4,Sul,41,Paraná,4104600001,Bom Jesus,.,,4103,Cascavel,410006,Cascavel,.,,"280,0630099",14648,6664,6661,3,"2,7","0,0490",5493,419,749
+4104659,Carambeí,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410027,Ponta Grossa,4119905,Ponta Grossa/PR,"649,6794945",23283,9550,9543,7,"2,9","0,0241",7913,636,994
+4104709,Carlópolis,4,Sul,41,Paraná,4104709004,Bairro Fogaça,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"451,4183747",16905,8063,8054,9,"2,7","0,0082",6182,970,902
+4104808,Cascavel,4,Sul,41,Paraná,4104808001,Cascavel Velho,.,,4103,Cascavel,410006,Cascavel,4104808,Cascavel/PR,"2091,1989445",348051,146881,146795,86,"2,7","0,0809",129973,3182,13640
+4104907,Castro,4,Sul,41,Paraná,4104907001,Vila Tronco,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"2531,5026265",73075,30585,30561,24,"2,9","0,0424",25041,1804,3716
+4105003,Catanduvas,4,Sul,41,Paraná,.,,410500300003,Acampamento Canaã,4103,Cascavel,410006,Cascavel,.,,"580,4214227",10446,3832,3823,9,"3,1","0,0056",3375,174,274
+4105102,Centenário do Sul,4,Sul,41,Paraná,4105102002,Condomínio Chácaras Centenário,.,,4105,Londrina,410021,Londrina,.,,"371,8338033",10832,5227,5223,4,"2,5","0,0045",4244,295,684
+4105201,Cerro Azul,4,Sul,41,Paraná,.,,410520100001,Tigre,4101,Curitiba,410001,Curitiba,.,,"1341,1892086",16134,7924,7920,4,"2,8","0,0241",5841,960,1119
+4105300,Céu Azul,4,Sul,41,Paraná,4105300001,Jardim Maria Luiza (Boa Vista),.,,4103,Cascavel,410006,Cascavel,.,,"1179,4493848",11087,4748,4745,3,"2,6","0,0057",4181,157,407
+4105409,Chopinzinho,4,Sul,41,Paraná,.,,410540900006,Lagoão,4103,Cascavel,410010,Pato Branco,.,,"959,6922395",21085,9336,9328,8,"2,7","0,0287",7732,659,937
+4105508,Cianorte,4,Sul,41,Paraná,.,,410550800003,Ibarité,4104,Maringá,410018,Cianorte,.,,"811,6654906",79527,34085,34071,14,"2,7","0,0703",29535,913,3623
+4105607,Cidade Gaúcha,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"403,0450657",11467,4984,4975,9,"2,7","0,0002",4257,209,509
+4105706,Clevelândia,4,Sul,41,Paraná,.,,410570600001,Aldeia Indígena Alto Pinhal,4103,Cascavel,410010,Pato Branco,.,,"703,6379208",15070,6729,6726,3,"2,8","0,0322",5342,426,958
+4105805,Colombo,4,Sul,41,Paraná,4105805004,Fervida,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"197,5801960",232212,92405,92378,27,"2,8","0,0572",81745,1221,9412
+4105904,Colorado,4,Sul,41,Paraná,4105904001,Águas das Pedras,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"407,5678219",22896,10243,10233,10,"2,6","0,0015",8814,277,1142
+4106001,Congonhinhas,4,Sul,41,Paraná,.,,410600100002,Patrimônio do Vaz,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"535,9629002",8320,4063,4060,3,"2,6","0,0016",3167,298,595
+4106100,Conselheiro Mairinck,4,Sul,41,Paraná,.,,410610000001,Agrovila do PA Vila Rural Barreirinha,4105,Londrina,410026,Ibaiti,.,,"204,7051896",3461,1647,1645,2,"2,6","0,0179",1341,113,191
+4106209,Contenda,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"299,0367227",19128,8360,8356,4,"2,8","0,0443",6796,799,761
+4106308,Corbélia,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"529,1371800",17470,7288,7280,8,"2,7","0,0059",6421,184,675
+4106407,Cornélio Procópio,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"635,1001062",45206,21294,21271,23,"2,6","0,0019",16973,1479,2819
+4106456,Coronel Domingos Soares,4,Sul,41,Paraná,.,,410645600005,Ponte do Chopim,4103,Cascavel,410010,Pato Branco,.,,"1556,1864329",5649,2698,2686,12,"2,8","0,0417",2012,288,386
+4106506,Coronel Vivida,4,Sul,41,Paraná,.,,410650600002,Aldeia Indígena Passo Liso,4103,Cascavel,410010,Pato Branco,.,,"684,4167231",23331,9930,9928,2,"2,7","0,0331",8598,474,856
+4106555,Corumbataí do Sul,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"164,3410938",3760,1772,1771,1,"2,6","0,0157",1468,68,235
+4106571,Cruzeiro do Iguaçu,4,Sul,41,Paraná,4106571004,Sol Nascente,.,,4103,Cascavel,410012,Dois Vizinhos,.,,"161,8621730",4133,2003,2001,2,"2,7","0,0045",1548,234,219
+4106605,Cruzeiro do Oeste,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"775,9843063",23831,10435,10410,25,"2,6","0,0058",8723,459,1228
+4106704,Cruzeiro do Sul,4,Sul,41,Paraná,.,,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"259,1025489",4494,2105,2104,1,"2,6","0,0006",1731,58,315
+4106803,Cruz Machado,4,Sul,41,Paraná,.,,410680300001,Nova Concórdia,4101,Curitiba,410003,União da Vitória,.,,"1478,3503668",15978,7292,7287,5,"2,8","0,0107",5687,906,694
+4106852,Cruzmaltina,4,Sul,41,Paraná,4106852002,Dinizópolis,.,,4105,Londrina,410025,Ivaiporã,.,,"312,2987495",2892,1419,1417,2,"2,7","0,0065",1076,136,205
+4106902,Curitiba,4,Sul,41,Paraná,.,,410690200001,Aldeia Indígena Kakané Porã,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"434,8920969",1773718,789846,788684,1162,"2,6","0,0273",686115,19690,82879
+4107009,Curiúva,4,Sul,41,Paraná,4107009002,Bairro Felisberto,.,,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"576,2628908",13647,6135,6128,7,"2,7","0,0491",5046,302,780
+4107108,Diamante do Norte,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"242,8865972",5142,2206,2203,3,"2,7","0,0064",1889,78,236
+4107124,Diamante do Sul,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"347,2325625",3171,1596,1596,0,"2,7","0,0101",1183,133,280
+4107157,Diamante D'Oeste,4,Sul,41,Paraná,.,,410715700002,Aldeia Indígena Tekoha Itamarã,4103,Cascavel,410006,Cascavel,.,,"309,1098008",4557,2073,2072,1,"2,7","0,0669",1688,128,256
+4107207,Dois Vizinhos,4,Sul,41,Paraná,.,,410720700007,República BIN,4103,Cascavel,410012,Dois Vizinhos,.,,"418,6482430",44869,19013,19002,11,"2,6","0,0047",16969,596,1437
+4107256,Douradina,4,Sul,41,Paraná,.,,410725600002,Jardim do Ivaí,4104,Maringá,410016,Umuarama,.,,"420,6035478",9161,4005,4003,2,"2,6","0,0032",3461,168,374
+4107306,Doutor Camargo,4,Sul,41,Paraná,4107306006,Condomínio do Ivaí,.,,4104,Maringá,410014,Maringá,.,,"118,2785947",6327,3296,3292,4,"2,5","0,0241",2528,279,485
+4107405,Enéas Marques,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"192,2034048",5999,2679,2678,1,"2,7","0,0009",2214,131,333
+4107504,Engenheiro Beltrão,4,Sul,41,Paraná,4107504001,Condomínio Salto das Bananeiras I e II,.,,4104,Maringá,410015,Campo Mourão,.,,"467,4699433",12454,5914,5909,5,"2,6","0,0335",4800,442,667
+4107520,Esperança Nova,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"141,2856712",1849,916,915,1,"2,6","0,0014",709,43,163
+4107538,Entre Rios do Oeste,4,Sul,41,Paraná,.,,410753800001,Vista Alegre,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"120,9670074",4575,1852,1852,0,"2,7","0,0257",1713,44,95
+4107546,Espigão Alto do Iguaçu,4,Sul,41,Paraná,.,,410754600001,Aldeia Indígena Pinhal,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"326,4403895",4797,2051,2050,1,"2,8","0,0156",1735,109,206
+4107553,Farol,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"289,2318833",3039,1357,1357,0,"2,7","0,0228",1138,45,174
+4107603,Faxinal,4,Sul,41,Paraná,4107603001,Jardim Imperatriz,.,,4105,Londrina,410025,Ivaiporã,.,,"715,9430818",16389,7316,7302,14,"2,7","0,0066",6106,354,842
+4107652,Fazenda Rio Grande,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"116,6775400",148873,57907,57886,21,"2,9","0,0542",50446,751,6689
+4107702,Fênix,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"234,0994384",4492,2104,2102,2,"2,5","0,0152",1773,74,255
+4107736,Fernandes Pinheiro,4,Sul,41,Paraná,4107736002,Angaí,.,,4106,Ponta Grossa,410029,Irati,.,,"406,4995521",6255,2629,2628,1,"2,9","0,0120",2163,167,298
+4107751,Figueira,4,Sul,41,Paraná,.,,410775100002,Tatapuí,4105,Londrina,410026,Ibaiti,.,,"129,7692887",8062,3633,3631,2,"2,7","0,0068",2947,173,511
+4107801,Floraí,4,Sul,41,Paraná,.,,.,,4104,Maringá,410014,Maringá,.,,"191,1332693",4792,2407,2406,1,"2,5","0,0232",1941,73,392
+4107850,Flor da Serra do Sul,4,Sul,41,Paraná,4107850003,Tatetos,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"255,7211523",4364,1907,1907,0,"2,7","0,0129",1629,96,182
+4107900,Floresta,4,Sul,41,Paraná,4107900003,Jardim Nova Floresta,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"158,2256621",10458,4892,4889,3,"2,7","0,0310",3872,226,791
+4108007,Florestópolis,4,Sul,41,Paraná,.,,410800700002,Fazenda Santa Maria,4105,Londrina,410021,Londrina,.,,"246,8531786",11446,5138,5130,8,"2,7","0,0356",4265,116,749
+4108106,Flórida,4,Sul,41,Paraná,4108106001,Vila Rural Antônio Tomazini,.,,4104,Maringá,410014,Maringá,.,,"83,0457337",2652,1246,1246,0,"2,7","0,0052",969,82,195
+4108205,Formosa do Oeste,4,Sul,41,Paraná,4108205004,Recanto de Apertados,.,,4103,Cascavel,410008,Toledo,.,,"275,9005691",7635,3631,3629,2,"2,5","0,0043",3014,159,456
+4108304,Foz do Iguaçu,4,Sul,41,Paraná,.,,410830400002,Agrovila do PA Sem Denominação,4103,Cascavel,410007,Foz do Iguaçu,4108304,Internacional de Foz do Iguaçu/Brasil - Ciudad del Este/Paraguai,"609,1921408",285415,116648,116539,109,"2,8","0,0604",100320,3531,12688
+4108320,Francisco Alves,4,Sul,41,Paraná,4108320001,Bairro Catarinense,.,,4104,Maringá,410016,Umuarama,.,,"321,8983336",8116,3379,3378,1,"2,8","0,0328",2866,102,410
+4108403,Francisco Beltrão,4,Sul,41,Paraná,4108403003,Loteamento Brandalise II,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"735,1105833",96666,41227,41190,37,"2,6","0,0147",36870,1136,3184
+4108452,Foz do Jordão,4,Sul,41,Paraná,.,,410845200002,Alagado do Iguaçu,4102,Guarapuava,410004,Guarapuava,.,,"235,3824407",4926,2401,2399,2,"2,8","0,0101",1781,281,337
+4108502,General Carneiro,4,Sul,41,Paraná,.,,410850200002,Pizzato,4101,Curitiba,410003,União da Vitória,.,,"1071,1831288",11062,4698,4691,7,"2,9","0,0203",3848,257,586
+4108551,Godoy Moreira,4,Sul,41,Paraná,.,,.,,4105,Londrina,410025,Ivaiporã,.,,"131,0115794",2977,1582,1580,2,"2,5","0,0025",1184,219,177
+4108601,Goioerê,4,Sul,41,Paraná,4108601001,Jaracatiá,.,,4104,Maringá,410015,Campo Mourão,.,,"564,1633896",28437,12319,12314,5,"2,6","0,0462",10767,237,1310
+4108650,Goioxim,4,Sul,41,Paraná,.,,.,,4102,Guarapuava,410004,Guarapuava,.,,"702,4706095",6566,2910,2909,1,"2,8","0,0017",2305,183,421
+4108700,Grandes Rios,4,Sul,41,Paraná,.,,410870000002,Flórida do Ivaí,4105,Londrina,410025,Ivaiporã,.,,"314,1983933",5641,2816,2814,2,"2,6","0,0024",2121,207,486
+4108809,Guaíra,4,Sul,41,Paraná,4108809003,Cruzeirinho,.,,4103,Cascavel,410008,Toledo,.,,"563,7415496",32097,13812,13793,19,"2,7","0,0695",11749,350,1694
+4108908,Guairaçá,4,Sul,41,Paraná,.,,410890800001,Vila Rural Santa Teresinha,4104,Maringá,410017,Paranavaí,.,,"493,9399759",6587,2831,2829,2,"2,7","0,0160",2433,89,307
+4108957,Guamiranga,4,Sul,41,Paraná,.,,.,,4102,Guarapuava,410004,Guarapuava,.,,"244,7945076",7856,3313,3310,3,"2,8","0,0000",2807,230,273
+4109005,Guapirama,4,Sul,41,Paraná,.,,410900500001,Vila Rural  Serraria Queimada,4105,Londrina,410022,Santo Antônio da Platina,.,,"189,0995448",4626,2147,2146,1,"2,7","0,0162",1732,102,312
+4109104,Guaporema,4,Sul,41,Paraná,.,,410910400001,Vila Rural Sol Nascente,4104,Maringá,410018,Cianorte,.,,"201,1498277",2191,1018,1017,1,"2,6","0,0108",833,66,118
+4109203,Guaraci,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"211,6799125",4748,2155,2154,1,"2,6","0,0011",1815,72,267
+4109302,Guaraniaçu,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"1238,3197651",13735,6730,6726,4,"2,6","0,0034",5261,542,923
+4109401,Guarapuava,4,Sul,41,Paraná,4109401005,Vila Machado,.,,4102,Guarapuava,410004,Guarapuava,4109401,Guarapuava,"3168,0871506",182093,76563,76491,72,"2,8","0,0352",64014,4191,8286
+4109500,Guaraqueçaba,4,Sul,41,Paraná,.,,410950000023,Ipanema do Norte,4101,Curitiba,410002,Paranaguá,.,,"2011,3571697",7430,4488,4446,42,"2,9","0,0326",2579,1084,783
+4109609,Guaratuba,4,Sul,41,Paraná,4109609002,Cabaraquara,.,,4101,Curitiba,410002,Paranaguá,.,,"1326,6699146",42062,35797,35732,65,"2,7","0,0673",15368,17467,2897
+4109658,Honório Serpa,4,Sul,41,Paraná,.,,410965800001,Fapolpa,4103,Cascavel,410010,Pato Branco,.,,"502,2141148",4941,2240,2236,4,"2,8","0,0000",1776,190,270
+4109708,Ibaiti,4,Sul,41,Paraná,.,,410970800002,São Roque do Pico,4105,Londrina,410026,Ibaiti,.,,"898,2209235",28830,12922,12910,12,"2,7","0,0107",10750,540,1620
+4109757,Ibema,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"145,4463576",6218,2716,2714,2,"2,6","0,0000",2350,106,258
+4109807,Ibiporã,4,Sul,41,Paraná,4109807002,Condomínio Itaúna,.,,4105,Londrina,410021,Londrina,4113700,Londrina/PR,"297,7418416",51603,23227,23214,13,"2,7","0,0538",18790,1270,3154
+4109906,Icaraíma,4,Sul,41,Paraná,4109906002,Jardim Novo Horizonte,.,,4104,Maringá,410016,Umuarama,.,,"675,2403780",8991,4440,4433,7,"2,7","0,0072",3342,576,515
+4110003,Iguaraçu,4,Sul,41,Paraná,4110003004,Recanto Cuca Fresca,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"164,9831166",5338,2634,2633,1,"2,7","0,0766",1959,338,336
+4110052,Iguatu,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"106,9374054",2144,1000,1000,0,"2,6","0,0024",830,35,135
+4110078,Imbaú,4,Sul,41,Paraná,4110078002,Leonardos,.,,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"330,7340333",14249,5360,5350,10,"3,0","0,0351",4752,267,331
+4110102,Imbituva,4,Sul,41,Paraná,4110102001,Mato Branco,.,,4106,Ponta Grossa,410029,Irati,.,,"756,5348413",29924,11723,11716,7,"2,9","0,0016",10317,529,870
+4110201,Inácio Martins,4,Sul,41,Paraná,.,,411020100004,Aldeia Indígena Rio Dareia,4102,Guarapuava,410004,Guarapuava,.,,"936,2080572",9670,4211,4207,4,"2,9","0,0067",3296,397,514
+4110300,Inajá,4,Sul,41,Paraná,4110300001,Área da Usina Hidroelétrica de Rosana,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"194,7042486",2536,1221,1218,3,"2,5","0,0060",996,51,171
+4110409,Indianópolis,4,Sul,41,Paraná,.,,.,,4104,Maringá,410018,Cianorte,.,,"122,6219901",4448,2093,2092,1,"2,7","0,0108",1668,58,366
+4110508,Ipiranga,4,Sul,41,Paraná,.,,411050800008,Vila Rural do Avencal,4106,Ponta Grossa,410027,Ponta Grossa,.,,"900,7213173",14142,5923,5916,7,"2,9","0,0049",4914,431,571
+4110607,Iporã,4,Sul,41,Paraná,.,,411060700001,Vila Rural Santo Tomazela,4104,Maringá,410016,Umuarama,.,,"647,8942000",15746,6845,6832,13,"2,7","0,0210",5772,251,809
+4110656,Iracema do Oeste,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410008,Toledo,.,,"81,5384286",2343,982,982,0,"2,7","0,0058",866,24,92
+4110706,Irati,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410029,Irati,.,,"999,5166925",59250,24578,24543,35,"2,7","0,0196",21736,847,1960
+4110805,Iretama,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"570,4593184",10684,4675,4673,2,"2,7","0,0045",3973,192,508
+4110904,Itaguajé,4,Sul,41,Paraná,4110904002,Balneário Renascer do Sol,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"194,3525758",4481,2290,2287,3,"2,7","0,0030",1681,313,293
+4110953,Itaipulândia,4,Sul,41,Paraná,4110953002,Caramuru,.,,4103,Cascavel,410007,Foz do Iguaçu,.,,"330,8461438",11485,4590,4589,1,"2,8","0,0410",4123,167,299
+4111001,Itambaracá,4,Sul,41,Paraná,.,,411100100001,Raul Marinho,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"207,3424026",5908,2816,2814,2,"2,7","0,0183",2187,285,342
+4111100,Itambé,4,Sul,41,Paraná,4111100001,Vila Rural de Itambé,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"243,8218012",6111,2861,2861,0,"2,6","0,0317",2335,75,451
+4111209,Itapejara d'Oeste,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410010,Pato Branco,.,,"254,0141052",12344,5108,5097,11,"2,7","0,0439",4489,183,425
+4111258,Itaperuçu,4,Sul,41,Paraná,.,,411125800001,Pombas,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"322,9912016",31217,11864,11861,3,"3,0","0,0136",10519,639,703
+4111308,Itaúna do Sul,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"128,8696509",3572,1585,1585,0,"2,7","0,0069",1313,41,231
+4111407,Ivaí,4,Sul,41,Paraná,4111407001,Palmital,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"607,8475899",13229,5581,5574,7,"2,9","0,0057",4592,419,563
+4111506,Ivaiporã,4,Sul,41,Paraná,.,,411150600002,Vila Rural Ivainópolis,4105,Londrina,410025,Ivaiporã,.,,"436,9885973",32720,14763,14753,10,"2,6","0,0099",12760,421,1572
+4111555,Ivaté,4,Sul,41,Paraná,4111555001,Conjunto Eldorado,.,,4104,Maringá,410016,Umuarama,.,,"410,1559812",6831,3318,3315,3,"2,6","0,0139",2583,134,598
+4111605,Ivatuba,4,Sul,41,Paraná,4111605003,Estrada Porto de Areia,.,,4104,Maringá,410014,Maringá,.,,"96,6612619",2708,1760,1758,2,"2,5","0,0103",1066,393,299
+4111704,Jaboti,4,Sul,41,Paraná,.,,411170400002,Vila Rural Água Branca,4105,Londrina,410026,Ibaiti,.,,"139,2771571",5427,2582,2582,0,"2,6","0,0234",2048,240,294
+4111803,Jacarezinho,4,Sul,41,Paraná,4111803001,Marques dos Reis,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"602,5284924",40375,17217,17202,15,"2,8","0,0072",14383,798,2021
+4111902,Jaguapitã,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"475,0044009",15122,6683,6679,4,"2,7","0,0098",5509,239,931
+4112009,Jaguariaíva,4,Sul,41,Paraná,4112009001,Distrito Industrial III - Domingos Martins da Costa Passos,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"1453,0657320",35141,14995,14973,22,"2,7","0,0045",12774,797,1402
+4112108,Jandaia do Sul,4,Sul,41,Paraná,4112108001,São José,.,,4105,Londrina,410023,Apucarana,.,,"187,6002282",21408,9810,9797,13,"2,6","0,0002",8180,462,1155
+4112207,Janiópolis,4,Sul,41,Paraná,.,,411220700002,Bredápolis,4104,Maringá,410015,Campo Mourão,.,,"335,6501250",5870,2758,2755,3,"2,5","0,0099",2317,88,350
+4112306,Japira,4,Sul,41,Paraná,.,,411230600001,Agrovila do PA Vila Rural Povo Irmão,4105,Londrina,410026,Ibaiti,.,,"187,8018132",4972,2354,2353,1,"2,7","0,0191",1833,140,380
+4112405,Japurá,4,Sul,41,Paraná,.,,.,,4104,Maringá,410018,Cianorte,.,,"165,1845334",9144,3887,3887,0,"2,6","0,0156",3472,151,264
+4112504,Jardim Alegre,4,Sul,41,Paraná,4112504001,Barra Preta,.,,4105,Londrina,410025,Ivaiporã,.,,"413,3856638",12004,5432,5429,3,"2,6","0,0044",4570,241,618
+4112603,Jardim Olinda,4,Sul,41,Paraná,.,,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"128,5146959",1343,763,763,0,"2,7","0,0060",496,179,88
+4112702,Jataizinho,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,4113700,Londrina/PR,"159,1775617",11813,5241,5238,3,"2,8","0,0436",4265,274,699
+4112751,Jesuítas,4,Sul,41,Paraná,4112751001,Vila São Paulo,.,,4103,Cascavel,410008,Toledo,.,,"247,4961153",10506,4319,4316,3,"2,8","0,0026",3788,70,458
+4112801,Joaquim Távora,4,Sul,41,Paraná,.,,411280100001,São Roque do Pinhal,4105,Londrina,410022,Santo Antônio da Platina,.,,"289,1729469",11945,5373,5366,7,"2,7","0,0323",4371,249,746
+4112900,Jundiaí do Sul,4,Sul,41,Paraná,.,,411290000001,Vila Rural Recanto do Sol,4105,Londrina,410022,Santo Antônio da Platina,.,,"320,8158781",3333,1541,1541,0,"2,7","0,0256",1251,86,204
+4112959,Juranda,4,Sul,41,Paraná,.,,411295900002,Água Três Olhos,4104,Maringá,410015,Campo Mourão,.,,"354,3644255",7771,3401,3399,2,"2,7","0,0068",2931,131,337
+4113007,Jussara,4,Sul,41,Paraná,.,,411300700001,Vilas Rurais Gralha Azul e São Cristovão,4104,Maringá,410018,Cianorte,.,,"210,8694023",6690,2886,2886,0,"2,7","0,0180",2497,38,351
+4113106,Kaloré,4,Sul,41,Paraná,.,,411310600001,Jussiara,4105,Londrina,410023,Apucarana,.,,"193,2987448",4582,2181,2179,2,"2,6","0,0006",1755,155,269
+4113205,Lapa,4,Sul,41,Paraná,.,,411320500010,Comunidade Quilombola Vila Ferreira,4101,Curitiba,410001,Curitiba,.,,"2093,8594134",45003,21165,21142,23,"2,7","0,0179",16661,2249,2232
+4113254,Laranjal,4,Sul,41,Paraná,.,,411325400001,Agrovila do PA Chapadão,4102,Guarapuava,410005,Pitanga,.,,"559,4390016",5600,2263,2263,0,"3,0","0,0365",1889,138,236
+4113304,Laranjeiras do Sul,4,Sul,41,Paraná,.,,411330400002,Vila Rural Unidos,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"673,6885037",32227,13658,13631,27,"2,7","0,0146",11864,494,1273
+4113403,Leópolis,4,Sul,41,Paraná,.,,411340300003,Primavera,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"344,9180113",3752,1941,1941,0,"2,6","0,0021",1416,245,280
+4113429,Lidianópolis,4,Sul,41,Paraná,4113429001,Porto Ubá,.,,4105,Londrina,410025,Ivaiporã,.,,"151,4560533",3938,1876,1875,1,"2,6","0,0000",1537,116,222
+4113452,Lindoeste,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"347,0934148",5175,2489,2487,2,"2,8","0,0516",1880,290,317
+4113502,Loanda,4,Sul,41,Paraná,.,,.,,4104,Maringá,410020,Loanda,.,,"722,4965022",23225,9824,9808,16,"2,7","0,0423",8568,291,949
+4113601,Lobato,4,Sul,41,Paraná,.,,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"240,9041794",4601,2030,2030,0,"2,7","0,0017",1735,54,241
+4113700,Londrina,4,Sul,41,Paraná,4113700005,Condomínio Água dos Periquitos,.,,4105,Londrina,410021,Londrina,4113700,Londrina/PR,"1652,5694214",555965,247287,247065,222,"2,6","0,0505",209517,8041,29507
+4113734,Luiziana,4,Sul,41,Paraná,4113734001,Balneário Veleiro,.,,4104,Maringá,410015,Campo Mourão,.,,"916,8390780",6690,3036,3035,1,"2,7","0,0542",2452,162,421
+4113759,Lunardelli,4,Sul,41,Paraná,4113759001,Primavera,.,,4105,Londrina,410025,Ivaiporã,.,,"199,2134592",4872,2303,2302,1,"2,6","0,0053",1898,85,319
+4113809,Lupionópolis,4,Sul,41,Paraná,4113809001,Condomínio Belvedere,.,,4105,Londrina,410021,Londrina,.,,"121,0655672",4813,2412,2409,3,"2,6","0,0070",1869,109,431
+4113908,Mallet,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410029,Irati,.,,"760,2237724",13428,5799,5793,6,"2,7","0,0148",4927,335,531
+4114005,Mamborê,4,Sul,41,Paraná,4114005002,Sede-Guarani,.,,4104,Maringá,410015,Campo Mourão,.,,"788,0609563",13452,6109,6103,6,"2,6","0,0275",5233,232,638
+4114104,Mandaguaçu,4,Sul,41,Paraná,4114104005,Pulinópolis,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"294,0190506",31457,13210,13207,3,"2,8","0,0462",11314,338,1555
+4114203,Mandaguari,4,Sul,41,Paraná,.,,.,,4104,Maringá,410014,Maringá,.,,"335,8141759",36716,15633,15630,3,"2,7","0,0583",13685,360,1585
+4114302,Mandirituba,4,Sul,41,Paraná,4114302004,Condomínio Rural Magnatas Clube de Lazer e Preservação Ecológica,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"379,1786207",27439,13377,13362,15,"2,8","0,0341",9736,2266,1360
+4114351,Manfrinópolis,4,Sul,41,Paraná,.,,411435100001,São Sebastião da Bela Vista,4103,Cascavel,410009,Francisco Beltrão,.,,"215,7786301",2770,1279,1279,0,"2,7","0,0000",1034,73,172
+4114401,Mangueirinha,4,Sul,41,Paraná,4114401002,Covozinho,.,,4103,Cascavel,410010,Pato Branco,.,,"1055,4584429",16603,7277,7270,7,"2,8","0,0483",5917,760,593
+4114500,Manoel Ribas,4,Sul,41,Paraná,4114500001,Área Industrial Urbana de Furnas,.,,4105,Londrina,410025,Ivaiporã,.,,"571,1346020",14240,5590,5581,9,"2,9","0,0494",4940,256,385
+4114609,Marechal Cândido Rondon,4,Sul,41,Paraná,4114609002,Loteamento Barcelona,.,,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"745,7479481",55836,23856,23840,16,"2,6","0,0401",21061,779,2000
+4114708,Maria Helena,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,4128104,Umuarama/PR,"486,2237904",5865,2839,2838,1,"2,6","0,0114",2283,172,383
+4114807,Marialva,4,Sul,41,Paraná,.,,411480700001,Patrimônio Aquidabã,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"475,5636734",41851,18465,18457,8,"2,7","0,0379",15268,814,2375
+4114906,Marilândia do Sul,4,Sul,41,Paraná,4114906003,Patrimônio São José,.,,4105,Londrina,410023,Apucarana,.,,"384,4244515",8677,3643,3640,3,"2,7","0,0000",3139,141,360
+4115002,Marilena,4,Sul,41,Paraná,4115002002,Condomínio Ipanema,.,,4104,Maringá,410017,Paranavaí,.,,"232,3629525",7253,3932,3931,1,"2,7","0,0128",2657,905,369
+4115101,Mariluz,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"433,1703205",9847,4285,4282,3,"2,7","0,0030",3681,60,541
+4115200,Maringá,4,Sul,41,Paraná,4115200001,Jardim São Domingos,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"487,0123102",409657,180117,179976,141,"2,6","0,0852",156564,5037,18375
+4115309,Mariópolis,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410010,Pato Branco,.,,"230,3651881",6371,2721,2720,1,"2,6","0,0231",2421,107,192
+4115358,Maripá,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410008,Toledo,.,,"283,7933304",6555,2662,2661,1,"2,8","0,0478",2323,143,195
+4115408,Marmeleiro,4,Sul,41,Paraná,4115408001,Alto São Mateus,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"387,6121539",15901,6570,6564,6,"2,7","0,0078",5912,191,461
+4115457,Marquinho,4,Sul,41,Paraná,.,,411545700002,Gleba 9,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"503,8582541",4504,2175,2174,1,"2,8","0,0019",1592,200,382
+4115507,Marumbi,4,Sul,41,Paraná,.,,.,,4105,Londrina,410023,Apucarana,.,,"208,4697553",4699,2187,2186,1,"2,6","0,0044",1803,103,280
+4115606,Matelândia,4,Sul,41,Paraná,4115606002,Vila Esmeralda,.,,4103,Cascavel,410006,Cascavel,.,,"639,7460959",18450,7309,7303,6,"2,8","0,0138",6515,238,550
+4115705,Matinhos,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410002,Paranaguá,.,,"117,8986520",39259,44974,44881,93,"2,6","0,0600",15023,27487,2371
+4115739,Mato Rico,4,Sul,41,Paraná,.,,.,,4102,Guarapuava,410005,Pitanga,.,,"394,5333398",3267,1492,1491,1,"2,7","0,0359",1224,106,161
+4115754,Mauá da Serra,4,Sul,41,Paraná,.,,411575400002,Parque Industrial,4105,Londrina,410023,Apucarana,.,,"108,3243418",9383,3940,3939,1,"2,8","0,0378",3305,150,484
+4115804,Medianeira,4,Sul,41,Paraná,4115804001,Área Industrial,.,,4103,Cascavel,410007,Foz do Iguaçu,.,,"328,7315914",54369,21642,21615,27,"2,8","0,0468",19557,568,1490
+4115853,Mercedes,4,Sul,41,Paraná,.,,411585300002,Arroio-Guaçu,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"197,1356286",5931,2381,2380,1,"2,8","0,0512",2150,107,123
+4115903,Mirador,4,Sul,41,Paraná,.,,411590300008,Quatro Marcos,4104,Maringá,410017,Paranavaí,.,,"221,7078016",2238,1021,1020,1,"2,7","0,0000",818,29,173
+4116000,Miraselva,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"90,2939184",1966,907,907,0,"2,6","0,0186",751,25,131
+4116059,Missal,4,Sul,41,Paraná,4116059001,Sítio Verde,.,,4103,Cascavel,410007,Foz do Iguaçu,.,,"324,3973503",11064,4906,4902,4,"2,7","0,0552",4146,243,513
+4116109,Moreira Sales,4,Sul,41,Paraná,.,,411610900001,Vila Geanello,4104,Maringá,410015,Campo Mourão,.,,"353,7719899",11175,5591,5587,4,"2,5","0,0136",4497,237,853
+4116208,Morretes,4,Sul,41,Paraná,.,,411620800005,Barreiro,4101,Curitiba,410002,Paranaguá,.,,"684,5803709",18309,10006,9995,11,"2,8","0,0459",6650,2103,1242
+4116307,Munhoz de Melo,4,Sul,41,Paraná,4116307001,Vila Rural José Venâncio Sobrinho,.,,4104,Maringá,410014,Maringá,.,,"137,0178772",3951,1781,1780,1,"2,7","0,0000",1465,110,205
+4116406,Nossa Senhora das Graças,4,Sul,41,Paraná,4116406004,Vila Rural,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"185,7693345",3669,1688,1688,0,"2,7","0,0037",1365,70,253
+4116505,Nova Aliança do Ivaí,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"131,2719135",1323,619,619,0,"2,8","0,0063",480,35,104
+4116604,Nova América da Colina,4,Sul,41,Paraná,.,,411660400001,Cedro,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"129,4760907",3280,1433,1433,0,"2,8","0,0052",1164,46,223
+4116703,Nova Aurora,4,Sul,41,Paraná,4116703001,Palmital,.,,4103,Cascavel,410006,Cascavel,.,,"470,6424718",13765,5443,5438,5,"2,8","0,0055",4901,129,408
+4116802,Nova Cantu,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"555,4876306",6790,3011,3006,5,"2,7","0,0098",2543,137,326
+4116901,Nova Esperança,4,Sul,41,Paraná,4116901001,Vila Rural Esperança,.,,4104,Maringá,410014,Maringá,.,,"401,5869596",26585,11618,11610,8,"2,7","0,0332",9992,284,1334
+4116950,Nova Esperança do Sudoeste,4,Sul,41,Paraná,.,,411695000005,Barra Bonita,4103,Cascavel,410009,Francisco Beltrão,.,,"208,4717130",5597,2325,2323,2,"2,7","0,0019",2055,92,176
+4117008,Nova Fátima,4,Sul,41,Paraná,.,,411700800001,Bairro dos Messias,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"283,4229166",7225,3264,3264,0,"2,6","0,0026",2734,124,406
+4117057,Nova Laranjeiras,4,Sul,41,Paraná,.,,411705700012,Aldeia Indígena Vila Batista,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"1210,2047638",12074,4953,4950,3,"3,0","0,0037",4016,366,568
+4117107,Nova Londrina,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"269,3887941",12923,5349,5341,8,"2,7","0,0145",4753,137,451
+4117206,Nova Olímpia,4,Sul,41,Paraná,4117206002,Vila Rural Nova Olímpia,.,,4104,Maringá,410016,Umuarama,.,,"136,3474051",5833,2679,2676,3,"2,6","0,0013",2267,81,328
+4117214,Nova Santa Bárbara,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"76,8874126",4184,1868,1868,0,"2,6","0,0038",1600,75,193
+4117222,Nova Santa Rosa,4,Sul,41,Paraná,4117222001,Vila Cristal,.,,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"204,6652868",8322,3518,3517,1,"2,7","0,0354",3104,144,269
+4117255,Nova Prata do Iguaçu,4,Sul,41,Paraná,4117255004,Moradas Iguaçu Residenze,.,,4103,Cascavel,410012,Dois Vizinhos,.,,"352,5649374",12699,4935,4933,2,"2,8","0,0046",4518,359,56
+4117271,Nova Tebas,4,Sul,41,Paraná,4117271001,Bela Vista,.,,4102,Guarapuava,410005,Pitanga,.,,"545,6862574",6848,3148,3145,3,"2,7","0,0016",2552,175,418
+4117297,Novo Itacolomi,4,Sul,41,Paraná,.,,.,,4105,Londrina,410023,Apucarana,.,,"161,4107514",3125,1435,1435,0,"2,7","0,0086",1160,120,155
+4117305,Ortigueira,4,Sul,41,Paraná,4117305001,Vila Andradina,.,,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"2429,5198883",24192,11423,11408,15,"2,8","0,0938",8750,1036,1622
+4117404,Ourizona,4,Sul,41,Paraná,4117404001,Vila Rural Antônio Picoli,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"176,4568550",3187,1458,1457,1,"2,7","0,0276",1196,77,184
+4117453,Ouro Verde do Oeste,4,Sul,41,Paraná,4117453001,São Sebastião,.,,4103,Cascavel,410008,Toledo,4127700,Toledo/PR,"293,0422340",6785,2893,2890,3,"2,7","0,0521",2475,131,284
+4117503,Paiçandu,4,Sul,41,Paraná,.,,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"171,3788251",45962,19074,19070,4,"2,8","0,0545",16559,249,2262
+4117602,Palmas,4,Sul,41,Paraná,.,,411760200006,Aldeia Indígena Cretã,4103,Cascavel,410010,Pato Branco,.,,"1557,9034306",48247,17370,17358,12,"2,9","0,0062",16323,272,763
+4117701,Palmeira,4,Sul,41,Paraná,.,,411770100004,Santa Bárbara,4106,Ponta Grossa,410027,Ponta Grossa,.,,"1470,0723389",33855,14904,14887,17,"2,8","0,0755",12170,1170,1547
+4117800,Palmital,4,Sul,41,Paraná,4117800001,Sol Nascente,.,,4102,Guarapuava,410005,Pitanga,.,,"817,6465777",13033,6097,6094,3,"2,7","0,0290",4751,430,913
+4117909,Palotina,4,Sul,41,Paraná,4117909001,Vila Santo Antônio,.,,4103,Cascavel,410008,Toledo,.,,"651,2377421",35011,15188,15178,10,"2,8","0,0437",12666,1019,1493
+4118006,Paraíso do Norte,4,Sul,41,Paraná,.,,411800600001,Vila Rural Ouro Verde,4104,Maringá,410017,Paranavaí,.,,"204,5639491",13245,5547,5543,4,"2,7","0,0002",4900,95,548
+4118105,Paranacity,4,Sul,41,Paraná,4118105001,Vila Rural Monte Alto,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"348,6306292",9557,4713,4708,5,"2,7","0,0014",3494,174,1040
+4118204,Paranaguá,4,Sul,41,Paraná,.,,411820400017,Nova Brasília,4101,Curitiba,410002,Paranaguá,4118204,Paranaguá,"822,8378343",145829,59236,59081,155,"3,0","0,0767",49033,2713,7335
+4118303,Paranapoema,4,Sul,41,Paraná,.,,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"175,8749921",2398,1111,1109,2,"2,6","0,0055",911,37,161
+4118402,Paranavaí,4,Sul,41,Paraná,4118402008,Condomínio Bougainville,.,,4104,Maringá,410017,Paranavaí,.,,"1202,2657173",92001,39538,39500,38,"2,7","0,0351",34325,848,4327
+4118451,Pato Bragado,4,Sul,41,Paraná,4118451002,Loteamento Liberdade,.,,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"135,6004842",5733,2397,2394,3,"2,7","0,0260",2117,148,129
+4118501,Pato Branco,4,Sul,41,Paraná,4118501001,Bom Retiro,.,,4103,Cascavel,410010,Pato Branco,.,,"539,1079715",91836,38922,38880,42,"2,7","0,0430",34343,1484,3053
+4118600,Paula Freitas,4,Sul,41,Paraná,4118600002,Vargem Grande,.,,4101,Curitiba,410003,União da Vitória,.,,"421,4085131",5666,2681,2681,0,"2,8","0,0136",2058,265,358
+4118709,Paulo Frontin,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410003,União da Vitória,.,,"363,3511146",6343,2780,2775,5,"2,7","0,0221",2304,183,288
+4118808,Peabiru,4,Sul,41,Paraná,4118808001,Silviolândia,.,,4104,Maringá,410015,Campo Mourão,.,,"468,5944153",13346,5826,5824,2,"2,7","0,0347",5012,207,605
+4118857,Perobal,4,Sul,41,Paraná,4118857001,Cedro,.,,4104,Maringá,410016,Umuarama,.,,"409,0496457",7189,3325,3325,0,"2,7","0,0462",2642,194,489
+4118907,Pérola,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"236,1859525",11878,5793,5785,8,"2,6","0,0121",4538,138,1109
+4119004,Pérola d'Oeste,4,Sul,41,Paraná,.,,411900400001,Esquina Gaúcha,4103,Cascavel,410009,Francisco Beltrão,.,,"205,2786104",6221,2737,2735,2,"2,6","0,0000",2403,105,227
+4119103,Piên,4,Sul,41,Paraná,4119103002,Paranazinho,.,,4101,Curitiba,410001,Curitiba,.,,"254,7922908",13655,5641,5640,1,"2,9","0,0051",4708,453,479
+4119152,Pinhais,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"60,8693763",127019,51243,51228,15,"2,8","0,0373",45901,808,4519
+4119202,Pinhalão,4,Sul,41,Paraná,.,,.,,4105,Londrina,410026,Ibaiti,.,,"220,6254061",6566,2935,2931,4,"2,7","0,0041",2423,176,332
+4119251,Pinhal de São Bento,4,Sul,41,Paraná,4119251001,União,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"97,4634070",2761,1103,1103,0,"2,9","0,0010",956,35,112
+4119301,Pinhão,4,Sul,41,Paraná,4119301002,Recanto Verde,.,,4102,Guarapuava,410004,Guarapuava,.,,"2001,5875912",29886,13830,13823,7,"2,9","0,0122",10430,1329,2064
+4119400,Piraí do Sul,4,Sul,41,Paraná,4119400001,Bairro da Ressaca,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"1345,4177404",23651,10183,10166,17,"2,8","0,0048",8306,684,1176
+4119509,Piraquara,4,Sul,41,Paraná,4119509002,Jardim dos Estados III,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"227,0417561",118730,43693,43633,60,"2,9","0,0484",38054,1184,4395
+4119608,Pitanga,4,Sul,41,Paraná,4119608005,Vila Rural Rio XV,.,,4102,Guarapuava,410005,Pitanga,.,,"1663,7472180",33567,14205,14195,10,"2,7","0,0539",12312,584,1299
+4119657,Pitangueiras,4,Sul,41,Paraná,4119657002,Vila Rural Ernesto Sgorlon,.,,4105,Londrina,410021,Londrina,.,,"123,2293242",3046,1251,1251,0,"2,8","0,0318",1100,32,119
+4119707,Planaltina do Paraná,4,Sul,41,Paraná,.,,411970700001,Gauchinha,4104,Maringá,410017,Paranavaí,.,,"356,1915845",4070,1808,1807,1,"2,8","0,0095",1473,86,248
+4119806,Planalto,4,Sul,41,Paraná,4119806001,Valério,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"346,2409191",14374,5690,5686,4,"2,7","0,0004",5326,86,274
+4119905,Ponta Grossa,4,Sul,41,Paraná,4119905003,Pinheirinhos,.,,4106,Ponta Grossa,410027,Ponta Grossa,4119905,Ponta Grossa/PR,"2054,7322610",358371,156341,156214,127,"2,8","0,0551",127711,6614,21889
+4119954,Pontal do Paraná,4,Sul,41,Paraná,.,,411995400001,Aldeia Indígena Guaviraty,4101,Curitiba,410002,Paranaguá,.,,"200,4102923",30425,36881,36800,81,"2,6","0,0451",11738,22606,2456
+4120002,Porecatu,4,Sul,41,Paraná,4120002001,Condomínio Porto das Águas,.,,4105,Londrina,410021,Londrina,.,,"291,6627081",11624,5206,5201,5,"2,6","0,0363",4349,290,562
+4120101,Porto Amazonas,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410027,Ponta Grossa,.,,"186,5806696",4098,1881,1877,4,"2,8","0,0326",1472,168,237
+4120150,Porto Barreiro,4,Sul,41,Paraná,4120150001,Água do Boi,.,,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"361,0205035",3110,1396,1395,1,"2,7","0,0009",1133,79,183
+4120200,Porto Rico,4,Sul,41,Paraná,.,,.,,4104,Maringá,410020,Loanda,.,,"217,6757289",3182,2792,2783,9,"2,8","0,0460",1130,1398,255
+4120309,Porto Vitória,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410003,União da Vitória,.,,"213,0128706",3562,1647,1645,2,"2,9","0,0121",1238,226,181
+4120333,Prado Ferreira,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"152,8762996",3709,1842,1840,2,"2,7","0,0219",1371,71,398
+4120358,Pranchita,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"226,1397420",5737,2452,2450,2,"2,7","0,0112",2148,107,195
+4120408,Presidente Castelo Branco,4,Sul,41,Paraná,4120408002,Vila Rural Angelim Avanci,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"155,7340312",4336,1826,1826,0,"2,8","0,0225",1557,57,212
+4120507,Primeiro de Maio,4,Sul,41,Paraná,4120507008,Irineu Estrada,.,,4105,Londrina,410021,Londrina,.,,"414,4417061",10082,5233,5230,3,"2,6","0,0113",3808,813,609
+4120606,Prudentópolis,4,Sul,41,Paraná,.,,412060600005,Jesuíno Marcondes,4102,Guarapuava,410004,Guarapuava,.,,"2247,1411295",49393,21018,20989,29,"2,8","0,0079",17697,1243,2049
+4120655,Quarto Centenário,4,Sul,41,Paraná,.,,412065500003,Jóia,4104,Maringá,410015,Campo Mourão,.,,"321,8749827",4201,1856,1856,0,"2,7","0,0058",1547,80,229
+4120705,Quatiguá,4,Sul,41,Paraná,.,,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"112,6892333",8099,3626,3624,2,"2,6","0,0248",3149,136,339
+4120804,Quatro Barras,4,Sul,41,Paraná,.,,412080400001,Palmitalzinho,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"180,4711511",24191,9786,9775,11,"2,9","0,0467",8464,465,846
+4120853,Quatro Pontes,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410013,Marechal Cândido Rondon,.,,"114,3925268",4480,1866,1863,3,"2,6","0,0654",1696,50,117
+4120903,Quedas do Iguaçu,4,Sul,41,Paraná,.,,412090300002,Dom Tomás Balduíno,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"821,5032056",30738,13058,13048,10,"2,7","0,0240",11155,567,1326
+4121000,Querência do Norte,4,Sul,41,Paraná,4121000001,Porto Querência,.,,4104,Maringá,410020,Loanda,.,,"914,7630622",10685,5215,5206,9,"2,7","0,0366",3934,543,729
+4121109,Quinta do Sol,4,Sul,41,Paraná,4121109001,Barra do Mourão,.,,4104,Maringá,410015,Campo Mourão,.,,"326,1768373",5001,2247,2246,1,"2,7","0,0277",1842,155,249
+4121208,Quitandinha,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,.,,"447,0236271",18398,9191,9186,5,"2,7","0,0160",6770,1585,831
+4121257,Ramilândia,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"237,1957240",4221,1781,1780,1,"2,9","0,0376",1462,138,180
+4121307,Rancho Alegre,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"167,6458600",3512,1730,1730,0,"2,5","0,0007",1412,152,166
+4121356,Rancho Alegre D'Oeste,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"241,3863791",2618,1111,1111,0,"2,7","0,0165",969,35,107
+4121406,Realeza,4,Sul,41,Paraná,4121406001,Alto Boa Vista,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"353,4161638",19247,8178,8160,18,"2,6","0,0004",7429,219,512
+4121505,Rebouças,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410029,Irati,.,,"481,8396792",14514,6235,6229,6,"2,7","0,0068",5313,340,576
+4121604,Renascença,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"425,2734875",6845,2911,2911,0,"2,7","0,0028",2501,121,289
+4121703,Reserva,4,Sul,41,Paraná,4121703001,Leonardos,.,,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"1635,5351415",24573,10946,10939,7,"2,7","0,0653",8990,652,1297
+4121752,Reserva do Iguaçu,4,Sul,41,Paraná,4121752001,Vila Copel,.,,4102,Guarapuava,410004,Guarapuava,.,,"834,2321536",6553,2945,2937,8,"2,9","0,0133",2250,255,432
+4121802,Ribeirão Claro,4,Sul,41,Paraná,4121802002,Condomínio Águas Claras,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"629,2239337",12364,6335,6328,7,"2,7","0,0044",4583,1019,726
+4121901,Ribeirão do Pinhal,4,Sul,41,Paraná,.,,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"374,7321931",13060,6010,5986,24,"2,6","0,0314",4903,264,819
+4122008,Rio Azul,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410029,Irati,.,,"599,0556619",14025,5846,5834,12,"2,8","0,0073",4934,298,602
+4122107,Rio Bom,4,Sul,41,Paraná,.,,.,,4105,Londrina,410023,Apucarana,.,,"177,8356869",3197,1574,1573,1,"2,5","0,0225",1243,95,235
+4122156,Rio Bonito do Iguaçu,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"681,4060082",13929,5720,5718,2,"2,9","0,0004",4831,455,432
+4122172,Rio Branco do Ivaí,4,Sul,41,Paraná,4122172001,Porto Espanhol,.,,4105,Londrina,410025,Ivaiporã,.,,"376,1092112",3808,1790,1788,2,"2,8","0,0102",1376,180,232
+4122206,Rio Branco do Sul,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"811,4247292",37558,15359,15351,8,"2,8","0,0005",13319,1235,797
+4122305,Rio Negro,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410001,Curitiba,.,,"604,1384615",31324,12828,12820,8,"2,8","0,0162",10998,585,1237
+4122404,Rolândia,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"459,0243673",71670,29315,29299,16,"2,8","0,0154",25787,488,3024
+4122503,Roncador,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"742,1209309",11251,5059,5054,5,"2,6","0,0148",4334,207,513
+4122602,Rondon,4,Sul,41,Paraná,.,,412260200001,Bernadelli,4104,Maringá,410018,Cianorte,.,,"555,1247310",9097,3951,3951,0,"2,7","0,0136",3374,108,469
+4122651,Rosário do Ivaí,4,Sul,41,Paraná,4122651002,Campineiro do Sul,.,,4105,Londrina,410025,Ivaiporã,.,,"377,4696789",5435,2713,2709,4,"2,6","0,0067",2080,204,425
+4122701,Sabáudia,4,Sul,41,Paraná,.,,.,,4105,Londrina,410021,Londrina,.,,"190,3290580",8822,3951,3951,0,"2,8","0,0161",3170,216,565
+4122800,Salgado Filho,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"181,0148561",4075,1826,1824,2,"2,6","0,0006",1555,94,175
+4122909,Salto do Itararé,4,Sul,41,Paraná,4122909002,Guabiroba,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"200,5195602",5192,2678,2676,2,"2,6","0,0045",1999,286,391
+4123006,Salto do Lontra,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410012,Dois Vizinhos,.,,"312,7169586",15223,5859,5858,1,"2,7","0,0094",5635,53,170
+4123105,Santa Amélia,4,Sul,41,Paraná,.,,412310500001,Aldeia Indígena Laranjinha,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"78,0446541",3394,1583,1582,1,"2,6","0,0046",1293,79,210
+4123204,Santa Cecília do Pavão,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"105,0755693",3365,1605,1604,1,"2,6","0,0061",1301,79,224
+4123303,Santa Cruz de Monte Castelo,4,Sul,41,Paraná,.,,412330300001,Patrimônio Ivaína,4104,Maringá,410020,Loanda,.,,"442,0131239",8613,3775,3772,3,"2,7","0,0310",3226,100,446
+4123402,Santa Fé,4,Sul,41,Paraná,4123402001,Vila Rural João Torrenho Roldan,.,,4104,Maringá,410014,Maringá,.,,"276,2410449",11378,5199,5195,4,"2,7","0,0002",4258,198,739
+4123501,Santa Helena,4,Sul,41,Paraná,4123501006,Moreninha,.,,4103,Cascavel,410008,Toledo,.,,"754,7007017",25492,10933,10928,5,"2,7","0,0210",9531,465,932
+4123600,Santa Inês,4,Sul,41,Paraná,4123600001,Marinas do Paranapanema,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"156,9349613",1748,945,944,1,"2,6","0,0030",677,183,84
+4123709,Santa Isabel do Ivaí,4,Sul,41,Paraná,.,,.,,4104,Maringá,410020,Loanda,.,,"349,4970994",8912,4063,4060,3,"2,6","0,0055",3469,132,459
+4123808,Santa Izabel do Oeste,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"321,1823394",14070,5288,5287,1,"2,7","0,0006",5179,49,59
+4123824,Santa Lúcia,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,.,,"126,8129479",3644,1644,1643,1,"2,6","0,0014",1389,124,130
+4123857,Santa Maria do Oeste,4,Sul,41,Paraná,.,,.,,4102,Guarapuava,410005,Pitanga,.,,"836,6690983",9934,4465,4462,3,"2,8","0,0078",3607,203,652
+4123907,Santa Mariana,4,Sul,41,Paraná,.,,412390700001,Quinzópolis,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"427,1933247",11066,5152,5149,3,"2,6","0,0190",4220,225,704
+4123956,Santa Mônica,4,Sul,41,Paraná,.,,.,,4104,Maringá,410020,Loanda,.,,"259,9568451",3356,1553,1553,0,"2,7","0,0016",1252,33,268
+4124004,Santana do Itararé,4,Sul,41,Paraná,.,,412400400002,Campininha,4105,Londrina,410022,Santo Antônio da Platina,.,,"251,2690619",5514,2696,2693,3,"2,6","0,0010",2099,267,327
+4124020,Santa Tereza do Oeste,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410006,Cascavel,4104808,Cascavel/PR,"326,1902438",13174,5291,5290,1,"2,8","0,0658",4668,200,422
+4124053,Santa Terezinha de Itaipu,4,Sul,41,Paraná,.,,412405300006,Chácaras Costa Oeste,4103,Cascavel,410007,Foz do Iguaçu,4108304,Internacional de Foz do Iguaçu/Brasil - Ciudad del Este/Paraguai,"268,2578068",24262,9621,9617,4,"2,8","0,0605",8621,285,711
+4124103,Santo Antônio da Platina,4,Sul,41,Paraná,4124103001,Platina,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"721,4718074",44369,19341,19322,19,"2,7","0,0127",16080,853,2389
+4124202,Santo Antônio do Caiuá,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"219,0679830",2493,1205,1205,0,"2,5","0,0286",980,89,136
+4124301,Santo Antônio do Paraíso,4,Sul,41,Paraná,.,,412430100001,Vila Rural Renascer,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"167,0139811",2125,1066,1066,0,"2,6","0,0085",819,79,168
+4124400,Santo Antônio do Sudoeste,4,Sul,41,Paraná,4124400001,São Sebastião do Florido,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"325,6508661",23673,8422,8414,8,"2,8","0,0246",8402,5,7
+4124509,Santo Inácio,4,Sul,41,Paraná,4124509001,Pousada do Paranapanema,.,,4104,Maringá,410019,Paranacity - Colorado,.,,"280,1327031",6181,3113,3111,2,"2,7","0,0022",2283,516,312
+4124608,São Carlos do Ivaí,4,Sul,41,Paraná,4124608001,Vila Rural Gralha Azul,.,,4104,Maringá,410017,Paranavaí,.,,"225,0788274",6587,2746,2744,2,"2,8","0,0059",2370,62,312
+4124707,São Jerônimo da Serra,4,Sul,41,Paraná,.,,412470700006,Aldeia Indígena São Jerônimo,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"823,7744335",10830,4884,4880,4,"2,7","0,0018",3950,288,642
+4124806,São João,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410010,Pato Branco,.,,"388,0590331",11886,5102,5101,1,"2,6","0,0189",4551,156,394
+4124905,São João do Caiuá,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"304,4132380",5586,2523,2520,3,"2,6","0,0151",2185,67,268
+4125001,São João do Ivaí,4,Sul,41,Paraná,4125001001,Balneário da Prainha do Rio Ivaí,.,,4105,Londrina,410025,Ivaiporã,.,,"353,3313896",10667,5357,5351,6,"2,5","0,0021",4213,426,712
+4125100,São João do Triunfo,4,Sul,41,Paraná,.,,412510000001,Pinhalzinho,4106,Ponta Grossa,410027,Ponta Grossa,.,,"720,4074734",13726,6050,6047,3,"2,8","0,0110",4912,487,648
+4125209,São Jorge d'Oeste,4,Sul,41,Paraná,.,,412520900002,Vila Rural Caminho dos Lagos,4103,Cascavel,410012,Dois Vizinhos,.,,"379,5450922",9378,4359,4357,2,"2,6","0,0045",3561,408,388
+4125308,São Jorge do Ivaí,4,Sul,41,Paraná,4125308002,Aparecida,.,,4104,Maringá,410014,Maringá,.,,"315,0879998",5168,2442,2440,2,"2,7","0,0062",1925,264,251
+4125357,São Jorge do Patrocínio,4,Sul,41,Paraná,.,,.,,4104,Maringá,410016,Umuarama,.,,"406,4132615",6504,3034,3034,0,"2,6","0,0087",2518,89,427
+4125407,São José da Boa Vista,4,Sul,41,Paraná,.,,412540700001,Bairro Mangueirinha,4105,Londrina,410022,Santo Antônio da Platina,.,,"399,6673827",6040,3149,3147,2,"2,6","0,0013",2358,343,446
+4125456,São José das Palmeiras,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410008,Toledo,.,,"182,4189279",3957,1755,1755,0,"2,6","0,0277",1514,65,176
+4125506,São José dos Pinhais,4,Sul,41,Paraná,.,,412550600007,Agaraú,4101,Curitiba,410001,Curitiba,4106902,Curitiba/PR,"946,4349076",329628,137156,137086,70,"2,8","0,0618",117187,4336,15563
+4125555,São Manoel do Paraná,4,Sul,41,Paraná,.,,.,,4104,Maringá,410018,Cianorte,.,,"95,3813503",2138,944,944,0,"2,6","0,0037",808,21,115
+4125605,São Mateus do Sul,4,Sul,41,Paraná,.,,.,,4101,Curitiba,410003,União da Vitória,.,,"1341,7141166",42366,18751,18731,20,"2,7","0,0205",15517,1407,1807
+4125704,São Miguel do Iguaçu,4,Sul,41,Paraná,4125704002,Barro Branco,.,,4103,Cascavel,410007,Foz do Iguaçu,.,,"851,9168488",29122,12068,12061,7,"2,7","0,0464",10692,376,993
+4125753,São Pedro do Iguaçu,4,Sul,41,Paraná,4125753003,São Francisco,.,,4103,Cascavel,410008,Toledo,.,,"308,3237742",5784,2671,2670,1,"2,6","0,0725",2221,121,328
+4125803,São Pedro do Ivaí,4,Sul,41,Paraná,.,,.,,4105,Londrina,410023,Apucarana,.,,"322,6919578",8690,4012,4011,1,"2,6","0,0003",3355,141,515
+4125902,São Pedro do Paraná,4,Sul,41,Paraná,4125902005,Condomínio Royal Garden,.,,4104,Maringá,410020,Loanda,.,,"250,6535852",2661,1637,1637,0,"2,7","0,0020",986,577,74
+4126009,São Sebastião da Amoreira,4,Sul,41,Paraná,.,,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"226,8720596",8063,3462,3458,4,"2,7","0,0080",2986,119,353
+4126108,São Tomé,4,Sul,41,Paraná,.,,.,,4104,Maringá,410018,Cianorte,.,,"218,6233383",5232,2478,2478,0,"2,7","0,0200",1951,113,414
+4126207,Sapopema,4,Sul,41,Paraná,.,,412620700002,Vila Rural das Orquídeas,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"677,6094033",6695,2983,2980,3,"2,8","0,0233",2402,255,323
+4126256,Sarandi,4,Sul,41,Paraná,4126256002,Condomínio Zaúna,.,,4104,Maringá,410014,Maringá,4115200,Maringá/PR,"103,5014325",118455,49850,49844,6,"2,8","0,0244",42865,678,6301
+4126272,Saudade do Iguaçu,4,Sul,41,Paraná,4126272001,"Iate Clube Salto Santiago e Condomínios (Vila Verde, Ilhas do Iguaçu e Santiago)",.,,4103,Cascavel,410010,Pato Branco,.,,"152,0844737",6108,2681,2680,1,"2,9","0,0019",2119,341,220
+4126306,Sengés,4,Sul,41,Paraná,.,,412630600009,Caçador,4106,Ponta Grossa,410027,Ponta Grossa,.,,"1441,3325189",17270,7555,7528,27,"2,8","0,0051",6102,560,866
+4126355,Serranópolis do Iguaçu,4,Sul,41,Paraná,4126355001,Jardinópolis,.,,4103,Cascavel,410007,Foz do Iguaçu,.,,"482,3944416",5007,2079,2079,0,"2,7","0,0369",1841,92,146
+4126405,Sertaneja,4,Sul,41,Paraná,4126405003,Estância Recanto Dourado,.,,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"444,4920719",5616,3042,3041,1,"2,6","0,0014",2191,550,300
+4126504,Sertanópolis,4,Sul,41,Paraná,4126504006,Ecovillas do Lago,.,,4105,Londrina,410021,Londrina,.,,"505,5321807",15930,7543,7541,2,"2,7","0,0353",5839,725,977
+4126603,Siqueira Campos,4,Sul,41,Paraná,.,,412660300003,Guabiroba,4105,Londrina,410022,Santo Antônio da Platina,.,,"278,0347281",22811,10349,10335,14,"2,6","0,0136",8624,689,1022
+4126652,Sulina,4,Sul,41,Paraná,.,,412665200001,Queixo da Anta,4103,Cascavel,410010,Pato Branco,.,,"170,7594084",3440,1548,1546,2,"2,6","0,0015",1340,60,146
+4126678,Tamarana,4,Sul,41,Paraná,.,,412667800005,Vila Rural Agostinho Teixeira,4105,Londrina,410021,Londrina,.,,"472,1549314",10707,4843,4841,2,"2,9","0,0450",3714,354,773
+4126702,Tamboara,4,Sul,41,Paraná,.,,.,,4104,Maringá,410017,Paranavaí,.,,"193,3457395",4880,2220,2220,0,"2,6","0,0027",1865,79,276
+4126801,Tapejara,4,Sul,41,Paraná,.,,.,,4104,Maringá,410018,Cianorte,.,,"591,3986583",15869,6925,6924,1,"2,7","0,0455",5818,224,882
+4126900,Tapira,4,Sul,41,Paraná,.,,412690000002,Ouro Verde,4104,Maringá,410016,Umuarama,.,,"434,3713321",5745,2762,2761,1,"2,5","0,0031",2257,86,418
+4127007,Teixeira Soares,4,Sul,41,Paraná,.,,.,,4106,Ponta Grossa,410029,Irati,.,,"902,7932561",9547,4077,4072,5,"2,9","0,0189",3327,308,437
+4127106,Telêmaco Borba,4,Sul,41,Paraná,.,,412710600008,Sadi de Brito,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"1382,8599053",75042,30251,30168,83,"2,8","0,0371",26431,879,2858
+4127205,Terra Boa,4,Sul,41,Paraná,4127205002,Vila Rural Nova Jerusalém,.,,4104,Maringá,410018,Cianorte,.,,"320,8499730",17568,7488,7485,3,"2,7","0,0109",6518,122,845
+4127304,Terra Rica,4,Sul,41,Paraná,4127304001,Condomínio Beira Rio,.,,4104,Maringá,410017,Paranavaí,.,,"700,5988499",14842,6957,6951,6,"2,7","0,0470",5527,403,1021
+4127403,Terra Roxa,4,Sul,41,Paraná,4127403001,Alto Alegre,.,,4103,Cascavel,410008,Toledo,.,,"800,8070239",18119,7867,7864,3,"2,7","0,0399",6764,219,881
+4127502,Tibagi,4,Sul,41,Paraná,.,,412750200004,Faxinal dos Mendes,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"2977,9325410",19961,9059,9035,24,"2,8","0,1095",7031,771,1233
+4127601,Tijucas do Sul,4,Sul,41,Paraná,4127601004,Campo Alto,.,,4101,Curitiba,410001,Curitiba,.,,"671,8889009",17621,9643,9638,5,"2,7","0,0346",6407,1876,1355
+4127700,Toledo,4,Sul,41,Paraná,4127700004,Vila Rural Alto Espigão,.,,4103,Cascavel,410008,Toledo,4127700,Toledo/PR,"1198,0489829",150470,63726,63689,37,"2,7","0,0690",56405,1487,5797
+4127809,Tomazina,4,Sul,41,Paraná,4127809001,Barro Preto,.,,4105,Londrina,410022,Santo Antônio da Platina,.,,"591,4380107",8426,4258,4257,1,"2,6","0,0069",3197,435,625
+4127858,Três Barras do Paraná,4,Sul,41,Paraná,4127858001,Santo Izidoro,.,,4103,Cascavel,410006,Cascavel,.,,"505,5051078",11135,5492,5483,9,"2,7","0,0271",4102,784,597
+4127882,Tunas do Paraná,4,Sul,41,Paraná,.,,412788200002,Pocinhas,4101,Curitiba,410001,Curitiba,.,,"668,4780432",6219,2774,2764,10,"3,0","0,0446",2106,176,482
+4127908,Tuneiras do Oeste,4,Sul,41,Paraná,4127908001,Cuaraitava,.,,4104,Maringá,410018,Cianorte,.,,"698,8709489",8067,3658,3658,0,"2,6","0,0104",3075,150,433
+4127957,Tupãssi,4,Sul,41,Paraná,4127957003,Palmitolândia,.,,4103,Cascavel,410008,Toledo,.,,"299,7690940",8077,3421,3419,2,"2,7","0,0371",3046,94,279
+4127965,Turvo,4,Sul,41,Paraná,.,,412796500005,Aldeia Indígena Marrecas Kaikang,4102,Guarapuava,410004,Guarapuava,.,,"938,9655203",14231,6091,6086,5,"2,8","0,0036",5019,457,610
+4128005,Ubiratã,4,Sul,41,Paraná,.,,.,,4104,Maringá,410015,Campo Mourão,.,,"652,5811131",24749,10487,10475,12,"2,7","0,0299",9229,339,907
+4128104,Umuarama,4,Sul,41,Paraná,.,,412810400003,Nova Jerusalém,4104,Maringá,410016,Umuarama,4128104,Umuarama/PR,"1234,5367903",117095,52387,52335,52,"2,6","0,0242",44280,2016,6039
+4128203,União da Vitória,4,Sul,41,Paraná,4128203001,São Domingos,.,,4101,Curitiba,410003,União da Vitória,.,,"719,9978068",55033,23401,23370,31,"2,7","0,0420",19993,1170,2207
+4128302,Uniflor,4,Sul,41,Paraná,4128302001,Conjunto das Grevíleas,.,,4104,Maringá,410014,Maringá,.,,"94,8194376",2136,1003,1003,0,"2,7","0,0037",806,44,153
+4128401,Uraí,4,Sul,41,Paraná,.,,412840100001,Seção São Paulo,4105,Londrina,410024,Cornélio Procópio ¿ Bandeirantes,.,,"237,8097023",10406,4918,4914,4,"2,6","0,0148",4043,112,759
+4128500,Wenceslau Braz,4,Sul,41,Paraná,.,,412850000006,Agrovila do PA Vila Rural Sol Nascente,4105,Londrina,410022,Santo Antônio da Platina,.,,"397,9160964",19188,8404,8393,11,"2,7","0,0059",7101,390,902
+4128534,Ventania,4,Sul,41,Paraná,.,,412853400001,Agrovila do PA Vila Rural Ventania,4106,Ponta Grossa,410028,Telêmaco Borba,.,,"819,3338905",9681,4166,4160,6,"2,8","0,0006",3451,198,511
+4128559,Vera Cruz do Oeste,4,Sul,41,Paraná,4128559001,São Sebastião,.,,4103,Cascavel,410006,Cascavel,.,,"327,0899948",8215,3817,3816,1,"2,6","0,0700",3141,324,351
+4128609,Verê,4,Sul,41,Paraná,4128609002,Águas do Verê,.,,4103,Cascavel,410009,Francisco Beltrão,.,,"311,8012587",7932,3412,3412,0,"2,7","0,0068",2928,141,343
+4128625,Alto Paraíso,4,Sul,41,Paraná,.,,412862500001,Porto Figueira,4104,Maringá,410016,Umuarama,.,,"967,7718225",3055,1768,1767,1,"2,6","0,0052",1152,376,239
+4128633,Doutor Ulysses,4,Sul,41,Paraná,.,,412863300003,Comunidade Quilombola Gramadinhos,4101,Curitiba,410001,Curitiba,.,,"777,4817646",5697,3017,3008,9,"2,8","0,0048",2068,360,580
+4128658,Virmond,4,Sul,41,Paraná,.,,.,,4103,Cascavel,410011,Laranjeiras do Sul - Quedas do Iguaçu,.,,"249,0938686",3811,1693,1693,0,"2,7","0,0014",1405,86,202
+4128708,Vitorino,4,Sul,41,Paraná,4128708002,São João,.,,4103,Cascavel,410010,Pato Branco,.,,"308,2176463",9706,3925,3921,4,"2,8","0,0356",3485,132,304
+4128807,Xambrê,4,Sul,41,Paraná,4128807001,Pindorama,.,,4104,Maringá,410016,Umuarama,.,,"359,7124693",5798,2852,2849,3,"2,6","0,0050",2202,223,424

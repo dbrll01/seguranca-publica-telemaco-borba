@@ -1,0 +1,7029 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T12:16:08Z",
+    "timestamp_areas_base": "2026-12-16T06:31:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 415523558,
+  "lat": -24.3273004,
+  "lon": -50.6354850,
+  "tags": {
+    "IBGE:GEOCODIGO": "412710605",
+    "name": "Telêmaco Borba",
+    "population": "68584",
+    "source": "IBGE",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 2110343047,
+  "lat": -24.3037068,
+  "lon": -50.6154154,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Desativado"
+  }
+},
+{
+  "type": "node",
+  "id": 2110350246,
+  "lat": -24.3037606,
+  "lon": -50.6056307,
+  "tags": {
+    "name": "Ikape",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2111910498,
+  "lat": -24.3256720,
+  "lon": -50.6206587,
+  "tags": {
+    "name": "Hotel Italia",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2657522762,
+  "lat": -24.3358221,
+  "lon": -50.6155464,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "26",
+    "addr:postcode": "84264-180",
+    "addr:street": "Travessa Solimões",
+    "name": "Supermercado Kibaratão",
+    "operator": "Silas Lemes",
+    "phone": "+55 42 3272-2303",
+    "shop": "supermarket",
+    "website": "http://spkibaratao.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 3195538442,
+  "lat": -24.3085410,
+  "lon": -50.6105307,
+  "tags": {
+    "aerialway": "yes",
+    "name": "Harmonia",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 3195538445,
+  "lat": -24.3084810,
+  "lon": -50.6106412,
+  "tags": {
+    "aerialway": "yes",
+    "name": "Harmonia",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 3430110600,
+  "lat": -24.3304557,
+  "lon": -50.6214082,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Posto Catedral",
+    "operator": "shell"
+  }
+},
+{
+  "type": "node",
+  "id": 3430117239,
+  "lat": -24.3294854,
+  "lon": -50.6218292,
+  "tags": {
+    "amenity": "townhall",
+    "name": "Prefeitura Municipal de Telêmaco Borba"
+  }
+},
+{
+  "type": "node",
+  "id": 3430123799,
+  "lat": -24.3261877,
+  "lon": -50.6172702,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "30",
+    "addr:postcode": "84261-350",
+    "addr:street": "Avenida Chanceler Horácio Laffer",
+    "addr:suburb": "Centro",
+    "name": "Só tintas",
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa 08:30-12:00",
+    "payment:cash": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+55 42 3273 3633",
+    "shop": "paint"
+  }
+},
+{
+  "type": "node",
+  "id": 3430125223,
+  "lat": -24.3265825,
+  "lon": -50.6165045,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "695",
+    "addr:street": "Avenida Paraná",
+    "addr:suburb": "Centro",
+    "amenity": "restaurant",
+    "cuisine": "self_service",
+    "delivery": "yes",
+    "name": "Restaurante Bom Gosto Self Service",
+    "opening_hours": "Mo-Fr 11:00-14:30",
+    "outdoor_seating": "no",
+    "phone": "+55 42 32732416",
+    "smoking": "outside",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3430127825,
+  "lat": -24.3339332,
+  "lon": -50.6258097,
+  "tags": {
+    "brand": "Volkswagen",
+    "brand:wikidata": "Q246",
+    "name": "Barigui Concessionario Volkswagen",
+    "operator": "Volkswagen",
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 3430143786,
+  "lat": -24.3310124,
+  "lon": -50.6263769,
+  "tags": {
+    "name": "Secretaria Municipal de Educação",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3430143787,
+  "lat": -24.3266597,
+  "lon": -50.6265415,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ipiranga",
+    "name": "Posto Rota 400",
+    "operator": "Ipiranga"
+  }
+},
+{
+  "type": "node",
+  "id": 3430143790,
+  "lat": -24.3275717,
+  "lon": -50.6347266,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Vitoria"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170278,
+  "lat": -24.3275518,
+  "lon": -50.6166297,
+  "tags": {
+    "name": "Hotel Salvatori",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170279,
+  "lat": -24.3284733,
+  "lon": -50.6164214,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizzaria Torre"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170280,
+  "lat": -24.3286291,
+  "lon": -50.6159639,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Panificadora, Restaurante e Lanchonete Tec´s"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170284,
+  "lat": -24.3321686,
+  "lon": -50.6238813,
+  "tags": {
+    "name": "Supermercado Central",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170286,
+  "lat": -24.3325401,
+  "lon": -50.6234923,
+  "tags": {
+    "amenity": "dojo",
+    "name": "Academia Coliseu",
+    "sport": "fitness",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170290,
+  "lat": -24.3343017,
+  "lon": -50.6254329,
+  "tags": {
+    "brand": "Honda",
+    "brand:wikidata": "Q9584",
+    "name": "Honda",
+    "shop": "motorcycle"
+  }
+},
+{
+  "type": "node",
+  "id": 3430170291,
+  "lat": -24.3273354,
+  "lon": -50.6214328,
+  "tags": {
+    "amenity": "post_office"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172893,
+  "lat": -24.3244059,
+  "lon": -50.6218986,
+  "tags": {
+    "amenity": "bank",
+    "brand": "Banco do Brasil",
+    "brand:wikidata": "Q610817",
+    "name": "Banco do Brasil"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172894,
+  "lat": -24.3245779,
+  "lon": -50.6214788,
+  "tags": {
+    "name": "Supermercado Verona 1",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172895,
+  "lat": -24.3231889,
+  "lon": -50.6206058,
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Itaú Unibanco",
+    "brand:wikidata": "Q1424293",
+    "name": "Itaú"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172896,
+  "lat": -24.3245059,
+  "lon": -50.6170037,
+  "tags": {
+    "amenity": "bank",
+    "brand": "Caixa Econômica Federal",
+    "brand:wikidata": "Q835283",
+    "name": "Caixa Econômica Federal"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172897,
+  "lat": -24.3249319,
+  "lon": -50.6172985,
+  "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Sicoob",
+    "brand:wikidata": "Q28679754",
+    "name": "Sicoob"
+  }
+},
+{
+  "type": "node",
+  "id": 3430172898,
+  "lat": -24.3242796,
+  "lon": -50.6175250,
+  "tags": {
+    "amenity": "bank",
+    "brand": "Sicredi",
+    "brand:wikidata": "Q3483060",
+    "name": "Sicredi"
+  }
+},
+{
+  "type": "node",
+  "id": 3430755779,
+  "lat": -24.3263268,
+  "lon": -50.6165967,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Saúde"
+  }
+},
+{
+  "type": "node",
+  "id": 3430755780,
+  "lat": -24.3268277,
+  "lon": -50.6164660,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "HiperFarma",
+    "operator": "Hiperfarma"
+  }
+},
+{
+  "type": "node",
+  "id": 3430755782,
+  "lat": -24.3295404,
+  "lon": -50.6157481,
+  "tags": {
+    "amenity": "pharmacy",
+    "brand": "Droga Raia",
+    "brand:wikidata": "Q10357101",
+    "healthcare": "pharmacy",
+    "name": "Droga Raia"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758696,
+  "lat": -24.3320361,
+  "lon": -50.6176278,
+  "tags": {
+    "amenity": "police",
+    "name": "Carceragem Policia Civil"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758697,
+  "lat": -24.3335815,
+  "lon": -50.6161399,
+  "tags": {
+    "name": "Detran",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758702,
+  "lat": -24.3255424,
+  "lon": -50.6226448,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "Pasteis,_lanches_e_self_service_no_almoço",
+    "name": "Pastelaria Agua na Boca",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758707,
+  "lat": -24.3307834,
+  "lon": -50.6205571,
+  "tags": {
+    "amenity": "car_wash",
+    "name": "Lavauto São José e troca de oleo"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758708,
+  "lat": -24.3309529,
+  "lon": -50.6204758,
+  "tags": {
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758709,
+  "lat": -24.3229744,
+  "lon": -50.6175939,
+  "tags": {
+    "amenity": "school",
+    "name": "Escola de Ingles FISK"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758710,
+  "lat": -24.3220867,
+  "lon": -50.6180485,
+  "tags": {
+    "name": "Panificadora e Lanchonete Kituti´s",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 3430758711,
+  "lat": -24.3276278,
+  "lon": -50.6248932,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Fleming"
+  }
+},
+{
+  "type": "node",
+  "id": 3430760417,
+  "lat": -24.3349431,
+  "lon": -50.6403953,
+  "tags": {
+    "amenity": "school",
+    "name": "Dom Bosco"
+  }
+},
+{
+  "type": "node",
+  "id": 3431617019,
+  "lat": -24.3325278,
+  "lon": -50.6358093,
+  "tags": {
+    "amenity": "police",
+    "name": "Delegacia de Policia Civil"
+  }
+},
+{
+  "type": "node",
+  "id": 3431617024,
+  "lat": -24.3330747,
+  "lon": -50.6519711,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Catolica Bairro Bandeirantes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 3431962037,
+  "lat": -24.3331653,
+  "lon": -50.6524157,
+  "tags": {
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 3433933538,
+  "lat": -24.3260746,
+  "lon": -50.6172221,
+  "tags": {
+    "government": "register_office",
+    "name": "Cartorio de Protestos",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3433933540,
+  "lat": -24.3252643,
+  "lon": -50.6218610,
+  "tags": {
+    "government": "register_office",
+    "name": "Cartorio de registro Civil",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3433933541,
+  "lat": -24.3254586,
+  "lon": -50.6218757,
+  "tags": {
+    "government": "register_office",
+    "name": "Cartorio de Registro de Imoveis",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3433933542,
+  "lat": -24.3281479,
+  "lon": -50.6247709,
+  "tags": {
+    "government": "register_office",
+    "name": "Cartorio de Notas",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3433933543,
+  "lat": -24.3295316,
+  "lon": -50.6209356,
+  "tags": {
+    "government": "legislative",
+    "name": "Câmara Municipal de Telemaco Borba",
+    "office": "government",
+    "opening_hours": "Mo-Fr 12:00-18:00",
+    "phone": "+55 42 3272 1461",
+    "toilets": "yes",
+    "website": "https://www.telemacoborba.pr.leg.br",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3433959640,
+  "lat": -24.3289394,
+  "lon": -50.6247666,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "Churrascaria",
+    "name": "Churrascaria Dal Col"
+  }
+},
+{
+  "type": "node",
+  "id": 3433989467,
+  "lat": -24.3353875,
+  "lon": -50.6247713,
+  "tags": {
+    "name": "Panificadora e Lanchonete Pão de Açucar",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 3433989468,
+  "lat": -24.3342731,
+  "lon": -50.6250154,
+  "tags": {
+    "leisure": "fitness_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 3433989469,
+  "lat": -24.3347277,
+  "lon": -50.6265791,
+  "tags": {
+    "leisure": "fitness_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 3433989470,
+  "lat": -24.3355952,
+  "lon": -50.6241490,
+  "tags": {
+    "leisure": "fitness_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429880,
+  "lat": -24.3300053,
+  "lon": -50.6155569,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clinica de Especialidades Pro Saude"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429894,
+  "lat": -24.3298679,
+  "lon": -50.6164377,
+  "tags": {
+    "name": "Fotocopias e material de escritorio",
+    "shop": "stationery"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429895,
+  "lat": -24.3293498,
+  "lon": -50.6158049,
+  "tags": {
+    "name": "Material Eletrico Eletrotrafo",
+    "shop": "hardware"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429896,
+  "lat": -24.3287838,
+  "lon": -50.6159299,
+  "tags": {
+    "name": "Zanata Ferramentas e Ferragens",
+    "shop": "doityourself"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429897,
+  "lat": -24.3289328,
+  "lon": -50.6158937,
+  "tags": {
+    "name": "Agotani loja de roupas",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429898,
+  "lat": -24.3264514,
+  "lon": -50.6165329,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clínica de Especialidades"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429899,
+  "lat": -24.3269437,
+  "lon": -50.6176312,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "cardiology",
+    "name": "Clinica Bem Estar"
+  }
+},
+{
+  "type": "node",
+  "id": 3441429915,
+  "lat": -24.3277379,
+  "lon": -50.6215894,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "cardiology"
+  }
+},
+{
+  "type": "node",
+  "id": 3441433798,
+  "lat": -24.3277516,
+  "lon": -50.6249679,
+  "tags": {
+    "name": "Mercadomoveis",
+    "shop": "furniture"
+  }
+},
+{
+  "type": "node",
+  "id": 3441437793,
+  "lat": -24.3240988,
+  "lon": -50.6209003,
+  "tags": {
+    "brand": "Casas Bahia",
+    "brand:wikidata": "Q5048048",
+    "name": "Casas Bahia",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 3445827481,
+  "lat": -24.3313361,
+  "lon": -50.6257635,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Ponto Quente"
+  }
+},
+{
+  "type": "node",
+  "id": 3445834528,
+  "lat": -24.3307715,
+  "lon": -50.6255261,
+  "tags": {
+    "name": "Oficina Mecanica",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 3445838565,
+  "lat": -24.3290747,
+  "lon": -50.6224140,
+  "tags": {
+    "name": "Previdencia Social",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 3445838566,
+  "lat": -24.3290698,
+  "lon": -50.6232039,
+  "tags": {
+    "name": "Auto Peças",
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "node",
+  "id": 3445838567,
+  "lat": -24.3277317,
+  "lon": -50.6222008,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante Bom Sabor"
+  }
+},
+{
+  "type": "node",
+  "id": 3445838600,
+  "lat": -24.3281264,
+  "lon": -50.6217675,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Drogamais"
+  }
+},
+{
+  "type": "node",
+  "id": 3445851512,
+  "lat": -24.3334947,
+  "lon": -50.6247811,
+  "tags": {
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 3447112350,
+  "lat": -24.3253433,
+  "lon": -50.6228282,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmácias Nissei"
+  }
+},
+{
+  "type": "node",
+  "id": 3447112351,
+  "lat": -24.3254092,
+  "lon": -50.6229154,
+  "tags": {
+    "amenity": "bank",
+    "brand": "Bradesco",
+    "brand:wikidata": "Q806181",
+    "name": "Bradesco"
+  }
+},
+{
+  "type": "node",
+  "id": 3713759018,
+  "lat": -24.3350251,
+  "lon": -50.6411359,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 3744338177,
+  "lat": -24.3300743,
+  "lon": -50.6189882,
+  "tags": {
+    "name": "Venda de Veiculos",
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 3744343925,
+  "lat": -24.3263071,
+  "lon": -50.6173702,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "gynaecology;gastroenterology",
+    "name": "Duo Clin"
+  }
+},
+{
+  "type": "node",
+  "id": 3744343926,
+  "lat": -24.3268925,
+  "lon": -50.6180502,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clinica Moura"
+  }
+},
+{
+  "type": "node",
+  "id": 3744343927,
+  "lat": -24.3264843,
+  "lon": -50.6180877,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sim Clinica de Imagens"
+  }
+},
+{
+  "type": "node",
+  "id": 3744344521,
+  "lat": -24.3259242,
+  "lon": -50.6172019,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "urology",
+    "name": "Clinimed"
+  }
+},
+{
+  "type": "node",
+  "id": 3744344522,
+  "lat": -24.3240994,
+  "lon": -50.6173245,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clinica Marcelo Ekerman"
+  }
+},
+{
+  "type": "node",
+  "id": 3744345004,
+  "lat": -24.3262766,
+  "lon": -50.6163148,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 3744346252,
+  "lat": -24.3298485,
+  "lon": -50.6182326,
+  "tags": {
+    "shop": "florist"
+  }
+},
+{
+  "type": "node",
+  "id": 3744348925,
+  "lat": -24.3257755,
+  "lon": -50.6282479,
+  "tags": {
+    "name": "Picoli",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 3744353289,
+  "lat": -24.3298228,
+  "lon": -50.6179871,
+  "tags": {
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 3773592528,
+  "lat": -24.2856574,
+  "lon": -50.5889175,
+  "tags": {
+    "name": "Parque Ecologico - Klabin",
+    "tourism": "zoo",
+    "zoo": "wildlife_park"
+  }
+},
+{
+  "type": "node",
+  "id": 3844538835,
+  "lat": -24.3295800,
+  "lon": -50.6152721,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "adventist",
+    "name": "Igreja Adventista do Sétimo Dia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 3844538836,
+  "lat": -24.3300885,
+  "lon": -50.6139131,
+  "tags": {
+    "amenity": "pub",
+    "name": "Bar do Tatu"
+  }
+},
+{
+  "type": "node",
+  "id": 3844538838,
+  "lat": -24.3261055,
+  "lon": -50.6167151,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Lanchonete Ponto Azul"
+  }
+},
+{
+  "type": "node",
+  "id": 3844538843,
+  "lat": -24.3244715,
+  "lon": -50.6174530,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Ridan Analises Clinicas"
+  }
+},
+{
+  "type": "node",
+  "id": 3844543916,
+  "lat": -24.3285332,
+  "lon": -50.6251935,
+  "tags": {
+    "name": "Hotel Dalcol *",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3897067026,
+  "lat": -24.3266008,
+  "lon": -50.6424975,
+  "tags": {
+    "name": "Oficina Diesel Carraro",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 4024151514,
+  "lat": -24.3122755,
+  "lon": -50.6110768,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 4088635072,
+  "lat": -24.3251471,
+  "lon": -50.6222738,
+  "tags": {
+    "brand": "O Boticário",
+    "brand:wikidata": "Q7073219",
+    "name": "O Boticário",
+    "shop": "perfumery"
+  }
+},
+{
+  "type": "node",
+  "id": 4141207272,
+  "lat": -24.3349784,
+  "lon": -50.6278694,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 4394789690,
+  "lat": -24.3344293,
+  "lon": -50.6420618,
+  "tags": {
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 4638349671,
+  "lat": -24.3261243,
+  "lon": -50.6172495,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Med Prev"
+  }
+},
+{
+  "type": "node",
+  "id": 4638349672,
+  "lat": -24.3265041,
+  "lon": -50.6175044,
+  "tags": {
+    "amenity": "veterinary",
+    "name": "Clinica Veterinaria Caes e Gatos"
+  }
+},
+{
+  "type": "node",
+  "id": 4791936463,
+  "lat": -24.3259934,
+  "lon": -50.6169202,
+  "tags": {
+    "amenity": "taxi"
+  }
+},
+{
+  "type": "node",
+  "id": 4791936464,
+  "lat": -24.3260847,
+  "lon": -50.6169217,
+  "tags": {
+    "name": "Lanches",
+    "shop": "kiosk"
+  }
+},
+{
+  "type": "node",
+  "id": 4791936465,
+  "lat": -24.3258923,
+  "lon": -50.6165058,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "SIM Imagens"
+  }
+},
+{
+  "type": "node",
+  "id": 4791936466,
+  "lat": -24.3273508,
+  "lon": -50.6173823,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orthodontics;odontologia;otolaryngology",
+    "name": "COE"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232326,
+  "lat": -24.3461077,
+  "lon": -50.4382696,
+  "tags": {
+    "name": "Mirandinha poços da formiga",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232327,
+  "lat": -24.4005717,
+  "lon": -50.4192375,
+  "tags": {
+    "name": "faisqueira rodejan",
+    "name:pt": "faisqueira rodejan",
+    "operator": "Aparício",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232329,
+  "lat": -24.3025257,
+  "lon": -50.6160846,
+  "tags": {
+    "name": "posto imbauzinho",
+    "name:pt": "posto imbauzinho",
+    "operator": "Aparício",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232330,
+  "lat": -24.2528724,
+  "lon": -50.4300526,
+  "tags": {
+    "addr:street": "Aparício",
+    "name": "fazenda velha",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232331,
+  "lat": -24.2203520,
+  "lon": -50.4252930,
+  "tags": {
+    "addr:street": "Aparício",
+    "name": "chaminé",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232332,
+  "lat": -24.1527138,
+  "lon": -50.4597055,
+  "tags": {
+    "name": "vila preta",
+    "name:pt": "vila preta",
+    "operator": "Aparício Jared",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232333,
+  "lat": -24.3785043,
+  "lon": -50.6693994,
+  "tags": {
+    "amenity": "recycling",
+    "name": "briquepar",
+    "name:pt": "briquepar"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232334,
+  "lat": -24.3879573,
+  "lon": -50.5898816,
+  "tags": {
+    "name": "prainha do mandaçaia",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232335,
+  "lat": -24.3618676,
+  "lon": -50.6406689,
+  "tags": {
+    "name": "caverna do mandaçaia",
+    "name:pt": "caverna do mandaçaia",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003232336,
+  "lat": -24.3053475,
+  "lon": -50.5967245,
+  "tags": {
+    "access": "private",
+    "name": "Harmonia Clube",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003244822,
+  "lat": -24.2190226,
+  "lon": -50.4277149,
+  "tags": {
+    "name": "estrada anta brava",
+    "name:en": "Aparício",
+    "name:pt": "estrada anta brava",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5003244823,
+  "lat": -24.2250572,
+  "lon": -50.4588872,
+  "tags": {
+    "name": "rotatória do Miranda",
+    "name:pt": "rotatória do Miranda",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5003254921,
+  "lat": -24.2058507,
+  "lon": -50.6350619,
+  "tags": {
+    "name": "palmas",
+    "name:pt": "palmas",
+    "operator": "Aparício",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5003260322,
+  "lat": -24.4045074,
+  "lon": -50.5722030,
+  "tags": {
+    "name": "restingao",
+    "name:pt": "restingao",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5003265021,
+  "lat": -24.2947453,
+  "lon": -50.5905208,
+  "tags": {
+    "name": "Cemitério Harmonia",
+    "name:pt": "cemitério harmonia",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5004075622,
+  "lat": -24.2797969,
+  "lon": -50.4550559,
+  "tags": {
+    "name": "alto do dez",
+    "name:pt": "alto do dez",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5004075721,
+  "lat": -24.3867229,
+  "lon": -50.4652695,
+  "tags": {
+    "name": "faisqueira",
+    "name:pt": "faisqueira",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5018097024,
+  "lat": -24.2611999,
+  "lon": -50.5221959,
+  "tags": {
+    "name": "codorna branca",
+    "name:pt": "codorna branca",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5018120522,
+  "lat": -24.2810464,
+  "lon": -50.4824184,
+  "tags": {
+    "name": "estrada da tremir",
+    "name:pt": "estrada da tremir",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 5018120721,
+  "lat": -24.2255439,
+  "lon": -50.5249502,
+  "tags": {
+    "name": "estrada do 28",
+    "name:pt": "estrada do 28",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5176857559,
+  "lat": -24.3187093,
+  "lon": -50.6171800,
+  "tags": {
+    "aerialway": "yes",
+    "name": "Telêmaco",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 5176857560,
+  "lat": -24.3186553,
+  "lon": -50.6172945,
+  "tags": {
+    "aerialway": "yes",
+    "name": "Telêmaco",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 5232612452,
+  "lat": -24.3295805,
+  "lon": -50.6172129,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wolff Klabin",
+    "operator": "VINSA",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5232612453,
+  "lat": -24.3297496,
+  "lon": -50.6172450,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wolff Klabin",
+    "operator": "VINSA",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5232612454,
+  "lat": -24.3297861,
+  "lon": -50.6193300,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5232612455,
+  "lat": -24.3299686,
+  "lon": -50.6190897,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627570,
+  "lat": -24.3280324,
+  "lon": -50.6163636,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627571,
+  "lat": -24.3280013,
+  "lon": -50.6164677,
+  "tags": {
+    "shop": "pet"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627572,
+  "lat": -24.3281445,
+  "lon": -50.6161141,
+  "tags": {
+    "amenity": "dentist",
+    "healthcare": "dentist"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627573,
+  "lat": -24.3277625,
+  "lon": -50.6162086,
+  "tags": {
+    "shop": "furniture"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627574,
+  "lat": -24.3228490,
+  "lon": -50.6176136,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Dog King"
+  }
+},
+{
+  "type": "node",
+  "id": 5232627575,
+  "lat": -24.3249436,
+  "lon": -50.6169489,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Presbiteriana",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5646382722,
+  "lat": -24.3920414,
+  "lon": -50.5643048,
+  "tags": {
+    "email": "jaredbenato@gmail.com",
+    "name": "RESTINGÃO",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5646402121,
+  "lat": -24.2939108,
+  "lon": -50.4751269,
+  "tags": {
+    "name": "ESTRADA DA TREMIR",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6089029385,
+  "lat": -24.2135581,
+  "lon": -50.3747110,
+  "tags": {
+    "addr:street": "construído em 1950",
+    "name": "túnel ferroviário embaixo do ramal do Lobo.",
+    "phone": "+55 42 9 9855 8800",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6089033986,
+  "lat": -24.2914672,
+  "lon": -50.5111667,
+  "tags": {
+    "name": "túnel ferroviário harmonia",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6093068865,
+  "lat": -24.3289122,
+  "lon": -50.6234169,
+  "tags": {
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "node",
+  "id": 6597573278,
+  "lat": -24.3361591,
+  "lon": -50.6211920,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Assembléia de Deus Distrito 1",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6597573279,
+  "lat": -24.3362618,
+  "lon": -50.6212940,
+  "tags": {
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 6597573280,
+  "lat": -24.3361591,
+  "lon": -50.6221844,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Congressão Cristã do Brasil",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6597573281,
+  "lat": -24.3372297,
+  "lon": -50.6092290,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "RCC Sede",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6597573282,
+  "lat": -24.3385106,
+  "lon": -50.6229858,
+  "tags": {
+    "amenity": "university",
+    "name": "UEPG Pólo Telêmaco Borba"
+  }
+},
+{
+  "type": "node",
+  "id": 6597599913,
+  "lat": -24.3407236,
+  "lon": -50.6214230,
+  "tags": {
+    "name": "Supermercado Triunfo",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 6597599927,
+  "lat": -24.3314340,
+  "lon": -50.6229553,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Evangélica O Brasil para Cristo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6597599928,
+  "lat": -24.3334420,
+  "lon": -50.6256036,
+  "tags": {
+    "amenity": "library",
+    "name": "Biblioteca Pública de Telêmaco Borba"
+  }
+},
+{
+  "type": "node",
+  "id": 6597732998,
+  "lat": -24.3272989,
+  "lon": -50.6247361,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Esquina da Gula"
+  }
+},
+{
+  "type": "node",
+  "id": 6597732999,
+  "lat": -24.3275084,
+  "lon": -50.6251008,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Bar do Jóia"
+  }
+},
+{
+  "type": "node",
+  "id": 6597733000,
+  "lat": -24.3283345,
+  "lon": -50.6257920,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Gela Guela"
+  }
+},
+{
+  "type": "node",
+  "id": 6597733001,
+  "lat": -24.3255609,
+  "lon": -50.6226924,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "name": "Subway",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6597733002,
+  "lat": -24.3250385,
+  "lon": -50.6223987,
+  "tags": {
+    "amenity": "ice_cream",
+    "name": "Mix Popeye"
+  }
+},
+{
+  "type": "node",
+  "id": 6597733003,
+  "lat": -24.3263285,
+  "lon": -50.6236551,
+  "tags": {
+    "name": "Armarinhos Párana",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 6651099710,
+  "lat": -24.3410994,
+  "lon": -50.6209199,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Evangelica do Projeto Salvacao",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6651099771,
+  "lat": -24.3392779,
+  "lon": -50.6208527,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6651191217,
+  "lat": -24.3314816,
+  "lon": -50.6259939,
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "node",
+  "id": 6651191218,
+  "lat": -24.3319454,
+  "lon": -50.6258865,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "skateboard"
+  }
+},
+{
+  "type": "node",
+  "id": 6651191219,
+  "lat": -24.3316154,
+  "lon": -50.6262151,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6651191221,
+  "lat": -24.3328312,
+  "lon": -50.6257583,
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "node",
+  "id": 6651191222,
+  "lat": -24.3328434,
+  "lon": -50.6261043,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 6691698777,
+  "lat": -24.3362542,
+  "lon": -50.6196274,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Adventista do Sétimo Dia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6693545385,
+  "lat": -24.3022206,
+  "lon": -50.3897497,
+  "tags": {
+    "name": "prainha do alegre",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6701111012,
+  "lat": -24.3281357,
+  "lon": -50.6252070,
+  "tags": {
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 6701111027,
+  "lat": -24.3275558,
+  "lon": -50.6248991,
+  "tags": {
+    "amenity": "parking",
+    "name": "Estacionamento farmácia"
+  }
+},
+{
+  "type": "node",
+  "id": 6701111038,
+  "lat": -24.3276019,
+  "lon": -50.6241304,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Igreja Universal do Reino de Deus",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7322540685,
+  "lat": -24.2721005,
+  "lon": -50.5063274,
+  "tags": {
+    "name": "codorna Branca",
+    "name:en": "água com gosto de ovo",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 7563341622,
+  "lat": -24.3358709,
+  "lon": -50.6136180,
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "node",
+  "id": 8975620842,
+  "lat": -24.3335278,
+  "lon": -50.6585157,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "84",
+    "addr:street": "Rua Nestor Gomes da Silva",
+    "addr:suburb": "Jardim Bandeirantes",
+    "amenity": "place_of_worship",
+    "name": "Igreja O Brasil para Cristo Jd. Bandeirantes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055291,
+  "lat": -24.3267836,
+  "lon": -50.6174521,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "occupational;ortopedia"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055292,
+  "lat": -24.3268128,
+  "lon": -50.6168047,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "ortopedia"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055294,
+  "lat": -24.3298215,
+  "lon": -50.6176724,
+  "tags": {
+    "name": "Kiko Multimarcas",
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055295,
+  "lat": -24.3333813,
+  "lon": -50.6246725,
+  "tags": {
+    "brand": "Casa do Construtor",
+    "brand:wikidata": "Q118672258",
+    "name": "Casa do Construtor",
+    "shop": "tool_hire"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055296,
+  "lat": -24.3331304,
+  "lon": -50.6243893,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "burger",
+    "name": "Hamburguês"
+  }
+},
+{
+  "type": "node",
+  "id": 10645055297,
+  "lat": -24.3332416,
+  "lon": -50.6250812,
+  "tags": {
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109516,
+  "lat": -24.3351681,
+  "lon": -50.6266424,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Tonel"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109517,
+  "lat": -24.3305233,
+  "lon": -50.6208691,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Dom do Má"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109518,
+  "lat": -24.3303298,
+  "lon": -50.6203480,
+  "tags": {
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109519,
+  "lat": -24.3301178,
+  "lon": -50.6195916,
+  "tags": {
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "healthcare:speciality": "odontologia"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109520,
+  "lat": -24.3302259,
+  "lon": -50.6200661,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109523,
+  "lat": -24.3292433,
+  "lon": -50.6158866,
+  "tags": {
+    "name": "Folha Verde Produtos Naturais",
+    "shop": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109524,
+  "lat": -24.3269356,
+  "lon": -50.6167940,
+  "tags": {
+    "amenity": "vehicle_inspection",
+    "name": "Despachante de Transito"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109525,
+  "lat": -24.3266043,
+  "lon": -50.6169188,
+  "tags": {
+    "amenity": "dentist",
+    "healthcare": "dentist"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109526,
+  "lat": -24.3277373,
+  "lon": -50.6168053,
+  "tags": {
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "name": "Clinica Pupulim"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109527,
+  "lat": -24.3279733,
+  "lon": -50.6219532,
+  "tags": {
+    "amenity": "pharmacy",
+    "brand": "Droga Raia",
+    "brand:wikidata": "Q10357101",
+    "healthcare": "pharmacy",
+    "name": "Droga Raia"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109528,
+  "lat": -24.3272340,
+  "lon": -50.6218271,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Morifarma"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109529,
+  "lat": -24.3280185,
+  "lon": -50.6218258,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Picanha na Chapa"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109530,
+  "lat": -24.3272034,
+  "lon": -50.6223582,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109531,
+  "lat": -24.3273122,
+  "lon": -50.6222670,
+  "tags": {
+    "shop": "hardware"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109532,
+  "lat": -24.3268466,
+  "lon": -50.6228397,
+  "tags": {
+    "name": "Casa do Estudante",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109533,
+  "lat": -24.3270385,
+  "lon": -50.6225862,
+  "tags": {
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109534,
+  "lat": -24.3271827,
+  "lon": -50.6245791,
+  "tags": {
+    "shop": "optician"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109535,
+  "lat": -24.3272108,
+  "lon": -50.6248755,
+  "tags": {
+    "shop": "optician"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109536,
+  "lat": -24.3249764,
+  "lon": -50.6221535,
+  "tags": {
+    "name": "Monte Carlo",
+    "shop": "stationery"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109545,
+  "lat": -24.3266671,
+  "lon": -50.6250910,
+  "tags": {
+    "shop": "hardware"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109546,
+  "lat": -24.3301580,
+  "lon": -50.6393297,
+  "tags": {
+    "brand": "DPaschoal",
+    "brand:wikidata": "Q115965812",
+    "name": "DPaschoal",
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "node",
+  "id": 10645109547,
+  "lat": -24.3280937,
+  "lon": -50.6352591,
+  "tags": {
+    "name": "rodoponta",
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578151,
+  "lat": -24.3279932,
+  "lon": -50.6351399,
+  "tags": {
+    "name": "Casa dos Parafusos",
+    "shop": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578152,
+  "lat": -24.3282779,
+  "lon": -50.6356804,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578153,
+  "lat": -24.3283586,
+  "lon": -50.6358480,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578154,
+  "lat": -24.3288364,
+  "lon": -50.6365749,
+  "tags": {
+    "brand": "Toyota",
+    "brand:wikidata": "Q53268",
+    "name": "Toyota",
+    "operator": "Toyopar",
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578155,
+  "lat": -24.3288095,
+  "lon": -50.6366567,
+  "tags": {
+    "brand": "Toyota",
+    "brand:wikidata": "Q53268",
+    "name": "Toyota",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578156,
+  "lat": -24.3289452,
+  "lon": -50.6367653,
+  "tags": {
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578157,
+  "lat": -24.3290307,
+  "lon": -50.6368820,
+  "tags": {
+    "name": "Mangueiras Hidraulicas",
+    "shop": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578158,
+  "lat": -24.3286812,
+  "lon": -50.6363617,
+  "tags": {
+    "name": "2 coelhos",
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578159,
+  "lat": -24.3286177,
+  "lon": -50.6362316,
+  "tags": {
+    "name": "Alfa Transportes",
+    "shop": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578160,
+  "lat": -24.3285236,
+  "lon": -50.6361109,
+  "tags": {
+    "name": "Ferramentas Kennedy",
+    "shop": "doityourself"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578162,
+  "lat": -24.3293301,
+  "lon": -50.6374520,
+  "tags": {
+    "name": "PneuCam",
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578163,
+  "lat": -24.3298788,
+  "lon": -50.6383183,
+  "tags": {
+    "name": "Hidrauflex",
+    "shop": "doityourself"
+  }
+},
+{
+  "type": "node",
+  "id": 10646578164,
+  "lat": -24.3301497,
+  "lon": -50.6428796,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante do Luigi"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599511,
+  "lat": -24.3269504,
+  "lon": -50.6334132,
+  "tags": {
+    "name": "Giga artigos para casa",
+    "shop": "general"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599513,
+  "lat": -24.3329347,
+  "lon": -50.6325580,
+  "tags": {
+    "name": "hotel Seville",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599514,
+  "lat": -24.3324287,
+  "lon": -50.6333070,
+  "tags": {
+    "shop": "motorcycle_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599515,
+  "lat": -24.3330295,
+  "lon": -50.6314491,
+  "tags": {
+    "shop": "motorcycle_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599516,
+  "lat": -24.3311332,
+  "lon": -50.6335528,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "catholic",
+    "name": "Igreja Nossa Senhora de Aparecida",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599517,
+  "lat": -24.3309535,
+  "lon": -50.6332865,
+  "tags": {
+    "shop": "motorcycle_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599518,
+  "lat": -24.3308776,
+  "lon": -50.6331828,
+  "tags": {
+    "shop": "motorcycle"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599519,
+  "lat": -24.3302628,
+  "lon": -50.6322538,
+  "tags": {
+    "leisure": "fitness_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599520,
+  "lat": -24.3294722,
+  "lon": -50.6309699,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599522,
+  "lat": -24.3290496,
+  "lon": -50.6297406,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599523,
+  "lat": -24.3291166,
+  "lon": -50.6289529,
+  "tags": {
+    "name": "Open Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599524,
+  "lat": -24.3291189,
+  "lon": -50.6272826,
+  "tags": {
+    "name": "Caique",
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 10646599525,
+  "lat": -24.3290834,
+  "lon": -50.6280648,
+  "tags": {
+    "shop": "tyres"
+  }
+},
+{
+  "type": "node",
+  "id": 10646792918,
+  "lat": -24.3327765,
+  "lon": -50.6244363,
+  "tags": {
+    "shop": "car"
+  }
+},
+{
+  "type": "node",
+  "id": 10702549043,
+  "lat": -24.3299195,
+  "lon": -50.6245834,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Moria Farmacia e Manipulação"
+  }
+},
+{
+  "type": "node",
+  "id": 13235082526,
+  "lat": -24.3351959,
+  "lon": -50.6285146,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Posto Cruzeiro"
+  }
+},
+{
+  "type": "node",
+  "id": 13663603764,
+  "lat": -24.3241171,
+  "lon": -50.6175597,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "394",
+    "addr:postcode": "84261-060",
+    "addr:street": "Avenida Paraná",
+    "addr:suburb": "Centro",
+    "amenity": "fast_food",
+    "contact:instagram": "https://www.instagram.com/pappireppi/",
+    "cuisine": "hot_dog",
+    "name": "Pappi Reppi –Telêmaco Borba",
+    "opening_hours": "11:00-23:30",
+    "phone": "+55 42 98890 9345",
+    "website": "https://pedido.anota.ai/"
+  }
+},
+{
+  "type": "node",
+  "id": 13663626495,
+  "lat": -24.3222166,
+  "lon": -50.6184858,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "136",
+    "addr:postcode": "84261-310",
+    "addr:street": "Rua Vereador Hugo Adamowski",
+    "addr:suburb": "Centro",
+    "contact:instagram": "https://www.instagram.com/office.ti",
+    "name": "Office Informática Telêmaco Borba",
+    "opening_hours": "08:30-18:00",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+55 42 99854 7862",
+    "shop": "computer",
+    "source": "Sistema ERP Completo Telêmaco Borba",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13663646758,
+  "lat": -24.3279895,
+  "lon": -50.6156354,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "978",
+    "addr:postcode": "84261-070",
+    "addr:street": "Rua Joaquim Batista Ribeiro",
+    "addr:suburb": "Centro",
+    "amenity": "car_wash",
+    "contact:instagram": "https://www.instagram.com/dread.almeida.7",
+    "mobile": "+55 42 99841 8543",
+    "name": "D.A Detailing | Estética Automotiva em Telêmaco Borba",
+    "opening_hours": "08:30-18:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13738040679,
+  "lat": -24.3358242,
+  "lon": -50.6238273,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Fox"
+  }
+},
+{
+  "type": "node",
+  "id": 13962882797,
+  "lat": -24.3287891,
+  "lon": -50.6302181,
+  "tags": {
+    "name": "Wile Aquarismo",
+    "shop": "variety_store"
+  }
+},
+{
+  "type": "node",
+  "id": 13962882798,
+  "lat": -24.3288259,
+  "lon": -50.6302655,
+  "tags": {
+    "name": "Wile Custom",
+    "shop": "gift"
+  }
+},
+{
+  "type": "node",
+  "id": 13962882799,
+  "lat": -24.3288629,
+  "lon": -50.6302108,
+  "tags": {
+    "addr:housenumber": "588",
+    "addr:postcode": "84265490",
+    "addr:street": "Rua Olímpio Vieira de Campos",
+    "name": "Agência Shopee",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-16:00",
+    "shop": "outpost"
+  }
+},
+{
+  "type": "node",
+  "id": 14001250631,
+  "lat": -24.3198930,
+  "lon": -50.6179929,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "325",
+    "addr:postcode": "84261-050",
+    "addr:street": "Estrada Max Staudacher",
+    "addr:suburb": "Centro",
+    "name": "Bonde Distribuidora de Bebidas",
+    "operator": "Distribuidora de Bebidas",
+    "phone": "+55 42 99932 0214",
+    "shop": "beverages"
+  }
+},
+{
+  "type": "node",
+  "id": 14101513182,
+  "lat": -24.3303522,
+  "lon": -50.6270711,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "124",
+    "addr:postcode": "84265-400",
+    "addr:street": "Rua 15 de Novembro",
+    "addr:suburb": "Centro",
+    "amenity": "restaurant",
+    "cuisine": "brazilian",
+    "name": "Restaurante Estação Express - Telêmaco Borba",
+    "phone": "+55 42 99952 3624",
+    "website": "https://www.restauranteestacao.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 14101534366,
+  "lat": -24.3302935,
+  "lon": -50.6270375,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "124",
+    "addr:postcode": "84265-400",
+    "addr:street": "Rua 15 de Novembro",
+    "addr:suburb": "Centro",
+    "amenity": "restaurant",
+    "cuisine": "brazilian",
+    "name": "Restaurante Estação Express - Telêmaco Borba",
+    "opening_hours": "Mo-Sa 10:30-14:30,18:00-22:00; Su 10:30-14:30",
+    "phone": "+55 42 99952 3624",
+    "website": "https://www.restauranteestacao.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 14156335655,
+  "lat": -24.3243469,
+  "lon": -50.6213658,
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "125",
+    "addr:street": "Avenida Horácio Klabin",
+    "addr:suburb": "Centro",
+    "amenity": "pharmacy",
+    "brand": "Panvel",
+    "brand:wikidata": "Q10344254",
+    "healthcare": "pharmacy",
+    "name": "Panvel"
+  }
+},
+{
+  "type": "node",
+  "id": 14335122532,
+  "lat": -24.3202769,
+  "lon": -50.6590746,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Municipal Presidente Castelo Branco"
+  }
+},
+{
+  "type": "node",
+  "id": 14335122533,
+  "lat": -24.3205042,
+  "lon": -50.6590987,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Colégio Estadual Gregório Teixeira"
+  }
+},
+{
+  "type": "node",
+  "id": 14335134905,
+  "lat": -24.3249995,
+  "lon": -50.6313594,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Municipal Dom Pedro I"
+  }
+},
+{
+  "type": "node",
+  "id": 14335134906,
+  "lat": -24.3251706,
+  "lon": -50.6311797,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Estadual Padre José de Anchieta"
+  }
+},
+{
+  "type": "node",
+  "id": 14337400894,
+  "lat": -24.3438706,
+  "lon": -50.6078552,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Colégio Estadual São Francisco de Assis"
+  }
+},
+{
+  "type": "way",
+  "id": 201078088,
+  "center": {
+    "lat": -24.3039699,
+    "lon": -50.6052352
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 201078090,
+  "center": {
+    "lat": -24.3038191,
+    "lon": -50.6055291
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 223580724,
+  "center": {
+    "lat": -24.3243244,
+    "lon": -50.6283938
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223582768,
+  "center": {
+    "lat": -24.3373853,
+    "lon": -50.6162412
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223583515,
+  "center": {
+    "lat": -24.3312428,
+    "lon": -50.6225110
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223583516,
+  "center": {
+    "lat": -24.3305060,
+    "lon": -50.6211209
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223583869,
+  "center": {
+    "lat": -24.3323403,
+    "lon": -50.6095023
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça dos Pinheiros"
+  }
+},
+{
+  "type": "way",
+  "id": 223585060,
+  "center": {
+    "lat": -24.3347325,
+    "lon": -50.6207656
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223585805,
+  "center": {
+    "lat": -24.3296700,
+    "lon": -50.6160244
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223588228,
+  "center": {
+    "lat": -24.3325162,
+    "lon": -50.6258524
+  },
+  "tags": {
+    "access": "yes",
+    "bicycle": "yes",
+    "dog": "no",
+    "leisure": "park",
+    "name": "Praça Casa da Cultura"
+  }
+},
+{
+  "type": "way",
+  "id": 223588515,
+  "center": {
+    "lat": -24.3332932,
+    "lon": -50.6257094
+  },
+  "tags": {
+    "building": "yes",
+    "government": "public_service",
+    "name": "Casa da Cultura e Secretaria Municipal de Cultura",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 223589603,
+  "center": {
+    "lat": -24.3356215,
+    "lon": -50.6273399
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 29 de Março"
+  }
+},
+{
+  "type": "way",
+  "id": 223592253,
+  "center": {
+    "lat": -24.3337877,
+    "lon": -50.6234808
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223594362,
+  "center": {
+    "lat": -24.3287255,
+    "lon": -50.6230421
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223594671,
+  "center": {
+    "lat": -24.3401746,
+    "lon": -50.6220610
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223604843,
+  "center": {
+    "lat": -24.3474390,
+    "lon": -50.6127741
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223609205,
+  "center": {
+    "lat": -24.3361963,
+    "lon": -50.6241764
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça Sete de Setembro"
+  }
+},
+{
+  "type": "way",
+  "id": 223766233,
+  "center": {
+    "lat": -24.3255374,
+    "lon": -50.6152904
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223766977,
+  "center": {
+    "lat": -24.3259245,
+    "lon": -50.6170362
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça Paulo P. Harris"
+  }
+},
+{
+  "type": "way",
+  "id": 223937906,
+  "center": {
+    "lat": -24.3277543,
+    "lon": -50.6219516
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223938414,
+  "center": {
+    "lat": -24.3365965,
+    "lon": -50.6259994
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223938537,
+  "center": {
+    "lat": -24.3365533,
+    "lon": -50.6248398
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223938538,
+  "center": {
+    "lat": -24.3369122,
+    "lon": -50.6239752
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 31 de Março"
+  }
+},
+{
+  "type": "way",
+  "id": 223938616,
+  "center": {
+    "lat": -24.3364248,
+    "lon": -50.6212476
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "park",
+    "name": "Praça Manoel Gerônimo da Silva"
+  }
+},
+{
+  "type": "way",
+  "id": 223938910,
+  "center": {
+    "lat": -24.3160636,
+    "lon": -50.6183067
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223939138,
+  "center": {
+    "lat": -24.3191093,
+    "lon": -50.6202390
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223939544,
+  "center": {
+    "lat": -24.3273753,
+    "lon": -50.6270954
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Concha Acústica"
+  }
+},
+{
+  "type": "way",
+  "id": 223939645,
+  "center": {
+    "lat": -24.3346066,
+    "lon": -50.6191895
+  },
+  "tags": {
+    "bicycle": "yes",
+    "dog": "no",
+    "leisure": "park",
+    "name": "Praça Pedro Cortez"
+  }
+},
+{
+  "type": "way",
+  "id": 223939812,
+  "center": {
+    "lat": -24.3377792,
+    "lon": -50.6238820
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 15 de Novembro"
+  }
+},
+{
+  "type": "way",
+  "id": 223939814,
+  "center": {
+    "lat": -24.3371835,
+    "lon": -50.6232373
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 19 de Dezembro"
+  }
+},
+{
+  "type": "way",
+  "id": 223939815,
+  "center": {
+    "lat": -24.3376685,
+    "lon": -50.6245787
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 13 de Maio"
+  }
+},
+{
+  "type": "way",
+  "id": 223940093,
+  "center": {
+    "lat": -24.3427138,
+    "lon": -50.6186289
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 223940096,
+  "center": {
+    "lat": -24.3423307,
+    "lon": -50.6190489
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 223940098,
+  "center": {
+    "lat": -24.3423742,
+    "lon": -50.6191217
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Estádio Municipal Péricles Pacheco da Silva",
+    "wikidata": "Q112628302"
+  }
+},
+{
+  "type": "way",
+  "id": 223940215,
+  "center": {
+    "lat": -24.3307445,
+    "lon": -50.6312464
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223982760,
+  "center": {
+    "lat": -24.3121546,
+    "lon": -50.6456335
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Municipal São Silvestre"
+  }
+},
+{
+  "type": "way",
+  "id": 223985352,
+  "center": {
+    "lat": -24.3176317,
+    "lon": -50.6436197
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 223985353,
+  "center": {
+    "lat": -24.3180680,
+    "lon": -50.6440132
+  },
+  "tags": {
+    "covered": "no",
+    "leisure": "swimming_pool",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 223987365,
+  "center": {
+    "lat": -24.3186416,
+    "lon": -50.6408311
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 223987368,
+  "center": {
+    "lat": -24.3215609,
+    "lon": -50.6396435
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Estadual Cívico-Militar Jardim Alegre"
+  }
+},
+{
+  "type": "way",
+  "id": 223990150,
+  "center": {
+    "lat": -24.3251903,
+    "lon": -50.6418121
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Estadual Cívico-Militar São Pedro"
+  }
+},
+{
+  "type": "way",
+  "id": 223994975,
+  "center": {
+    "lat": -24.3220702,
+    "lon": -50.6354947
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 224247082,
+  "center": {
+    "lat": -24.3801675,
+    "lon": -50.6703026
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 224251135,
+  "center": {
+    "lat": -24.3342027,
+    "lon": -50.6586457
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 224251136,
+  "center": {
+    "lat": -24.3324815,
+    "lon": -50.6586808
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Estadual Professor Custódio Netto"
+  }
+},
+{
+  "type": "way",
+  "id": 224251137,
+  "center": {
+    "lat": -24.3324750,
+    "lon": -50.6588289
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 224256878,
+  "center": {
+    "lat": -24.3299089,
+    "lon": -50.6265605
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 224260050,
+  "center": {
+    "lat": -24.3386280,
+    "lon": -50.6121611
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 224260051,
+  "center": {
+    "lat": -24.3365462,
+    "lon": -50.6126757
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça Lions Club"
+  }
+},
+{
+  "type": "way",
+  "id": 224260052,
+  "center": {
+    "lat": -24.3359148,
+    "lon": -50.6152610
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça Lauro Neves"
+  }
+},
+{
+  "type": "way",
+  "id": 224260053,
+  "center": {
+    "lat": -24.3365466,
+    "lon": -50.6135540
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 227669687,
+  "center": {
+    "lat": -24.3316083,
+    "lon": -50.6262244
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "fountain",
+    "name": "Chafariz do Lago"
+  }
+},
+{
+  "type": "way",
+  "id": 271660928,
+  "center": {
+    "lat": -24.3299387,
+    "lon": -50.6455861
+  },
+  "tags": {
+    "amenity": "nightclub",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 271661002,
+  "center": {
+    "lat": -24.3266599,
+    "lon": -50.6265394
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 271661115,
+  "center": {
+    "lat": -24.0414246,
+    "lon": -50.6928009
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 335989772,
+  "center": {
+    "lat": -24.3291049,
+    "lon": -50.6164634
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Estadual Wolff Klabin"
+  }
+},
+{
+  "type": "way",
+  "id": 336082478,
+  "center": {
+    "lat": -24.3323855,
+    "lon": -50.6502223
+  },
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:postcode": "84269-090",
+    "addr:street": "Rodovia do Papel",
+    "addr:suburb": "Parque Limeira",
+    "amenity": "police",
+    "name": "26º Batalhão de Policia Militar do Paraná"
+  }
+},
+{
+  "type": "way",
+  "id": 336082480,
+  "center": {
+    "lat": -24.3351832,
+    "lon": -50.6428112
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Monte Alegre"
+  }
+},
+{
+  "type": "way",
+  "id": 336091417,
+  "center": {
+    "lat": -24.3289570,
+    "lon": -50.6215991
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Forum",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 336356390,
+  "center": {
+    "lat": -24.3312517,
+    "lon": -50.6215459
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SESI SENAI"
+  }
+},
+{
+  "type": "way",
+  "id": 337045584,
+  "center": {
+    "lat": -24.3306094,
+    "lon": -50.6143779
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Municipal Leopoldo Mercer"
+  }
+},
+{
+  "type": "way",
+  "id": 337045586,
+  "center": {
+    "lat": -24.3278557,
+    "lon": -50.6206675
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "building": "civic",
+    "leisure": "sports_centre",
+    "name": "Clube Atletico Monte Alegre - CAMA"
+  }
+},
+{
+  "type": "way",
+  "id": 365982186,
+  "center": {
+    "lat": -24.3298365,
+    "lon": -50.6204867
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Avenida Presidente Kennedy",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "catholic",
+    "name": "Igreja Matriz - Paróquia de Nossa Senhora de Fátima",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 368775675,
+  "center": {
+    "lat": -24.3498432,
+    "lon": -50.6558609
+  },
+  "tags": {
+    "leisure": "track",
+    "name": "Hipismo",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 370743605,
+  "center": {
+    "lat": -24.3365028,
+    "lon": -50.6112787
+  },
+  "tags": {
+    "amenity": "social_facility",
+    "name": "Asilo Sao Vicente de Paula",
+    "social_facility": "group_home",
+    "social_facility:for": "senior"
+  }
+},
+{
+  "type": "way",
+  "id": 370743766,
+  "center": {
+    "lat": -24.3337859,
+    "lon": -50.6136101
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Campo de Futebol do Conjunto Tibagi",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 372245292,
+  "center": {
+    "lat": -24.2975818,
+    "lon": -50.6021310
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 372245501,
+  "center": {
+    "lat": -24.2991150,
+    "lon": -50.6035157
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "school",
+    "name": "Colégio Estadual Manoel Ribas"
+  }
+},
+{
+  "type": "way",
+  "id": 375256161,
+  "center": {
+    "lat": -24.3283036,
+    "lon": -50.6269169
+  },
+  "tags": {
+    "area": "yes",
+    "name": "Concha Acustica",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 375256300,
+  "center": {
+    "lat": -24.3269893,
+    "lon": -50.6273441
+  },
+  "tags": {
+    "building": "sports_hall",
+    "leisure": "sports_hall",
+    "name": "Ginásio de Esportes Heitor Furtado",
+    "sport": "multi"
+  }
+},
+{
+  "type": "way",
+  "id": 375256318,
+  "center": {
+    "lat": -24.3262541,
+    "lon": -50.6274549
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 375262638,
+  "center": {
+    "lat": -24.3571234,
+    "lon": -50.6067645
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Centro de Formação Cristã Padre Egidio"
+  }
+},
+{
+  "type": "way",
+  "id": 381212619,
+  "center": {
+    "lat": -24.3052951,
+    "lon": -50.6528085
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 381213236,
+  "center": {
+    "lat": -24.3364748,
+    "lon": -50.6307517
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 381214261,
+  "center": {
+    "lat": -24.3388941,
+    "lon": -50.6220250
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colegio Estadual Cívico-Militar Presidente Vargas"
+  }
+},
+{
+  "type": "way",
+  "id": 381215124,
+  "center": {
+    "lat": -24.3419132,
+    "lon": -50.6201381
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 381215125,
+  "center": {
+    "lat": -24.3328179,
+    "lon": -50.6085032
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 381216021,
+  "center": {
+    "lat": -24.3281619,
+    "lon": -50.6169999
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Igreja Congregação Cristã",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 381250205,
+  "center": {
+    "lat": -24.3852691,
+    "lon": -50.6786608
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "TRR Vitoria"
+  }
+},
+{
+  "type": "way",
+  "id": 381552062,
+  "center": {
+    "lat": -24.3346201,
+    "lon": -50.6508169
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "name": "Centro da Juventude"
+  }
+},
+{
+  "type": "way",
+  "id": 381552064,
+  "center": {
+    "lat": -24.3340228,
+    "lon": -50.6467189
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 381552065,
+  "center": {
+    "lat": -24.3317553,
+    "lon": -50.6476937
+  },
+  "tags": {
+    "addr:postcode": "84266-555",
+    "addr:street": "Rua Safira",
+    "amenity": "love_hotel",
+    "contact:instagram": "https://www.instagram.com/explore/locations/126601757418091/motel-sandy/nearby/",
+    "name": "Motel Sandy",
+    "phone": "+55 42 3272 1591"
+  }
+},
+{
+  "type": "way",
+  "id": 381552263,
+  "center": {
+    "lat": -24.3326877,
+    "lon": -50.6483777
+  },
+  "tags": {
+    "name": "Recapadora do Chico",
+    "shop": "tyres"
+  }
+},
+{
+  "type": "way",
+  "id": 381554138,
+  "center": {
+    "lat": -24.3294906,
+    "lon": -50.6445985
+  },
+  "tags": {
+    "building": "yes",
+    "layer": "1",
+    "name": "Stock Supermercados",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 381554139,
+  "center": {
+    "lat": -24.3274925,
+    "lon": -50.6348021
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Vitoria"
+  }
+},
+{
+  "type": "way",
+  "id": 381554142,
+  "center": {
+    "lat": -24.3302614,
+    "lon": -50.6224692
+  },
+  "tags": {
+    "access": "yes",
+    "bicycle": "yes",
+    "dog": "no",
+    "leisure": "park",
+    "name": "Praça Doutor Horácio Klabin"
+  }
+},
+{
+  "type": "way",
+  "id": 381554143,
+  "center": {
+    "lat": -24.3295844,
+    "lon": -50.6217264
+  },
+  "tags": {
+    "amenity": "townhall"
+  }
+},
+{
+  "type": "way",
+  "id": 382656318,
+  "center": {
+    "lat": -24.3350982,
+    "lon": -50.6412067
+  },
+  "tags": {
+    "amenity": "parking",
+    "name": "Estacionamento FATEB e Dom Bosco"
+  }
+},
+{
+  "type": "way",
+  "id": 382660808,
+  "center": {
+    "lat": -24.3440575,
+    "lon": -50.6080630
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "CAIC"
+  }
+},
+{
+  "type": "way",
+  "id": 385256327,
+  "center": {
+    "lat": -24.3418374,
+    "lon": -50.6195555
+  },
+  "tags": {
+    "brand": "Associação Atlética Banco do Brasil",
+    "brand:short": "AABB",
+    "brand:wikidata": "Q9633503",
+    "building": "service",
+    "leisure": "sports_centre",
+    "name": "AABB Associação Atletica do Banco do Brasil",
+    "name:en": "Banco do Brasil Athletic Association",
+    "name:pt": "Associação Atlética Banco do Brasil",
+    "short_name": "AABB"
+  }
+},
+{
+  "type": "way",
+  "id": 385256459,
+  "center": {
+    "lat": -24.3495372,
+    "lon": -50.6140093
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 385256605,
+  "center": {
+    "lat": -24.3357450,
+    "lon": -50.6472983
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Regional de Telêmaco Borba"
+  }
+},
+{
+  "type": "way",
+  "id": 385256935,
+  "center": {
+    "lat": -24.3390356,
+    "lon": -50.6548946
+  },
+  "tags": {
+    "amenity": "dormitory",
+    "landuse": "residential",
+    "name": "Alojamento Klabin"
+  }
+},
+{
+  "type": "way",
+  "id": 385277704,
+  "center": {
+    "lat": -24.3296763,
+    "lon": -50.6276493
+  },
+  "tags": {
+    "addr:street": "Rua Arthur Bernardes",
+    "amenity": "fuel",
+    "building": "roof",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline_87": "yes",
+    "name": "Posto do Papel",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 385277887,
+  "center": {
+    "lat": -24.3298160,
+    "lon": -50.6265630
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Terminal Rodoviario de Telêmaco Borba",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 406820717,
+  "center": {
+    "lat": -24.3319913,
+    "lon": -50.6094601
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 406821088,
+  "center": {
+    "lat": -24.3260471,
+    "lon": -50.6140417
+  },
+  "tags": {
+    "name": "Secretaria Municipal de Obras",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 406821089,
+  "center": {
+    "lat": -24.3255816,
+    "lon": -50.6165577
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Dr Feitosa"
+  }
+},
+{
+  "type": "way",
+  "id": 409801055,
+  "center": {
+    "lat": -24.3346832,
+    "lon": -50.6499216
+  },
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "PAM - Pronto Atendimento"
+  }
+},
+{
+  "type": "way",
+  "id": 412783277,
+  "center": {
+    "lat": -24.3349150,
+    "lon": -50.6279332
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Supermecado Talevi",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 430860251,
+  "center": {
+    "lat": -24.3327809,
+    "lon": -50.6230829
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 430860578,
+  "center": {
+    "lat": -24.3334256,
+    "lon": -50.6243725
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430860581,
+  "center": {
+    "lat": -24.3341515,
+    "lon": -50.6213837
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "SESI",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 430861833,
+  "center": {
+    "lat": -24.3345023,
+    "lon": -50.6176764
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 430861840,
+  "center": {
+    "lat": -24.3333955,
+    "lon": -50.6161655
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430861855,
+  "center": {
+    "lat": -24.3331084,
+    "lon": -50.6146095
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430861856,
+  "center": {
+    "lat": -24.3333535,
+    "lon": -50.6149323
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430861857,
+  "center": {
+    "lat": -24.3333463,
+    "lon": -50.6144002
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430861858,
+  "center": {
+    "lat": -24.3332301,
+    "lon": -50.6146031
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 430862172,
+  "center": {
+    "lat": -24.3347878,
+    "lon": -50.6144331
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 431041711,
+  "center": {
+    "lat": -24.3295064,
+    "lon": -50.6189518
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "catholic",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 431041714,
+  "center": {
+    "lat": -24.3294883,
+    "lon": -50.6190572
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 431041715,
+  "center": {
+    "lat": -24.3295647,
+    "lon": -50.6199968
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 431041719,
+  "center": {
+    "lat": -24.3274946,
+    "lon": -50.6203992
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 431041720,
+  "center": {
+    "lat": -24.3276141,
+    "lon": -50.6202124
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 431041721,
+  "center": {
+    "lat": -24.3276733,
+    "lon": -50.6202988
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 431041725,
+  "center": {
+    "lat": -24.3275122,
+    "lon": -50.6199522
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 431042582,
+  "center": {
+    "lat": -24.3297569,
+    "lon": -50.6157102
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 431042583,
+  "center": {
+    "lat": -24.3297959,
+    "lon": -50.6154917
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 431042992,
+  "center": {
+    "lat": -24.3292030,
+    "lon": -50.6163125
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 431043514,
+  "center": {
+    "lat": -24.3335991,
+    "lon": -50.6128803
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade Basica de Saude"
+  }
+},
+{
+  "type": "way",
+  "id": 431044273,
+  "center": {
+    "lat": -24.3388611,
+    "lon": -50.6239870
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "Centro Comunitário do BNH"
+  }
+},
+{
+  "type": "way",
+  "id": 431044274,
+  "center": {
+    "lat": -24.3390360,
+    "lon": -50.6238248
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "church",
+    "healthcare": "clinic",
+    "name": "Posto de Saude Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 431720090,
+  "center": {
+    "lat": -24.3316676,
+    "lon": -50.6105143
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 431720096,
+  "center": {
+    "lat": -24.3294903,
+    "lon": -50.6161344
+  },
+  "tags": {
+    "amenity": "motorcycle_parking"
+  }
+},
+{
+  "type": "way",
+  "id": 432380846,
+  "center": {
+    "lat": -24.3788303,
+    "lon": -50.6681070
+  },
+  "tags": {
+    "amenity": "pub",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 432380847,
+  "center": {
+    "lat": -24.3776921,
+    "lon": -50.6679388
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 435506466,
+  "center": {
+    "lat": -24.3324529,
+    "lon": -50.6241812
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Oficina Mecânica RTA",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "way",
+  "id": 435817898,
+  "center": {
+    "lat": -24.3804234,
+    "lon": -50.6677683
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 435817901,
+  "center": {
+    "lat": -24.3826674,
+    "lon": -50.6649288
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 436606757,
+  "center": {
+    "lat": -24.3363251,
+    "lon": -50.6312711
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 436606758,
+  "center": {
+    "lat": -24.3361710,
+    "lon": -50.6313341
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 436606759,
+  "center": {
+    "lat": -24.3386884,
+    "lon": -50.6232514
+  },
+  "tags": {
+    "amenity": "university",
+    "building": "yes",
+    "name": "UEPG Pólo Telêmaco Borba"
+  }
+},
+{
+  "type": "way",
+  "id": 472076677,
+  "center": {
+    "lat": -24.3095355,
+    "lon": -50.6079354
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 498647701,
+  "center": {
+    "lat": -24.3423170,
+    "lon": -50.6190087
+  },
+  "tags": {
+    "leisure": "track",
+    "sport": "running"
+  }
+},
+{
+  "type": "way",
+  "id": 513649111,
+  "center": {
+    "lat": -24.3336415,
+    "lon": -50.6312117
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 533555351,
+  "center": {
+    "lat": -24.3243638,
+    "lon": -50.6534686
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 533609909,
+  "center": {
+    "lat": -24.3187589,
+    "lon": -50.6172888
+  },
+  "tags": {
+    "addr:street": "Rua Max Staudacher",
+    "aerialway": "station",
+    "building": "transportation",
+    "name": "Bonde Aéreo Telêmaco",
+    "network": "Bonde Aéreo",
+    "operator": "Klabin S.A.",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 533643136,
+  "center": {
+    "lat": -24.3084943,
+    "lon": -50.6105277
+  },
+  "tags": {
+    "aerialway": "station",
+    "building": "transportation",
+    "name": "Bonde Aéreo Harmonia",
+    "network": "Bonde Aéreo",
+    "operator": "Klabin S.A.",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 546787244,
+  "center": {
+    "lat": -24.3209506,
+    "lon": -50.6345379
+  },
+  "tags": {
+    "addr:street": "Avenida das Flores",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Igreja Batista Betel - CBA",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 546787453,
+  "center": {
+    "lat": -24.3284581,
+    "lon": -50.6236344
+  },
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "addr:housenumber": "450",
+    "addr:street": "Rua Tiradentes",
+    "addr:suburb": "Centro",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Igreja Batista Betel - SEDE",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 546787967,
+  "center": {
+    "lat": -24.3285883,
+    "lon": -50.6188967
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Verona Supermercados",
+    "name:pt": "Verona Supermercados",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 546788615,
+  "center": {
+    "lat": -24.3235939,
+    "lon": -50.6485711
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Mercado Luan",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 546788845,
+  "center": {
+    "lat": -24.3287133,
+    "lon": -50.6233778
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Secretaria Municipal de Administração",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 603804789,
+  "center": {
+    "lat": -24.3645856,
+    "lon": -50.6621722
+  },
+  "tags": {
+    "amenity": "parking",
+    "name": "Patio VBT"
+  }
+},
+{
+  "type": "way",
+  "id": 619697161,
+  "center": {
+    "lat": -24.2998645,
+    "lon": -50.6100023
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 619915733,
+  "center": {
+    "lat": -24.3453210,
+    "lon": -50.6058087
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "roman_catholic",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 649195699,
+  "center": {
+    "lat": -24.3320482,
+    "lon": -50.6341391
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "multi"
+  }
+},
+{
+  "type": "way",
+  "id": 649195700,
+  "center": {
+    "lat": -24.3322747,
+    "lon": -50.6339304
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "skateboard"
+  }
+},
+{
+  "type": "way",
+  "id": 649195702,
+  "center": {
+    "lat": -24.3318782,
+    "lon": -50.6325796
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Estadual Cívico-Militar Doutor Marcelino Nogueira"
+  }
+},
+{
+  "type": "way",
+  "id": 671071213,
+  "center": {
+    "lat": -24.2249243,
+    "lon": -50.5442710
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 671071214,
+  "center": {
+    "lat": -24.2251956,
+    "lon": -50.5451379
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 671071335,
+  "center": {
+    "lat": -24.2231126,
+    "lon": -50.5415215
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 674145381,
+  "center": {
+    "lat": -24.3346627,
+    "lon": -50.6395627
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 674476616,
+  "center": {
+    "lat": -24.3516465,
+    "lon": -50.6588769
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 693640281,
+  "center": {
+    "lat": -24.3346305,
+    "lon": -50.6196228
+  },
+  "tags": {
+    "addr:city": "Telêmaco Borba",
+    "bicycle": "no",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Parque das Crianças"
+  }
+},
+{
+  "type": "way",
+  "id": 693640282,
+  "center": {
+    "lat": -24.3349213,
+    "lon": -50.6183395
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Academia ao Ar Livre"
+  }
+},
+{
+  "type": "way",
+  "id": 693640283,
+  "center": {
+    "lat": -24.3366560,
+    "lon": -50.6212630
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Academia ao Ar Livre"
+  }
+},
+{
+  "type": "way",
+  "id": 693640286,
+  "center": {
+    "lat": -24.3348977,
+    "lon": -50.6193574
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 693640287,
+  "center": {
+    "lat": -24.3343160,
+    "lon": -50.6196664
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 693640288,
+  "center": {
+    "lat": -24.3301873,
+    "lon": -50.6210093
+  },
+  "tags": {
+    "access": "yes",
+    "area": "yes",
+    "artwork_type": "sculpture",
+    "name": "Estátua Nossa Senhora de Fatima",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 693640289,
+  "center": {
+    "lat": -24.3297209,
+    "lon": -50.6201134
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 693640290,
+  "center": {
+    "lat": -24.3302500,
+    "lon": -50.6229206
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 693640302,
+  "center": {
+    "lat": -24.3301830,
+    "lon": -50.6222373
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "yes",
+    "leisure": "park",
+    "name": "Estátua Homem de Pedra"
+  }
+},
+{
+  "type": "way",
+  "id": 693640303,
+  "center": {
+    "lat": -24.3298775,
+    "lon": -50.6220428
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "yes",
+    "leisure": "park",
+    "name": "Homenagem Doutor Horácio Klabin"
+  }
+},
+{
+  "type": "way",
+  "id": 693640309,
+  "center": {
+    "lat": -24.3298719,
+    "lon": -50.6225197
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Academia ao Ar Livre"
+  }
+},
+{
+  "type": "way",
+  "id": 693640311,
+  "center": {
+    "lat": -24.3300879,
+    "lon": -50.6228116
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 693640312,
+  "center": {
+    "lat": -24.3303521,
+    "lon": -50.6231319
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 693640315,
+  "center": {
+    "lat": -24.3302897,
+    "lon": -50.6224304
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 693640316,
+  "center": {
+    "lat": -24.3299966,
+    "lon": -50.6221233
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 693640317,
+  "center": {
+    "lat": -24.3328480,
+    "lon": -50.6257331
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 693640318,
+  "center": {
+    "lat": -24.3315678,
+    "lon": -50.6259734
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Academia ao Ar Livre"
+  }
+},
+{
+  "type": "way",
+  "id": 693640319,
+  "center": {
+    "lat": -24.3319271,
+    "lon": -50.6258964
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "pitch",
+    "sport": "skateboard"
+  }
+},
+{
+  "type": "way",
+  "id": 693640321,
+  "center": {
+    "lat": -24.3390190,
+    "lon": -50.6241593
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 693640322,
+  "center": {
+    "lat": -24.3391234,
+    "lon": -50.6243867
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça da Luba"
+  }
+},
+{
+  "type": "way",
+  "id": 693640323,
+  "center": {
+    "lat": -24.3391059,
+    "lon": -50.6244499
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 693640324,
+  "center": {
+    "lat": -24.3392093,
+    "lon": -50.6245326
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 693640325,
+  "center": {
+    "lat": -24.3391085,
+    "lon": -50.6246613
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "park",
+    "name": "Academia ao Ar Livre"
+  }
+},
+{
+  "type": "way",
+  "id": 693640326,
+  "center": {
+    "lat": -24.3393770,
+    "lon": -50.6242627
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "sports_centre",
+    "sport": "athletics"
+  }
+},
+{
+  "type": "way",
+  "id": 693640327,
+  "center": {
+    "lat": -24.3392439,
+    "lon": -50.6239193
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "recreation_ground",
+    "leisure": "pitch",
+    "sport": "beachvolleyball",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 693640357,
+  "center": {
+    "lat": -24.3323338,
+    "lon": -50.6260469
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "fountain",
+    "name": "Cascata do Lago"
+  }
+},
+{
+  "type": "way",
+  "id": 693640359,
+  "center": {
+    "lat": -24.3328461,
+    "lon": -50.6261105
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 693640360,
+  "center": {
+    "lat": -24.3289301,
+    "lon": -50.6223426
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Previdencia Social INSS",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 693640361,
+  "center": {
+    "lat": -24.3294716,
+    "lon": -50.6217677
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Prefeitura Municipal de Telêmaco Borba Distrito 01"
+  }
+},
+{
+  "type": "way",
+  "id": 693640362,
+  "center": {
+    "lat": -24.3292879,
+    "lon": -50.6219684
+  },
+  "tags": {
+    "amenity": "parking",
+    "amenity_1": "townhall"
+  }
+},
+{
+  "type": "way",
+  "id": 693640363,
+  "center": {
+    "lat": -24.3296837,
+    "lon": -50.6214906
+  },
+  "tags": {
+    "amenity": "parking",
+    "amenity_1": "townhall"
+  }
+},
+{
+  "type": "way",
+  "id": 693640365,
+  "center": {
+    "lat": -24.3294931,
+    "lon": -50.6209324
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Câmara Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 693805536,
+  "center": {
+    "lat": -24.3372390,
+    "lon": -50.6225064
+  },
+  "tags": {
+    "amenity": "ice_cream",
+    "building": "yes",
+    "landuse": "commercial",
+    "name": "Sorveteria Tropical"
+  }
+},
+{
+  "type": "way",
+  "id": 693805545,
+  "center": {
+    "lat": -24.3351126,
+    "lon": -50.6245401
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 693805546,
+  "center": {
+    "lat": -24.3363710,
+    "lon": -50.6218280
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 693805547,
+  "center": {
+    "lat": -24.3352304,
+    "lon": -50.6241526
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 693805548,
+  "center": {
+    "lat": -24.3348365,
+    "lon": -50.6254212
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 693808717,
+  "center": {
+    "lat": -24.3318364,
+    "lon": -50.6215828
+  },
+  "tags": {
+    "building": "yes",
+    "landuse": "commercial",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "way",
+  "id": 693808723,
+  "center": {
+    "lat": -24.3385479,
+    "lon": -50.6221637
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 693808724,
+  "center": {
+    "lat": -24.3388730,
+    "lon": -50.6225516
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 693808725,
+  "center": {
+    "lat": -24.3387980,
+    "lon": -50.6218317
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 693808729,
+  "center": {
+    "lat": -24.3362031,
+    "lon": -50.6241778
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça 7 de Setembro"
+  }
+},
+{
+  "type": "way",
+  "id": 696388242,
+  "center": {
+    "lat": -24.3211825,
+    "lon": -50.6184023
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça da Biblia"
+  }
+},
+{
+  "type": "way",
+  "id": 702556307,
+  "center": {
+    "lat": -24.3420604,
+    "lon": -50.6199504
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Católica São Geraldo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 702556308,
+  "center": {
+    "lat": -24.3385721,
+    "lon": -50.6121454
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 702556309,
+  "center": {
+    "lat": -24.3384685,
+    "lon": -50.6119427
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 702556310,
+  "center": {
+    "lat": -24.3318476,
+    "lon": -50.6106535
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 704106955,
+  "center": {
+    "lat": -24.2982033,
+    "lon": -50.6041671
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hotel Central",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 707834333,
+  "center": {
+    "lat": -24.3373339,
+    "lon": -50.6212916
+  },
+  "tags": {
+    "access": "yes",
+    "building": "civic",
+    "leisure": "sports_centre",
+    "name": "Associação dos Aposentados de Telêmaco Borba"
+  }
+},
+{
+  "type": "way",
+  "id": 707834334,
+  "center": {
+    "lat": -24.3384038,
+    "lon": -50.6200677
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça Bona Vila"
+  }
+},
+{
+  "type": "way",
+  "id": 707834336,
+  "center": {
+    "lat": -24.3466721,
+    "lon": -50.6179265
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça do Kroll"
+  }
+},
+{
+  "type": "way",
+  "id": 707834338,
+  "center": {
+    "lat": -24.3466549,
+    "lon": -50.6145964
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça do Garimpeiro"
+  }
+},
+{
+  "type": "way",
+  "id": 707834339,
+  "center": {
+    "lat": -24.3468756,
+    "lon": -50.6140788
+  },
+  "tags": {
+    "amenity": "community_centre",
+    "building": "civic",
+    "name": "Centro Comunitário Vila São Francisco de Assis"
+  }
+},
+{
+  "type": "way",
+  "id": 707834340,
+  "center": {
+    "lat": -24.3468211,
+    "lon": -50.6142269
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 707834341,
+  "center": {
+    "lat": -24.3466749,
+    "lon": -50.6145612
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 707834342,
+  "center": {
+    "lat": -24.3463617,
+    "lon": -50.6150584
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 707834343,
+  "center": {
+    "lat": -24.3465572,
+    "lon": -50.6151498
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 707834344,
+  "center": {
+    "lat": -24.3279388,
+    "lon": -50.6208495
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 707840931,
+  "center": {
+    "lat": -24.3304353,
+    "lon": -50.6264271
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 711795098,
+  "center": {
+    "lat": -24.3360482,
+    "lon": -50.6216551
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 711795100,
+  "center": {
+    "lat": -24.3360884,
+    "lon": -50.6212879
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Assembléia de Deus",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795101,
+  "center": {
+    "lat": -24.3360797,
+    "lon": -50.6222418
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Congressão Cristã do Brasil",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795102,
+  "center": {
+    "lat": -24.3361481,
+    "lon": -50.6223553
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 711795103,
+  "center": {
+    "lat": -24.3411489,
+    "lon": -50.6209309
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Projeto da Salvação",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795105,
+  "center": {
+    "lat": -24.3337077,
+    "lon": -50.6297923
+  },
+  "tags": {
+    "addr:street": "Avenida Marechal Deodoro da Fonseca",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "ukrainian_orthodox",
+    "name": "Igreja Ortodoxa Ucraniana",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795107,
+  "center": {
+    "lat": -24.3337377,
+    "lon": -50.6300926
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça dos Polacos"
+  }
+},
+{
+  "type": "way",
+  "id": 711795113,
+  "center": {
+    "lat": -24.3318356,
+    "lon": -50.6300133
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Embaixadores de Cristo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795114,
+  "center": {
+    "lat": -24.3316654,
+    "lon": -50.6296498
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 711795115,
+  "center": {
+    "lat": -24.3333388,
+    "lon": -50.6323242
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Supermecados BOX",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 711795117,
+  "center": {
+    "lat": -24.3342637,
+    "lon": -50.6227943
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Adventista",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795118,
+  "center": {
+    "lat": -24.3321867,
+    "lon": -50.6341575
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça da Socomin"
+  }
+},
+{
+  "type": "way",
+  "id": 711795119,
+  "center": {
+    "lat": -24.3324092,
+    "lon": -50.6338120
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 711795120,
+  "center": {
+    "lat": -24.3321263,
+    "lon": -50.6345230
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 711795121,
+  "center": {
+    "lat": -24.3323543,
+    "lon": -50.6351353
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 711795122,
+  "center": {
+    "lat": -24.3325812,
+    "lon": -50.6360758
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Brasil para Cristo",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795123,
+  "center": {
+    "lat": -24.3340403,
+    "lon": -50.6380094
+  },
+  "tags": {
+    "addr:street": "Avenida Marechal Floriano Peixoto",
+    "amenity": "university",
+    "name": "Universidade de Ensino Superior Unicesumar"
+  }
+},
+{
+  "type": "way",
+  "id": 711795125,
+  "center": {
+    "lat": -24.3356747,
+    "lon": -50.6136671
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "beachvolleyball",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 711795127,
+  "center": {
+    "lat": -24.3354178,
+    "lon": -50.6136946
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 711795128,
+  "center": {
+    "lat": -24.3355224,
+    "lon": -50.6136860
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Praça de Bairro"
+  }
+},
+{
+  "type": "way",
+  "id": 711795137,
+  "center": {
+    "lat": -24.3363356,
+    "lon": -50.6196185
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Adventista do Sétimo Dia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795138,
+  "center": {
+    "lat": -24.3295457,
+    "lon": -50.6152371
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Adventista do Sétimo Dia",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 711795139,
+  "center": {
+    "lat": -24.3383557,
+    "lon": -50.6203088
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 711795141,
+  "center": {
+    "lat": -24.3374914,
+    "lon": -50.6207430
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Comunidade Alcance",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 712734042,
+  "center": {
+    "lat": -24.3280285,
+    "lon": -50.6253370
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hotel Imperatriz",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 712734044,
+  "center": {
+    "lat": -24.3277305,
+    "lon": -50.6249123
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "furniture"
+  }
+},
+{
+  "type": "way",
+  "id": 712734045,
+  "center": {
+    "lat": -24.3276761,
+    "lon": -50.6247680
+  },
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Fleming"
+  }
+},
+{
+  "type": "way",
+  "id": 712734046,
+  "center": {
+    "lat": -24.3275646,
+    "lon": -50.6248938
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 712734047,
+  "center": {
+    "lat": -24.3274591,
+    "lon": -50.6251453
+  },
+  "tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "name": "Bar do Jóia"
+  }
+},
+{
+  "type": "way",
+  "id": 712734048,
+  "center": {
+    "lat": -24.3274672,
+    "lon": -50.6240886
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja Universal do Reino de Deus",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 712734049,
+  "center": {
+    "lat": -24.3262518,
+    "lon": -50.6270538
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 712734050,
+  "center": {
+    "lat": -24.3264485,
+    "lon": -50.6270383
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "beachvolleyball",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 712734053,
+  "center": {
+    "lat": -24.3268105,
+    "lon": -50.6269765
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 712734064,
+  "center": {
+    "lat": -24.3286576,
+    "lon": -50.6264654
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "kiosk"
+  }
+},
+{
+  "type": "way",
+  "id": 712734065,
+  "center": {
+    "lat": -24.3284799,
+    "lon": -50.6264633
+  },
+  "tags": {
+    "amenity": "taxi"
+  }
+},
+{
+  "type": "way",
+  "id": 712734069,
+  "center": {
+    "lat": -24.3321329,
+    "lon": -50.6249774
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Igreja do 4º Evangelho Quadrangular",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 712734070,
+  "center": {
+    "lat": -24.3362227,
+    "lon": -50.6251436
+  },
+  "tags": {
+    "leisure": "fitness_station",
+    "sport": "fitness"
+  }
+},
+{
+  "type": "way",
+  "id": 712957693,
+  "center": {
+    "lat": -24.3059875,
+    "lon": -50.5959484
+  },
+  "tags": {
+    "leisure": "swimming_pool",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 712957695,
+  "center": {
+    "lat": -24.3055970,
+    "lon": -50.5964684
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "basketball"
+  }
+},
+{
+  "type": "way",
+  "id": 712957697,
+  "center": {
+    "lat": -24.3052309,
+    "lon": -50.5967067
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 712957698,
+  "center": {
+    "lat": -24.3052975,
+    "lon": -50.5968922
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 712957699,
+  "center": {
+    "lat": -24.3049327,
+    "lon": -50.5970021
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 712957700,
+  "center": {
+    "lat": -24.3049862,
+    "lon": -50.5971469
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "way",
+  "id": 712957709,
+  "center": {
+    "lat": -24.3042623,
+    "lon": -50.5982141
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 720805082,
+  "center": {
+    "lat": -24.3646550,
+    "lon": -50.6591948
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 722090354,
+  "center": {
+    "lat": -24.3207327,
+    "lon": -50.6126936
+  },
+  "tags": {
+    "addr:street": "Estrada dos Guararapes",
+    "leisure": "park",
+    "name": "Centro comunitario Marinha"
+  }
+},
+{
+  "type": "way",
+  "id": 722090355,
+  "center": {
+    "lat": -24.3211556,
+    "lon": -50.6128833
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Quadra de areia"
+  }
+},
+{
+  "type": "way",
+  "id": 722090356,
+  "center": {
+    "lat": -24.3216408,
+    "lon": -50.6125078
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Quadra de espotes"
+  }
+},
+{
+  "type": "way",
+  "id": 722090358,
+  "center": {
+    "lat": -24.3212338,
+    "lon": -50.6120009
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 800760163,
+  "center": {
+    "lat": -24.3865863,
+    "lon": -50.6802747
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Posto Policial Rodoviário",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 808835446,
+  "center": {
+    "lat": -24.3432833,
+    "lon": -50.6041083
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 808835447,
+  "center": {
+    "lat": -24.3462489,
+    "lon": -50.6095449
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 808835449,
+  "center": {
+    "lat": -24.3463074,
+    "lon": -50.6100878
+  },
+  "tags": {
+    "leisure": "horse_riding"
+  }
+},
+{
+  "type": "way",
+  "id": 808840739,
+  "center": {
+    "lat": -24.3433798,
+    "lon": -50.6090114
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 817118064,
+  "center": {
+    "lat": -24.3253076,
+    "lon": -50.6212409
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Justiça Federal",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 822704643,
+  "center": {
+    "lat": -24.3117417,
+    "lon": -50.6114495
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "70",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 834115494,
+  "center": {
+    "lat": -24.3375366,
+    "lon": -50.6576103
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "IFPR"
+  }
+},
+{
+  "type": "way",
+  "id": 834147610,
+  "center": {
+    "lat": -24.3383101,
+    "lon": -50.6567699
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 834147617,
+  "center": {
+    "lat": -24.3359986,
+    "lon": -50.6561253
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 834147618,
+  "center": {
+    "lat": -24.3361088,
+    "lon": -50.6572388
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 921585787,
+  "center": {
+    "lat": -24.3239258,
+    "lon": -50.6504132
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 921591876,
+  "center": {
+    "lat": -24.3349907,
+    "lon": -50.6400364
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1143439805,
+  "center": {
+    "lat": -24.3339144,
+    "lon": -50.6370245
+  },
+  "tags": {
+    "addr:housenumber": "935",
+    "addr:postcode": "84266-010",
+    "addr:street": "Avenida Marechal Floriano Peixoto",
+    "addr:suburb": "Alto das Oliveiras",
+    "amenity": "hospital",
+    "contact:instagram": "https://www.instagram.com/Hospital.Moura.oficial/#",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital Moura",
+    "phone": "+55 42 3273 1881",
+    "website": "https://hospitalmoura.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 1143439807,
+  "center": {
+    "lat": -24.3248217,
+    "lon": -50.6217987
+  },
+  "tags": {
+    "brand": "Pernambucanas",
+    "brand:wikidata": "Q10348714",
+    "building": "yes",
+    "name": "Pernambucanas",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1143439808,
+  "center": {
+    "lat": -24.3246434,
+    "lon": -50.6222977
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Karisma",
+    "shop": "jewelry"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003197,
+  "center": {
+    "lat": -24.3320188,
+    "lon": -50.6083269
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "beachvolleyball",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003200,
+  "center": {
+    "lat": -24.3349813,
+    "lon": -50.6083455
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Ideal"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003201,
+  "center": {
+    "lat": -24.3342763,
+    "lon": -50.6045491
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003203,
+  "center": {
+    "lat": -24.3350892,
+    "lon": -50.6038992
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade Basica de Saude"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003204,
+  "center": {
+    "lat": -24.3354488,
+    "lon": -50.6037891
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Igreja Catolica",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003205,
+  "center": {
+    "lat": -24.3304355,
+    "lon": -50.6143878
+  },
+  "tags": {
+    "leisure": "pitch"
+  }
+},
+{
+  "type": "way",
+  "id": 1148003206,
+  "center": {
+    "lat": -24.3319527,
+    "lon": -50.6236415
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1148572309,
+  "center": {
+    "lat": -24.3467816,
+    "lon": -50.6600352
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "operator": "Estacionamento Publico de Caminhoes",
+    "parking": "surface",
+    "surface": "unpaved"
+  }
+},
+{
+  "type": "way",
+  "id": 1148572310,
+  "center": {
+    "lat": -24.3500015,
+    "lon": -50.6583580
+  },
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1148583461,
+  "center": {
+    "lat": -24.3551122,
+    "lon": -50.6563846
+  },
+  "tags": {
+    "area": "yes",
+    "leisure": "track",
+    "sport": "motor"
+  }
+},
+{
+  "type": "way",
+  "id": 1148924543,
+  "center": {
+    "lat": -24.3305137,
+    "lon": -50.6751768
+  },
+  "tags": {
+    "amenity": "weighbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186355,
+  "center": {
+    "lat": -24.3347879,
+    "lon": -50.6292146
+  },
+  "tags": {
+    "addr:housenumber": "670",
+    "addr:street": "Avenida Marechal Deodoro da Fonseca",
+    "building": "apartments",
+    "building:levels": "5",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Hotel 4 Woo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186361,
+  "center": {
+    "lat": -24.3324479,
+    "lon": -50.6471126
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186365,
+  "center": {
+    "lat": -24.3330522,
+    "lon": -50.6472168
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186366,
+  "center": {
+    "lat": -24.3334003,
+    "lon": -50.6472493
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186369,
+  "center": {
+    "lat": -24.3302650,
+    "lon": -50.6595210
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1149186374,
+  "center": {
+    "lat": -24.3297764,
+    "lon": -50.6605957
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1149252607,
+  "center": {
+    "lat": -24.3300275,
+    "lon": -50.6155679
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503816,
+  "center": {
+    "lat": -24.3293739,
+    "lon": -50.6170980
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503817,
+  "center": {
+    "lat": -24.3292588,
+    "lon": -50.6166293
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503819,
+  "center": {
+    "lat": -24.3289219,
+    "lon": -50.6163941
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503820,
+  "center": {
+    "lat": -24.3289383,
+    "lon": -50.6165235
+  },
+  "tags": {
+    "amenity": "toilets",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503825,
+  "center": {
+    "lat": -24.3291115,
+    "lon": -50.6173011
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503834,
+  "center": {
+    "lat": -24.3288420,
+    "lon": -50.6167672
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "fast_food": "cafeteria"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503835,
+  "center": {
+    "lat": -24.3291003,
+    "lon": -50.6198043
+  },
+  "tags": {
+    "leisure": "playground"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503842,
+  "center": {
+    "lat": -24.3292488,
+    "lon": -50.6242783
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503843,
+  "center": {
+    "lat": -24.3286738,
+    "lon": -50.6250268
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "car"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503844,
+  "center": {
+    "lat": -24.3284414,
+    "lon": -50.6251764
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503849,
+  "center": {
+    "lat": -24.3292469,
+    "lon": -50.6210636
+  },
+  "tags": {
+    "amenity": "parking",
+    "operator": "Estacionamento Hotel Sir"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503850,
+  "center": {
+    "lat": -24.3309081,
+    "lon": -50.6213017
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503855,
+  "center": {
+    "lat": -24.3309371,
+    "lon": -50.6131579
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503864,
+  "center": {
+    "lat": -24.3315212,
+    "lon": -50.6119385
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503870,
+  "center": {
+    "lat": -24.3332506,
+    "lon": -50.6084934
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150503894,
+  "center": {
+    "lat": -24.3285974,
+    "lon": -50.6159477
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1150505091,
+  "center": {
+    "lat": -24.3298887,
+    "lon": -50.6163464
+  },
+  "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Açai"
+  }
+},
+{
+  "type": "way",
+  "id": 1150505092,
+  "center": {
+    "lat": -24.3298675,
+    "lon": -50.6164131
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza"
+  }
+},
+{
+  "type": "way",
+  "id": 1150505101,
+  "center": {
+    "lat": -24.3305408,
+    "lon": -50.6184265
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Plastipel",
+    "shop": "houseware"
+  }
+},
+{
+  "type": "way",
+  "id": 1150505102,
+  "center": {
+    "lat": -24.3306286,
+    "lon": -50.6183338
+  },
+  "tags": {
+    "amenity": "parking",
+    "operator": "Estacionamento Plastipel"
+  }
+},
+{
+  "type": "way",
+  "id": 1150505104,
+  "center": {
+    "lat": -24.3314099,
+    "lon": -50.6182813
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "commercial",
+    "building:levels": "2",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516852,
+  "center": {
+    "lat": -24.3294516,
+    "lon": -50.6231354
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516854,
+  "center": {
+    "lat": -24.3321912,
+    "lon": -50.6267126
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "fitness_centre",
+    "name": "CFTB Cross Fit Telemaco Borba",
+    "sport": "crossfit"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516855,
+  "center": {
+    "lat": -24.3320032,
+    "lon": -50.6267523
+  },
+  "tags": {
+    "amenity": "car_wash"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516856,
+  "center": {
+    "lat": -24.3323895,
+    "lon": -50.6266550
+  },
+  "tags": {
+    "addr:street": "Rua 15 de Novembro",
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Texas Food"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516857,
+  "center": {
+    "lat": -24.3325579,
+    "lon": -50.6266346
+  },
+  "tags": {
+    "addr:street": "Rua 15 de Novembro",
+    "building": "yes",
+    "name": "Carangos Som Automotivo",
+    "service:vehicle:sound": "yes",
+    "shop": "car_repair"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516860,
+  "center": {
+    "lat": -24.3304374,
+    "lon": -50.6253717
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hangar Som Automotivo",
+    "shop": "car_parts"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516861,
+  "center": {
+    "lat": -24.3299724,
+    "lon": -50.6248767
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Bola de Neve",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516862,
+  "center": {
+    "lat": -24.3306021,
+    "lon": -50.6256528
+  },
+  "tags": {
+    "amenity": "cinema",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1150516873,
+  "center": {
+    "lat": -24.3344181,
+    "lon": -50.6290152
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "name": "Estacionamento Hotel 4woo",
+    "parking": "multi-storey",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1150518345,
+  "center": {
+    "lat": -24.3366168,
+    "lon": -50.6318136
+  },
+  "tags": {
+    "amenity": "bbq"
+  }
+},
+{
+  "type": "way",
+  "id": 1150518349,
+  "center": {
+    "lat": -24.3352838,
+    "lon": -50.6313807
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150525791,
+  "center": {
+    "lat": -24.3354728,
+    "lon": -50.6237701
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150525792,
+  "center": {
+    "lat": -24.3353059,
+    "lon": -50.6232271
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1150539514,
+  "center": {
+    "lat": -24.3376788,
+    "lon": -50.6348344
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1154348378,
+  "center": {
+    "lat": -24.3291365,
+    "lon": -50.7007121
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1154353564,
+  "center": {
+    "lat": -24.2962437,
+    "lon": -50.6459799
+  },
+  "tags": {
+    "leisure": "swimming_pool"
+  }
+},
+{
+  "type": "way",
+  "id": 1155816336,
+  "center": {
+    "lat": -24.3406675,
+    "lon": -50.6581228
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Centro de Eventos de Telêmaco Borba"
+  }
+},
+{
+  "type": "way",
+  "id": 1155825450,
+  "center": {
+    "lat": -24.3338986,
+    "lon": -50.6775576
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1377938696,
+  "center": {
+    "lat": -24.3294453,
+    "lon": -50.6430180
+  },
+  "tags": {
+    "addr:street": "Avenida Marginal Oeste",
+    "amenity": "fuel",
+    "brand": "RodOil",
+    "brand:wikidata": "Q117157240",
+    "building": "roof",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline_87": "yes",
+    "name": "RodOil",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1377942567,
+  "center": {
+    "lat": -24.3335941,
+    "lon": -50.6368672
+  },
+  "tags": {
+    "addr:street": "Avenida Marechal Floriano Peixoto",
+    "addr:suburb": "Alto das Oliveiras",
+    "amenity": "fuel",
+    "brand": "Ideal",
+    "building": "roof",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline_87": "yes",
+    "name": "Posto Guapo",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1377942569,
+  "center": {
+    "lat": -24.3331098,
+    "lon": -50.6263590
+  },
+  "tags": {
+    "addr:street": "Rua 15 de Novembro",
+    "amenity": "fuel",
+    "brand": "Ipiranga",
+    "brand:wikidata": "Q2081136",
+    "building": "roof",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline_87": "yes",
+    "name": "Posto Rota 400",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1377942570,
+  "center": {
+    "lat": -24.3315967,
+    "lon": -50.6267513
+  },
+  "tags": {
+    "addr:street": "Rua 15 de Novembro",
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "building": "roof",
+    "fuel:ethanol": "yes",
+    "fuel:octane_87": "yes",
+    "name": "BR",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1377942821,
+  "center": {
+    "lat": -24.3314880,
+    "lon": -50.6285039
+  },
+  "tags": {
+    "amenity": "fire_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1377945266,
+  "center": {
+    "lat": -24.3339679,
+    "lon": -50.6251917
+  },
+  "tags": {
+    "addr:street": "Avenida Chanceler Horácio Laffer",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline_87": "yes",
+    "name": "Shell",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1377945268,
+  "center": {
+    "lat": -24.3369374,
+    "lon": -50.6229488
+  },
+  "tags": {
+    "addr:street": "Avenida Guataçara Borba Carneiro",
+    "name": "Brasil Gás",
+    "shop": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 1377945269,
+  "center": {
+    "lat": -24.3371271,
+    "lon": -50.6227923
+  },
+  "tags": {
+    "addr:street": "Avenida Guataçara Borba Carneiro",
+    "building": "yes",
+    "name": "Rotisserie do Luizão",
+    "shop": "general"
+  }
+},
+{
+  "type": "way",
+  "id": 1573679584,
+  "center": {
+    "lat": -24.3165208,
+    "lon": -50.6175563
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Estadual Bela Vista"
+  }
+},
+{
+  "type": "way",
+  "id": 1573680841,
+  "center": {
+    "lat": -24.3242668,
+    "lon": -50.6234145
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Estadual Bom Jesus"
+  }
+},
+{
+  "type": "way",
+  "id": 1573681980,
+  "center": {
+    "lat": -24.3308171,
+    "lon": -50.6137255
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "CEEBJA Profesora Ronilce Aparecida Gallo Mainardes"
+  }
+},
+{
+  "type": "way",
+  "id": 1573836761,
+  "center": {
+    "lat": -24.3204404,
+    "lon": -50.6590563
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1573837129,
+  "center": {
+    "lat": -24.3251216,
+    "lon": -50.6312195
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1573837635,
+  "center": {
+    "lat": -24.3190322,
+    "lon": -50.6481328
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Estadual Doutor Luiz Vieira"
+  }
+},
+{
+  "type": "way",
+  "id": 1574050637,
+  "center": {
+    "lat": -24.3173251,
+    "lon": -50.6296509
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Colégio Estadual Cívico-Militar Professora Maria Aparecida Militão de Souza Pereira"
+  }
+},
+{
+  "type": "way",
+  "id": 1574050906,
+  "center": {
+    "lat": -24.3391849,
+    "lon": -50.6113996
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Escola Estadual Nossa Senhora  de Fátima"
+  }
+}
+
+  ]
+}
