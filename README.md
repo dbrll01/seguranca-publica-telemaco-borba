@@ -44,6 +44,7 @@ ou, no Windows, `conda install -c conda-forge poppler`).
 | 01 | [Série temporal](notebooks/01_serie_temporal.ipynb) | Como evoluíram mortes e crimes em Telêmaco e na 22ª AISP? Há tendência e sazonalidade? | Mortes violentas em picos (até 2,6× o Paraná em 2018–2022) e no nível do estado em 2023–2025; roubos −88% e furtos −49% na região; lesão corporal em alta (+16%) |
 | 02 | [Comparação com cidades semelhantes](notebooks/02_comparacao_cidades_semelhantes.ipynb) | Telêmaco tem mais mortes do que o esperado para o seu perfil? | Sim: 1,8× o Paraná e as cidades gêmeas, 2,0× as de mesmo porte (2021–2025); a renda não explica; a violência é regional (22ª AISP) |
 | 03 | [Concentração espacial](notebooks/03_concentracao_espacial.ipynb) | As mortes se agrupam no Paraná? Telêmaco está num agrupamento? | Sim (Moran I = 0,26): Telêmaco, Tibagi e Ventania formavam um agrupamento alto-alto, presente em 2018–2020 e desfeito em 2023–2025 |
+| 04 | [Modelo explicativo](notebooks/04_modelo_explicativo.ipynb) | Descontadas as características dos municípios, Telêmaco ainda tem mais mortes que o esperado? | Pelo perfil socioeconômico, 1,76× o esperado (2º entre 38 cidades com 50 mil+); com o histórico da vizinhança, 1,32× e sem significância: o excesso é regional |
 
 ## Bases processadas (`dados/processados/`)
 
